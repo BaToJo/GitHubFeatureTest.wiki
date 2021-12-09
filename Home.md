@@ -1,1 +1,1 @@
-Welcome to the GitHubFeatureTest wiki!
+Test hub, for links onwards.
