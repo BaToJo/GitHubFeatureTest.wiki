@@ -13,7 +13,9 @@ If the prompt list is an empty rectangle, it is either because the recordings or
 - If you expect recordings or prompts to exist, right-click anywhere inside the prompt list and select each in turn of `Show Prompt list`, `Show Recordings` and `Show Both`. If none of them reveal any prompts or recordings, then no prompts or recordings exist for this client.
 - If you want to create a prompt or recording, right-click anywhere in the prompt list and select `Edit Prompt List...`: [[Click here for information on editing the prompt list.|Prompt List Editor]]
 
-[![prompt display](test_diagram/3.png)](test_diagram/3.png)
+
+
+[![](Pages/Prompt-List/PromptList_ViewModes.gif)](Pages/Prompt-List/PromptList_ViewModes.gif)
 
  t                                                     | t
 :-----------------------------------------------------:|:---------------------------------------------------------:
