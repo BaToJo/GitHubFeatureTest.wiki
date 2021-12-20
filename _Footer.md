@@ -1,3 +1,4 @@
 Didn't find what you were looking for?
 --------------------------------------
-Try these links:
+ - [[List of tutorials|Tutorials List]]
+ - [[Search by functionality|Functionality List]]
