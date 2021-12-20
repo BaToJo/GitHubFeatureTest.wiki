@@ -1,3 +1,5 @@
+(In the [[Task Window Designer|Task Window Designer]] this is called "Prompts")
+
 What can this do?
 -----------------
 The prompt list displays a list of the prompts and recordings associated with the currently loaded client. 
