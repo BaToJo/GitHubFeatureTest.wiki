@@ -2,12 +2,20 @@ What is it?
 -----------
 A Task Window is a specific arrangement of tools and information designed to make it easy to perform a particular task. Task Windows can either be a single window or can be split into multiple sub-windows, as shown below.
 
-[![Arrangement of some tools and information in a task window](Pages/Task-Window/task_window_many.png)](Pages/Task-Window/task_window_many.png)
+[![Arrangement of some tools and information in a task window](Pages/Task-Window/task_window_many_1x3.png)](Pages/Task-Window/task_window_many.png)
 
-By default, you can select Task Windows from a row of Task Window titles list at the top of the AAA main window. If you can't find the row of Task Window titles, it might not be present on the current Task Window! To add one, open the [[Task Window designer|Window Designer]] and right-click the menu bar, then select `Show Setups`, or if a menu bar is also absent you can create one (New Bar -> Menu).
+[![Animation showing changing task windows](Pages/Task-Window/task_window_change.gif)](Pages/Task-Window/task_window_change.gif)
+
+By default, you can select Task Windows from a row of Task Window titles list at the top of the AAA main window. 
+
+[![Task Window list](Pages/Task-Window/task_window_list.gif)](Pages/Task-Window/task_window_list.gif)
+
+If you can't find the row of Task Window titles, it might not be present on the current Task Window! To add one, open the [[Task Window designer|Window Designer]] and right-click the menu bar, then select `Show Setups`, or if a menu bar is also absent you can create one (New Bar -> Menu).
 
 What can it do?
 ---------------
+Task Windows contain tools and information displays for observing and interacting with recordings and creating your own recordings. AAA consists of a suite of individual tools and displays which can be arranged into one or more sub-windows and moved, scaled and otherwise customised according to your preferences. Every such tool or display behaves with its full functionality regardless of how it is placed within a Task Window. 
 
 How can I find it?
 ------------------
+Several Task Windows are provided by default with a new installation of AAA. You can freely edit these, create new ones, and move individual Task Window setups around as files on your computer. For info on how to edit and create Task Windows, [[please read this page about the Task Window designer|Window Designer]].
