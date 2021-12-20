@@ -1,8 +1,6 @@
 What is it?
 -----------
-A Task Window is a specific arrangement of tools and information designed to make it easy to perform a particular task. Task Windows can either be a single window or can be split into multiple sub-windows, as shown below.
-
-[![Arrangement of some tools and information in a task window](Pages/Task-Window/task_window_many_1x3.png)](Pages/Task-Window/task_window_many.png)
+A Task Window is a specific arrangement of tools and information designed to make it easy to perform a particular task. Task Windows can either be a single window or can be split into multiple sub-windows.
 
 [![Animation showing changing task windows](Pages/Task-Window/task_window_change.gif)](Pages/Task-Window/task_window_change.gif)
 
@@ -14,7 +12,9 @@ If you can't find the row of Task Window titles, it might not be present on the 
 
 What can it do?
 ---------------
-Task Windows contain tools and information displays for observing and interacting with recordings and creating your own recordings. AAA consists of a suite of individual tools and displays which can be arranged into one or more sub-windows and moved, scaled and otherwise customised according to your preferences. Every such tool or display behaves with its full functionality regardless of how it is placed within a Task Window. 
+Task Windows contain tools and information displays for observing and interacting with recordings and creating your own recordings. AAA consists of a suite of individual tools and displays which can be arranged into one or more sub-windows and moved, scaled and otherwise customised according to your preferences. The arrangement of tools and displays within a Task Window does not affect their functionality: each element visible can be interacted with individually. 
+
+To keep your workspace uncluttered and help recording subjects see information intended for them, most Task Windows provided with AAA only include a small subset of the available tools and displays. You can find other tools and displays on other Task Windows, or you can add anything you need into a Task Window of your own.
 
 How can I find it?
 ------------------
