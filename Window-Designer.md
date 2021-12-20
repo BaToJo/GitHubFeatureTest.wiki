@@ -10,4 +10,3 @@ How can I find it?
 ------------------
 Right-click on the title bar, and select `Design`.
 
-[![Animation showing how to open the designer](Pages/Designer/designer_open.gif)](Pages/Designer/designer_open.gif)
