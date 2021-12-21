@@ -56,3 +56,5 @@ First, Alice chooses a [[task-window|Task Windows]] which contains the Annotatio
 [![Image showing the annotation tool](Pages/Using-AAA-for-the-first-time/annotation_tool.png)](Pages/Using-AAA-for-the-first-time/annotation_tool.png)
 
 To add an annotation, click and drag within the audio timeline to select a region, then either right-click within the audio timeline and select `Add Annotation` _(and either select an existing annotation or choose `<new annotation>`)_ or click on the `Add` button in the Annotation tool. To zoom into a region of the recording to allow more precision, you can click and drag in the audio timeline and then right-click the selected region and click `Zoom`; to return to seeing the full recording, click anywhere in the audio timeline once so there is no region selected, then right-click and click `Zoom` similarly to before.
+
+[![Animation showing zooming, adding annotations and then deleting them](Pages/Using-AAA-for-the-first-time/annotation_add_delete_zoom.gif)](Pages/Using-AAA-for-the-first-time/annotation_add_delete_zoom.gif)
