@@ -1,6 +1,6 @@
 Welcome to Articulate Assistant Advanced! 
 -----------------------------------------
-This friendly guide will walk you through making your first recording and analysing it. For examples, we will follow Alice as she uses AAA with an ultrasound probe, camera and microphone to record a young participant speaking some sentences.
+This friendly guide will walk you through making your first recording and analysing it. For examples, we will follow Alice as she uses AAA with an ultrasound probe, camera and microphone to record a young participant speaking some sentences. If you are using equipment supplied by _Articulate Instruments_, you can read this [[guide on how to set up your hardware correctly|Hardware Setup Guide]] before you begin.
 
 When you first start AAA, it will probably look something like this:
 
@@ -45,3 +45,14 @@ Next, Alice right-clicks the ultrasound display and selects `Ultrasonic setup`->
 >  - The video contains a small white square that appears in a corner for a few frames.
 >  - The synchronization matches the starting beep to the white square, and then matches the ultrasound to the tone.
 
+Annotating Regions of Data
+--------------------------
+Alice wants to investigate formants for her research, so she wishes to annotate regions of her data with labels showing the formants. For this, she uses the [[Annotation tool|Annotation Tool]] in AAA, which is a powerful tool because it allows for many operations to be done on specific annotations, for example exporting splined videos and other subsets of data for all instances of a retroflex `ɻ`.
+
+[![Image showing an example of annotations](Pages/Using-AAA-for-the-first-time/annotation_example.png)](Pages/Using-AAA-for-the-first-time/annotation_example.png)
+
+First, Alice chooses a [[task-window|Task Windows]] which contains the Annotation tool, such as `Analyse Ultrasonic plus Video`. The [[Annotation tool|Annotation Tool]] lists all annotations for your current project, which you can filter and edit. 
+
+[![Image showing the annotation tool](Pages/Using-AAA-for-the-first-time/annotation_tool.png)](Pages/Using-AAA-for-the-first-time/annotation_tool.png)
+
+To add an annotation, click and drag within the audio timeline to select a region, then either right-click within the audio timeline and select `Add Annotation` _(and either select an existing annotation or choose `<new annotation>`)_ or click on the `Add` button in the Annotation tool. To zoom into a region of the recording to allow more precision, you can click and drag in the audio timeline and then right-click the selected region and click `Zoom`; to return to seeing the full recording, click anywhere in the audio timeline once so there is no region selected, then right-click and click `Zoom` similarly to before.
