@@ -1,6 +1,6 @@
 Welcome to Articulate Assistant Advanced! 
 -----------------------------------------
-This friendly guide will walk you through making your first recording and analysing it. For examples, we will follow Alice as she uses AAA with an ultrasound probe, camera and microphone to record a young participant speaking some sentences.
+This friendly guide will walk you through making your first recording and analysing it. For examples, we will follow Alice as she uses AAA with an ultrasound probe, camera and microphone to record a young participant speaking some sentences. If you are using equipment supplied by _Articulate Instruments_, you can read this [[guide on how to set up your hardware correctly|Hardware Setup Guide]] before you begin.
 
 When you first start AAA, it will probably look something like this:
 
