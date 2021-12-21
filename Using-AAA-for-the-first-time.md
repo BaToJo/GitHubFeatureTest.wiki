@@ -51,7 +51,7 @@ Alice wants to investigate formants for her research, so she wishes to annotate 
 
 [![Image showing an example of annotations](Pages/Using-AAA-for-the-first-time/annotation_example.png)](Pages/Using-AAA-for-the-first-time/annotation_example.png)
 
-First, Alice chooses a [[task-window|Task Window]] which contains the Annotation tool, such as `Analyse Ultrasonic plus Video`. The [[Annotation tool|Annotation Tool]] list of all annotations for your current project, which you can filter and edit. 
+First, Alice chooses a [[task-window|Task Windows]] which contains the Annotation tool, such as `Analyse Ultrasonic plus Video`. The [[Annotation tool|Annotation Tool]] list of all annotations for your current project, which you can filter and edit. 
 
 [![Image showing the annotation tool](Pages/Using-AAA-for-the-first-time/annotation_tool.png)](Pages/Using-AAA-for-the-first-time/annotation_tool.png)
 
