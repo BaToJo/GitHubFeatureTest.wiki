@@ -58,3 +58,10 @@ First, Alice chooses a [[task-window|Task Windows]] which contains the Annotatio
 To add an annotation, click and drag within the audio timeline to select a region, then either right-click within the audio timeline and select `Add Annotation` _(and either select an existing annotation or choose `<new annotation>`)_ or click on the `Add` button in the Annotation tool. To zoom into a region of the recording to allow more precision, you can click and drag in the audio timeline and then right-click the selected region and click `Zoom`; to return to seeing the full recording, click anywhere in the audio timeline once so there is no region selected, then right-click and click `Zoom` similarly to before.
 
 [![Animation showing zooming, adding annotations and then deleting them](Pages/Using-AAA-for-the-first-time/annotation_add_delete_zoom.gif)](Pages/Using-AAA-for-the-first-time/annotation_add_delete_zoom.gif)
+
+Splining data
+-------------
+Alice wants to measure tongue movement during specific formants. In AAA you can create splines to follow the contours of the tongue or other anatomy, allowing you to either place them manually or fit them automatically. Splines can then interact with other features of AAA, for example measuring the movement or curvature of a spline over time, or comparing splines.
+
+[![Animation showing a spline automatically fit to the tongue surface, as well as following the hyoid, mandible and short-tendon](Pages/Using-AAA-for-the-first-time/spline_demo.gif)](Pages/Using-AAA-for-the-first-time/spline_demo.gif)
+
