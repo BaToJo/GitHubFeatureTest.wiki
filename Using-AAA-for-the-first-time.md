@@ -15,10 +15,33 @@ So what are we looking at here? AAA uses a [[simple drag-and-drop system|Task Wi
 
 You can click on the image above to see labels showing each tool.
 
+Creating a new project
+----------------------
 Alice is just starting her new research, so she wants to create a AAA project for it. She uses the menu at the top to select `Create/Copy Project` and then fills in the project details and the details of her participants. When she creates the project it is empty and contains no prompts. In AAA you _must_ have a prompt to record. To create some prompts, Alice right-clicks the empty prompts-list and selects `Edit Prompt List...`. This process is shown below.
 
 [![Animation showing creating a project and creating a prompt](Pages/Using-AAA-for-the-first-time/create_project.gif)](Pages/Using-AAA-for-the-first-time/create_prompt.gif)
 
-Alice is now ready to record her participant. She selects the prompt she wishes to record and tells her participant to start speaking when they hear a beep-sound; she then presses the [![Record button](Pages/Using-AAA-for-the-first-time/record_button.png)](Pages/Using-AAA-for-the-first-time/record_button.png) button, and AAA plays a beep as it begins. The recording can then be stopped by pressing the same button again, or it will stop automatically after a time has elapsed: this automatic timeout can be set in the menu bar at the top, `Options` -> `Settings` -> `Utterances`.
+Recording Data
+--------------
+Alice is now ready to record her participant. She selects the prompt she wishes to record and tells her participant to start speaking when they hear a beep-sound; she then presses the [![record](Pages/Using-AAA-for-the-first-time/record_button.png)](Pages/Using-AAA-for-the-first-time/record_button.png) button, and AAA plays a beep as it begins. The recording can then be stopped by pressing the same button again, or it will stop automatically after a time has elapsed: this automatic timeout can be set in the menu bar at the top, `Options` -> `Settings` -> `Utterances`.
 
 If Alice does not select a different prompt, she can press the record button again immediately to begin a second recording which will be stored in addition to previous recordings. All recordings she has made are displayed as filled checkboxes with an **X** to the left of each prompt. She can click on each of them to load the corresponding recording for feedback to the participant or for analysis. After Alice has shown the recordings to her participant, she clicks on the text of a prompt to prepare AAA for a new recording.
+
+Alice decides to move on to her next plan, which is to record simultaneous ultrasound, audio and camera data; she has [[all 3 recording devices correctly set up|Hardware Setup Guide]] but AAA is not showing any camera data. This is because AAA does not currently have any camera video related tools and displays visible, so Alice changes to a different [[task-window|Task Windows]] by using the horizontal row of Task Windows at the top of the screen and choosing `Record Ultrasonic plus Video`. This task-window contains tools and displays we are familiar with from before: the prompt list, prompt display, ultrasound display and timelines are present as before, but now in addition we have a video display and a video timeline too. Alice's recordings from earlier are still present in the prompt list. To keep things organized, Alice decides to make a separate prompt list for her simultaneous ultrasound, audio and video data, so she edits the [[prompt-list|Prompts List]] again by right-clicking it and this time she uses the menu at the top to select `List`->`New...` and creates a new empty list. She then uses the text box to the right to type in her new prompts, with each prompt on a new line, and presses `OK` when done. The recordings from earlier are still present, because those recordings are attached to this client _(participant)_. Alice now selects a new prompt in the list by clicking on its text, and presses [![record](Pages/Using-AAA-for-the-first-time/record_button.png)](Pages/Using-AAA-for-the-first-time/record_button.png).
+
+Synchronizing data
+------------------
+Alice has finished some recordings of simultaneous ultrasound, audio and camera video data, and now she wants to synchronize them exactly. Because she has been using the Micro research system to record the data, she has her recording hardware wired up with a SyncBrightup: this sends signals to AAA which allow it to precisely synchronize ultrasound and video data to the audio recording. 
+
+To synchronize, Alice selects the first recording that she wishes to sync to load it, then she right-clicks on the video display and chooses `Video Setup`. In the tab `Sync Hardware`, she ensures it is set to `Sync-Bright-up` and then in the `Sync New Recording` tab she clicks `Calculate mean frame rate from file` and then `Sync and offset`. She closes the dialog, and clicks and drags within one of the three timelines _(ultrasound / audio / video)_ to observe that the audio beep occurs at the exact same time as the white square appears in the corner of the video. The audio timeline may only be displaying one of multiple audio channels, so you can switch the visible audio channel using the buttons on the status bar at the very bottom of the screen. 
+
+Next, Alice right-clicks the ultrasound display and selects `Ultrasonic setup`->`Sync recording...`. As before, she clicks `Detect Rate` and then `Sync`. This will likely not have any visible effect, as ultrasound data often is synchronized with audio anyway, but this manual process ensures they are synchronized.
+
+[![Animation showing synchronization of video and ultrasound](Pages/Using-AAA-for-the-first-time/sync_video_ultrasound.gif)](Pages/Using-AAA-for-the-first-time/sync_video_ultrasound.gif)
+
+> How does it work?
+>  - One of the two audio channels records the microphone, and the other has an electronic signal on it.
+>  - The signal starts with a beep, then after a pause it starts a tone.
+>  - The video contains a small white square that appears in a corner for a few frames.
+>  - The synchronization matches the starting beep to the white square, and then matches the ultrasound to the tone.
+
