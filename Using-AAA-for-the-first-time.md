@@ -31,11 +31,11 @@ Alice decides to move on to her next plan, which is to record simultaneous ultra
 
 Synchronizing data
 ------------------
-Alice has finished some recordings of simultaneous ultrasound, audio and camera video data, and now she wants to synchronize them exactly. Because she has been using the Micro research system to record the data, she has her recording hardware wired up with a SyncBrightup: this sends signals to AAA which allow it to precisely synchronize ultrasound and video data to the audio recording. 
+Alice has finished some recordings of simultaneous ultrasound, audio and camera video data, and now she wants to synchronize them exactly. Because she has been using the Micro research system to record the data, she has her recording hardware wired up with a SyncBrightup and a PStretch: these send signals to AAA which allow it to respectively synchronize video and ultrasound data to the audio recording. 
 
 To synchronize, Alice selects the first recording that she wishes to sync to load it, then she right-clicks on the video display and chooses `Video Setup`. In the tab `Sync Hardware`, she ensures it is set to `Sync-Bright-up` and then in the `Sync New Recording` tab she clicks `Calculate mean frame rate from file` and then `Sync and offset`. She closes the dialog, and clicks and drags within one of the three timelines _(ultrasound / audio / video)_ to observe that the audio beep occurs at the exact same time as the white square appears in the corner of the video. The audio timeline may only be displaying one of multiple audio channels, so you can switch the visible audio channel using the buttons on the status bar at the very bottom of the screen. 
 
-Next, Alice right-clicks the ultrasound display and selects `Ultrasonic setup`->`Sync recording...`. As before, she clicks `Detect Rate` and then `Sync`. This will likely not have any visible effect, as ultrasound data often is synchronized with audio anyway, but this manual process ensures they are synchronized.
+Next, Alice right-clicks the ultrasound display and selects `Ultrasonic setup`->`Sync recording...`. As before, she clicks `Detect Rate` and then `Sync`. This will likely not have any visible effect, as having a PStretch connected should automatically synchronize ultrasound data to audio anyway, but this manual process ensures they are synchronized.
 
 [![Animation showing synchronization of video and ultrasound](Pages/Using-AAA-for-the-first-time/sync_video_ultrasound.gif)](Pages/Using-AAA-for-the-first-time/sync_video_ultrasound.gif)
 
