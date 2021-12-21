@@ -47,7 +47,7 @@ Next, Alice right-clicks the ultrasound display and selects `Ultrasonic setup`->
 
 Annotating Regions of Data
 --------------------------
-Alice wants to investigate formants for her research, so she wishes to annotate regions of her data with labels showing the formants. For this, she uses the [[Annotation tool|Annotation Tool]] in AAA, which is a powerful tool because it allows for many operations to be done on specific annotations, for example exporting splined videos and other subsets of data for all instances of a retroflex ɻ.
+Alice wants to investigate formants for her research, so she wishes to annotate regions of her data with labels showing the formants. For this, she uses the [[Annotation tool|Annotation Tool]] in AAA, which is a powerful tool because it allows for many operations to be done on specific annotations, for example exporting splined videos and other subsets of data for all instances of a retroflex `ɻ`.
 
 [![Image showing an example of annotations](Pages/Using-AAA-for-the-first-time/annotation_example.png)](Pages/Using-AAA-for-the-first-time/annotation_example.png)
 
