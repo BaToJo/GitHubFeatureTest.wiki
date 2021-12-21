@@ -45,3 +45,13 @@ Next, Alice right-clicks the ultrasound display and selects `Ultrasonic setup`->
 >  - The video contains a small white square that appears in a corner for a few frames.
 >  - The synchronization matches the starting beep to the white square, and then matches the ultrasound to the tone.
 
+Annotating Regions of Data
+--------------------------
+Alice wants to investigate formants for her research, so she wishes to annotate regions of her data with labels showing the formants. For this, she uses the [[Annotation tool|Annotation Tool]] in AAA, which is a powerful tool because it allows for many operations to be done on specific annotations, for example exporting splined videos and other subsets of data for all instances of a retroflex r`\.
+
+[![Image showing an example of annotations](Pages/Using-AAA-for-the-first-time/annotation_example.png)](Pages/Using-AAA-for-the-first-time/annotation_example.png)
+
+First, Alice chooses a [[task-window|Task Window]] which contains the Annotation tool, such as `Analyse Ultrasonic plus Video`. The [[Annotation tool|Annotation Tool]] list of all annotations for your current project, which you can filter and edit. 
+
+[![Image showing the annotation tool](Pages/Using-AAA-for-the-first-time/annotation_tool.png)](Pages/Using-AAA-for-the-first-time/annotation_tool.png)
+
