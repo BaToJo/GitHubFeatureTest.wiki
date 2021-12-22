@@ -2,7 +2,8 @@ _(Wherever "client" is referred to, this refers to the recorded individual in a 
 
 Navigating the User Interface
 -----------------------------
- - [[Task Windows|Task Windows]]
+ - [[Changing the layout of the user-interface (Task Windows)|Task Windows]]
+ - [[Changing which tools and displays are visible|Task Windows]]
 
 Creating Things from Scratch
 ----------------------------
