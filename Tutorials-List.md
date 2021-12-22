@@ -5,6 +5,6 @@
 ### [[Setting up your hardware correctly|Hardware Setup Guide]]
 > How to correctly set up and use your recording equipment.
 ------------------------------------------------------------------------------------
-### [[Splining ultrasound and video automatically with DeepLabCut|DeepLabCut Guide]]
+### [Splining ultrasound and video automatically with DeepLabCut](https://github.com/articulateinstruments/DeepLabCut-for-Speech-Production)
 > Using an open source neural net to spline recordings using machine learning.
 ------------------------------------------------------------------------------
