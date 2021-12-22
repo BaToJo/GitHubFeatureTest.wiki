@@ -36,8 +36,8 @@ Playing and Viewing Data
 
 Adding Information to Data
 --------------------------
- - Add annotations to audio data
- - Add splines to ultrasound and video data
+ - [[Add annotations to audio data|Annotations]]
+ - [[Add splines to ultrasound and video data|Splines]]
  - [[Create pre-made splines from templates, and save splines as templates|Spline Templates]]
 
 Analysing Data / Statistical Analysis
@@ -47,12 +47,12 @@ Analysing Data / Statistical Analysis
 
 Exporting Data
 --------------
- - Create and export graphs, plots and charts automatically from data in a project
- - Export an entire recording as a video file
- - Export raw instrumental data in a standard file format
- - Export data analysis values / data statistics
- - Batch export all data in a project in one operation
- - Export data as comma separated variables (CSV)
+ - [[Create and export graphs, plots and charts automatically from data in a project|Publisher]]
+ - [[Make a customised movie of a recording including data visualisations (eg. for a presentation)|Make Movie]]
+ - [[Batch export all data of your choice in a project|Batch Export]]
+ - [[Export raw instrumental data in standard file formats|Export Files]]
+ - [[Export data analysis values / data statistics|Export Data]]
+ - [[Export data as comma separated variables (CSV)|Export Data]]
 
 Troubleshooting Problems
 ------------------------
