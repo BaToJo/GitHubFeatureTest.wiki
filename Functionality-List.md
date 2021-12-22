@@ -4,7 +4,7 @@ Navigating the User Interface
 -----------------------------
  - [[Change the layout of the user-interface (Task Windows)|Task Windows]]
  - [[Change which tools and displays are visible|Task Windows]]
- - [[Accessing the features and settings of a tool or display|Context Menus]]
+ - [[Access the features and settings of a tool or display|Context Menus]]
  - [[Open a different client in a project|Open-Project-Client]]
  - [[Open a different recording for a client]]
  - [[Change general options and settings|General Settings]]
@@ -25,9 +25,9 @@ Importing Data
 
 Recording Data
 --------------
- - [[Making a recording using your connected instruments|Recording Data]]
- - [[Displaying text (prompts), images and videos to be visible to a client|Prompt Display]]
- - 
+ - [[Make a recording using your connected instruments|Recording Data]]
+ - [[Display text (prompts), images and videos to be visible to a client|Prompt Display]]
+ - [[Time-synchronise data which was recorded simultaneously||Data Synchronisation]]
 
 Playing and Viewing Data
 ------------------------
@@ -38,7 +38,7 @@ Adding Information to Data
 --------------------------
  - Add annotations to audio data
  - Add splines to ultrasound and video data
-
+ - [[Create pre-made splines from templates, and save splines as templates|Spline Templates]]
 
 Analysing Data / Statistical Analysis
 -------------------------------------
