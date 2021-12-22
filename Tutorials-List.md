@@ -1,7 +1,10 @@
------------------------------------------------------------------
-### [[Using AAA for the first time|Using AAA for the first time]]
-> A detailed walkthrough of recording your first data and analysing it.
------------------------------------------------------------------------
-### [[Setting up your hardware|Hardware Setup Guide]]
+----------------------------------------------------------------------
+### [[Basics of Recording, Analysis and Data Export|Basics of Recording, Analysis and Data Export]]
+> A detailed walkthrough of recording your first data and analysing it. A great place to start if you're new to AAA.
+---------------------------------------------------------------
+### [[Setting up your hardware correctly|Hardware Setup Guide]]
 > How to correctly set up and use your recording equipment.
------------------------------------------------------------
+------------------------------------------------------------------------------------
+### [Splining ultrasound and video automatically with DeepLabCut](https://github.com/articulateinstruments/DeepLabCut-for-Speech-Production)
+> Using an open source neural net to spline recordings in AAA using machine learning.
+-------------------------------------------------------------------------------------
