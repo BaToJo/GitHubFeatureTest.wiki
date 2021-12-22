@@ -15,7 +15,7 @@ Creating Things from Scratch
 ----------------------------
  - [[Create a new Project from scratch, or by copying an existing project|Create-Copy-Project]]
  - [[Create a new client for an existing project|Clients]]
- - Create prompts/labels to record
+ - [[Create prompts/labels to record|Prompt List]]
 
 Importing Data
 --------------
