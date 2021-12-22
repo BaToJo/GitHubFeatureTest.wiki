@@ -1,4 +1,4 @@
-[![Animation showing zooming, adding annotations and then deleting them](Pages/Basics-of-Recording-and-Analysis/annotation_add_delete_zoom.gif)](Pages/Basics-of-Recording-and-Analysis/annotation_add_delete_zoom.gif)
+[![Animation showing zooming, adding annotations and then deleting them](splash_screen.png)](splash_screen.png)
 
 > #### Welcome to the help information and documentation for _Articulate Assistant Advanced_!
 
