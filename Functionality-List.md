@@ -5,8 +5,8 @@ Navigating the User Interface
  - [[Change the layout of the user-interface (Task Windows)|Task Windows]]
  - [[Change which tools and displays are visible|Task Windows]]
  - [[Access the features and settings of a tool or display|Context Menus]]
- - [[Open a different client in a project|Open-Project-Client]]
- - [[Open a different recording for a client]]
+ - [[Open a different client in a project|Open Project Client]]
+ - [[Open a different recording for a client|Prompt List]]
  - [[Change general options and settings|General Settings]]
  - [[Change general audio settings|Audio Settings]]
  - [[Change the colours of coloured user-interface elements|Colors]]
@@ -14,20 +14,20 @@ Navigating the User Interface
 Creating Things from Scratch
 ----------------------------
  - [[Create a new Project from scratch, or by copying an existing project|Create-Copy-Project]]
- - Create a new client for an existing project
+ - [[Create a new client for an existing project|Clients]]
  - Create prompts/labels to record
 
 Importing Data
 --------------
- - [[Open an existing project|Open-Project-Client]]
- - Load an existing client in a project along with their associated recordings
- - Import raw data files into a project
+ - [[Open an existing project|Open Project Client]]
+ - [[Load an existing client in a project along with their associated recordings|Open Project Client]]
+ - [[Import raw data files into a project|Import Data]]
 
 Recording Data
 --------------
  - [[Make a recording using your connected instruments|Recording Data]]
  - [[Display text (prompts), images and videos to be visible to a client|Prompt Display]]
- - [[Time-synchronise data which was recorded simultaneously||Data Synchronisation]]
+ - [[Time-synchronise data which was recorded simultaneously|Data Synchronisation]]
 
 Playing and Viewing Data
 ------------------------
