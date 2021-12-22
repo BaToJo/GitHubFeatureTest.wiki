@@ -1,6 +1,6 @@
 ### [The main documentation on markdown is here.](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
-Here's a link to go back to the [[home page|hub]].
+Here's a wiki relative link to go back to the [[home page|home]].
 
 Below is an embedded .gif which if clicked links to a YouTube video:
 
