@@ -4,7 +4,7 @@ This friendly guide will walk you through making your first recording and analys
 
 When you first start AAA, it will probably look something like this:
 
-[![Image showing a common layout of AAA](Pages/Using-AAA-for-the-first-time/task_window_record_ultrasonic.gif)](Pages/Using-AAA-for-the-first-time/task_window_record_ultrasonic_alt.png)
+[![Image showing a common layout of AAA](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic.gif)](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic_alt.png)
 
 So what are we looking at here? AAA uses a [[simple drag-and-drop system|Task Windows]] to clip together useful tools and displays into one big window we can work with easily. In the above image there are 5 tools present: 
  - **[[Prompt List|Prompts List]]** _(Used to create and curate prompts and load recordings)_
@@ -19,15 +19,15 @@ Creating a new project
 ----------------------
 Alice is just starting her new research, so she wants to create a AAA project for it. She uses the menu at the top to select `Create/Copy Project` and then fills in the project details and the details of her participants. When she creates the project it is empty and contains no prompts. In AAA you _must_ have a prompt to record. To create some prompts, Alice right-clicks the empty prompts-list and selects `Edit Prompt List...`. This process is shown below.
 
-[![Animation showing creating a project and creating a prompt](Pages/Using-AAA-for-the-first-time/create_project.gif)](Pages/Using-AAA-for-the-first-time/create_prompt.gif)
+[![Animation showing creating a project and creating a prompt](Pages/Basics-of-Recording-and-Analysis/create_project.gif)](Pages/Basics-of-Recording-and-Analysis/create_prompt.gif)
 
 Recording Data
 --------------
-Alice is now ready to record her participant. She selects the prompt she wishes to record and tells her participant to start speaking when they hear a beep-sound; she then presses the [![record](Pages/Using-AAA-for-the-first-time/record_button.png)](Pages/Using-AAA-for-the-first-time/record_button.png) button, and AAA plays a beep as it begins. The recording can then be stopped by pressing the same button again, or it will stop automatically after a time has elapsed: this automatic timeout can be set in the menu bar at the top, `Options` -> `Settings` -> `Utterances`.
+Alice is now ready to record her participant. She selects the prompt she wishes to record and tells her participant to start speaking when they hear a beep-sound; she then presses the [![record](Pages/Basics-of-Recording-and-Analysis/record_button.png)](Pages/Basics-of-Recording-and-Analysis/record_button.png) button, and AAA plays a beep as it begins. The recording can then be stopped by pressing the same button again, or it will stop automatically after a time has elapsed: this automatic timeout can be set in the menu bar at the top, `Options` -> `Settings` -> `Utterances`.
 
 If Alice does not select a different prompt, she can press the record button again immediately to begin a second recording which will be stored in addition to previous recordings. All recordings she has made are displayed as filled checkboxes with an [![X](Pages/Prompt-List/Checkbox_filled.png)](Pages/Prompt-List/Checkbox_filled.png) to the left of each prompt. She can click on each of them to load the corresponding recording for feedback to the participant or for analysis. After Alice has shown the recordings to her participant, she clicks on the text of a prompt to prepare AAA for a new recording.
 
-Alice decides to move on to her next plan, which is to record simultaneous ultrasound, audio and camera data; she has [[all 3 recording devices correctly set up|Hardware Setup Guide]] but AAA is not showing any camera data. This is because AAA does not currently have any camera video related tools and displays visible, so Alice changes to a different [[task-window|Task Windows]] by using the horizontal row of Task Windows at the top of the screen and choosing `Record Ultrasonic plus Video`. This task-window contains tools and displays we are familiar with from before: the prompt list, prompt display, ultrasound display and timelines are present as before, but now in addition we have a video display and a video timeline too. Alice's recordings from earlier are still present in the prompt list. To keep things organized, Alice decides to make a separate prompt list for her simultaneous ultrasound, audio and video data, so she edits the [[prompt-list|Prompts List]] again by right-clicking it and this time she uses the menu at the top to select `List`->`New...` and creates a new empty list. She then uses the text box to the right to type in her new prompts, with each prompt on a new line, and presses `OK` when done. The recordings from earlier are still present, because those recordings are attached to this client _(participant)_. Alice now selects a new prompt in the list by clicking on its text, and presses [![record](Pages/Using-AAA-for-the-first-time/record_button.png)](Pages/Using-AAA-for-the-first-time/record_button.png).
+Alice decides to move on to her next plan, which is to record simultaneous ultrasound, audio and camera data; she has [[all 3 recording devices correctly set up|Hardware Setup Guide]] but AAA is not showing any camera data. This is because AAA does not currently have any camera video related tools and displays visible, so Alice changes to a different [[task-window|Task Windows]] by using the horizontal row of Task Windows at the top of the screen and choosing `Record Ultrasonic plus Video`. This task-window contains tools and displays we are familiar with from before: the prompt list, prompt display, ultrasound display and timelines are present as before, but now in addition we have a video display and a video timeline too. Alice's recordings from earlier are still present in the prompt list. To keep things organized, Alice decides to make a separate prompt list for her simultaneous ultrasound, audio and video data, so she edits the [[prompt-list|Prompts List]] again by right-clicking it and this time she uses the menu at the top to select `List`->`New...` and creates a new empty list. She then uses the text box to the right to type in her new prompts, with each prompt on a new line, and presses `OK` when done. The recordings from earlier are still present, because those recordings are attached to this client _(participant)_. Alice now selects a new prompt in the list by clicking on its text, and presses [![record](Pages/Basics-of-Recording-and-Analysis/record_button.png)](Pages/Basics-of-Recording-and-Analysis/record_button.png).
 
 Synchronizing data
 ------------------
@@ -37,7 +37,7 @@ To synchronize, Alice selects the first recording that she wishes to sync to loa
 
 Next, Alice right-clicks the ultrasound display and selects `Ultrasonic setup`->`Sync recording...`. As before, she clicks `Detect Rate` and then `Sync`. This will likely not have any visible effect, as having a PStretch connected should automatically synchronize ultrasound data to audio anyway, but this manual process ensures they are synchronized.
 
-[![Animation showing synchronization of video and ultrasound](Pages/Using-AAA-for-the-first-time/sync_video_ultrasound.gif)](Pages/Using-AAA-for-the-first-time/sync_video_ultrasound.gif)
+[![Animation showing synchronization of video and ultrasound](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)
 
 > How does it work?
 >  - One of the two audio channels records the microphone, and the other has an electronic signal on it.
@@ -49,19 +49,19 @@ Annotating Regions of Data
 --------------------------
 Alice wants to investigate formants for her research, so she wishes to annotate regions of her data with labels showing the formants. For this, she uses the [[Annotation tool|Annotation Tool]] in AAA, which is a powerful tool because it allows for many operations to be done on specific annotations, for example exporting splined videos and other subsets of data for all instances of a retroflex `ɻ`.
 
-[![Image showing an example of annotations](Pages/Using-AAA-for-the-first-time/annotation_example.png)](Pages/Using-AAA-for-the-first-time/annotation_example.png)
+[![Image showing an example of annotations](Pages/Basics-of-Recording-and-Analysis/annotation_example.png)](Pages/Basics-of-Recording-and-Analysis/annotation_example.png)
 
 First, Alice chooses a [[task-window|Task Windows]] which contains the Annotation tool, such as `Analyse Ultrasonic plus Video`. The [[Annotation tool|Annotation Tool]] lists all annotations for your current project, which you can filter and edit. 
 
-[![Image showing the annotation tool](Pages/Using-AAA-for-the-first-time/annotation_tool.png)](Pages/Using-AAA-for-the-first-time/annotation_tool.png)
+[![Image showing the annotation tool](Pages/Basics-of-Recording-and-Analysis/annotation_tool.png)](Pages/Basics-of-Recording-and-Analysis/annotation_tool.png)
 
 To add an annotation, click and drag within the audio timeline to select a region, then either right-click within the audio timeline and select `Add Annotation` _(and either select an existing annotation or choose `<new annotation>`)_ or click on the `Add` button in the Annotation tool. To zoom into a region of the recording to allow more precision, you can click and drag in the audio timeline and then right-click the selected region and click `Zoom`; to return to seeing the full recording, click anywhere in the audio timeline once so there is no region selected, then right-click and click `Zoom` similarly to before.
 
-[![Animation showing zooming, adding annotations and then deleting them](Pages/Using-AAA-for-the-first-time/annotation_add_delete_zoom.gif)](Pages/Using-AAA-for-the-first-time/annotation_add_delete_zoom.gif)
+[![Animation showing zooming, adding annotations and then deleting them](Pages/Basics-of-Recording-and-Analysis/annotation_add_delete_zoom.gif)](Pages/Basics-of-Recording-and-Analysis/annotation_add_delete_zoom.gif)
 
 Splining data
 -------------
 Alice wants to measure tongue movement during specific formants. In AAA you can create splines to follow the contours of the tongue or positions of other anatomy, allowing you to either place them manually or fit them automatically. Splines can then interact with other features of AAA, for example measuring the movement or curvature of a spline over time, or comparing splines.
 
-[![Animation showing a spline automatically fit to the tongue surface, as well as following the hyoid, mandible and short-tendon](Pages/Using-AAA-for-the-first-time/spline_demo.gif)](Pages/Using-AAA-for-the-first-time/spline_demo.gif)
+[![Animation showing a spline automatically fit to the tongue surface, as well as following the hyoid, mandible and short-tendon](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)
 
