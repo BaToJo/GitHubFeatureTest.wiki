@@ -1,4 +1,3 @@
-![](https://github.com/articulateinstruments/DeepLabCut-for-Speech-Production/raw/main/Installation_Instructions/Other_Files/Demo/demo.gif)
 [![Animation showing zooming, adding annotations and then deleting them](Pages/Basics-of-Recording-and-Analysis/annotation_add_delete_zoom.gif)](Pages/Basics-of-Recording-and-Analysis/annotation_add_delete_zoom.gif)
 
 Welcome to the help information and documentation for _Articulate Assistant Advanced_!
