@@ -1,4 +1,4 @@
-[![Animation showing zooming, adding annotations and then deleting them](splash_screen.png)](splash_screen.png)
+[![Image showing an example of data analysis](Pages/splash_screen.png)](Pages/splash_screen.png)
 
 > #### Welcome to the help information and documentation for _Articulate Assistant Advanced_!
 
