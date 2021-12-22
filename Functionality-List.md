@@ -4,7 +4,7 @@ Navigating the User Interface
 -----------------------------
  - [[Change the layout of the user-interface (Task Windows)|Task Windows]]
  - [[Change which tools and displays are visible|Task Windows]]
- - [[Seek through data / navigate data timelines|Timelines]]
+ - [[Accessing the features and settings of a tool or display|Context Menus]]
  - [[Open a different client in a project|Open-Project-Client]]
  - [[Open a different recording for a client]]
  - [[Change general options and settings|General Settings]]
@@ -29,9 +29,16 @@ Recording Data
  - [[Displaying text (prompts), images and videos to be visible to a client|Prompt Display]]
  - 
 
+Playing and Viewing Data
+------------------------
+ - [[Seek through data / navigate data timelines|Timelines]]
+ - [[Make the ultrasound image easier to understand|Ultrasonic Setup]]
+
 Adding Information to Data
 --------------------------
  - Add annotations to audio data
+ - Add splines to ultrasound and video data
+
 
 Analysing Data / Statistical Analysis
 -------------------------------------
