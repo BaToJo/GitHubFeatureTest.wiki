@@ -47,7 +47,7 @@ Next, Alice right-clicks the ultrasound display and selects `Ultrasonic setup`->
 
 Annotating Regions of Data
 --------------------------
-Alice wants to investigate formants for her research, so she wishes to annotate regions of her data with labels showing the formants. For this, she uses the [[Annotation tool|Annotation Tool]] in AAA, which is a powerful tool because it allows for many operations to be done on specific annotations, for example exporting splined videos and other subsets of data for all instances of a retroflex `ɻ`.
+Alice wants to investigate phonemes for her research, so she wishes to annotate regions of her data with labels showing the phonemes. For this, she uses the [[Annotation tool|Annotation Tool]] in AAA, which is a powerful tool because it allows for many operations to be done on specific annotations, for example exporting splined videos and other subsets of data for all instances of a retroflex `ɻ`.
 
 [![Image showing an example of annotations](Pages/Basics-of-Recording-and-Analysis/annotation_example.png)](Pages/Basics-of-Recording-and-Analysis/annotation_example.png)
 
@@ -61,7 +61,7 @@ To add an annotation, click and drag within the audio timeline to select a regio
 
 Splining data
 -------------
-Alice wants to measure tongue movement during specific formants. In AAA you can create splines to follow the contours of the tongue or positions of other anatomy, allowing you to either place them manually or fit them automatically. Splines can then interact with other features of AAA, for example measuring the movement or curvature of a spline over time, or comparing splines.
+Alice wants to measure tongue movement during specific phonemes. In AAA you can create splines to follow the contours of the tongue or positions of other anatomy, allowing you to either place them manually or fit them automatically. Splines can then interact with other features of AAA, for example measuring the movement or curvature of a spline over time, or comparing splines.
 
 [![Animation showing a spline automatically fit to the tongue surface, as well as following the hyoid, mandible and short-tendon](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)
 
