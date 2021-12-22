@@ -1,7 +1,10 @@
 ----------------------------------------------------------------------
 ### [[Basics of Recording, Analysis and Data Export|Basics of Recording, Analysis and Data Export]]
 > A detailed walkthrough of recording your first data and analysing it. A great place to start if you're new to AAA.
------------------------------------------------------
-### [[Setting up your hardware|Hardware Setup Guide]]
+---------------------------------------------------------------
+### [[Setting up your hardware correctly|Hardware Setup Guide]]
 > How to correctly set up and use your recording equipment.
------------------------------------------------------------
+------------------------------------------------------------------------------------
+### [[Splining ultrasound and video automatically with DeepLabCut|DeepLabCut Guide]]
+> Using an open source neural net to spline recordings using machine learning.
+------------------------------------------------------------------------------
