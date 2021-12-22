@@ -2,8 +2,11 @@ _(Wherever "client" is referred to, this refers to the recorded individual in a 
 
 Navigating the User Interface
 -----------------------------
- - [[Changing the layout of the user-interface (Task Windows)|Task Windows]]
- - [[Changing which tools and displays are visible|Task Windows]]
+ - [[Change the layout of the user-interface (Task Windows)|Task Windows]]
+ - [[Change which tools and displays are visible|Task Windows]]
+ - [[Change general options and settings|General Settings]]
+ - [[Change general audio settings|Audio Settings]]
+ - [[Change the colours of coloured user-interface elements|Colors]]
 
 Creating Things from Scratch
 ----------------------------
@@ -24,11 +27,10 @@ Adding Information to Data
 --------------------------
  - Add annotations to audio data
 
-
 Analysing Data / Statistical Analysis
 -------------------------------------
- - Statistically analyse and compare splines (((File->Spline Workspace)))
- - 
+ - [[Create measurements and statistical analyses of data|Analysis Values]]
+ - [[Statistically analyse and compare splines|Spline Workspace]]
 
 Exporting Data
 --------------
@@ -39,4 +41,8 @@ Exporting Data
  - Batch export all data in a project in one operation
  - Export data as comma separated variables (CSV)
 
-
+Troubleshooting Problems
+------------------------
+ - [Get help with a problem you can't solve](https://github.com/BaToJo/GitHubFeatureTest/discussions)
+ - [Report a bug, error or crash](https://github.com/BaToJo/GitHubFeatureTest/issues?q=is%3Aissue+is%3Aopen+label%3Abug+sort%3Acomments-desc)
+ - [Suggest a new feature you think would improve the software](https://github.com/BaToJo/GitHubFeatureTest/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+sort%3Acomments-desc)
