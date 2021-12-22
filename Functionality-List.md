@@ -45,4 +45,4 @@ Troubleshooting Problems
 ------------------------
  - [Get help with a problem you can't solve](https://github.com/BaToJo/GitHubFeatureTest/discussions)
  - [Report a bug, error or crash](https://github.com/BaToJo/GitHubFeatureTest/issues?q=is%3Aissue+is%3Aopen+label%3Abug+sort%3Acomments-desc)
- - [Suggest a new feature you think would improve the software](https://github.com/BaToJo/GitHubFeatureTest/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+sort%3Acomments-desc)
+ - [Suggest a change or a new feature you think would improve the software](https://github.com/BaToJo/GitHubFeatureTest/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+sort%3Acomments-desc)
