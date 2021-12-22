@@ -6,5 +6,5 @@
 > How to correctly set up and use your recording equipment.
 ------------------------------------------------------------------------------------
 ### [Splining ultrasound and video automatically with DeepLabCut](https://github.com/articulateinstruments/DeepLabCut-for-Speech-Production)
-> Using an open source neural net to spline recordings using machine learning.
-------------------------------------------------------------------------------
+> Using an open source neural net to spline recordings in AAA using machine learning.
+-------------------------------------------------------------------------------------
