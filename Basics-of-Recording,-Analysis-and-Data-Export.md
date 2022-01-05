@@ -41,6 +41,9 @@ Next, Alice right-clicks the ultrasound display and selects `Ultrasonic setup`->
 
 [![Animation showing synchronization of video and ultrasound](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)
 
+A synchronized video should briefly show a white square in the top-left corner of the video for the duration of the large pulse on the audio sync channel (one of the two sound channels), as shown below:
+[![Animation showing the sync pulse and white sync square](Pages/Basics-of-Recording-and-Analysis/sync_square.gif)](Pages/Basics-of-Recording-and-Analysis/sync_video_square.gif)
+
 > How does it work?
 >  - One of the two audio channels records the microphone, and the other has an electronic signal on it.
 >  - The signal starts with a beep, then after a pause it starts a tone.
