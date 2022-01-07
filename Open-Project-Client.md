@@ -21,4 +21,4 @@ How can I find it?
 ------------------
 In the main window of AAA, use the menu bar at the top to select `File`->`Open Project/Client...`
 
-[![Image showing the Open Project Client dialog](Pages/Open-Project-Client/openProjectClient_menubar.png)](Pages/Open-Project-Client/openProjectClient_menubar.png)
+[![Image showing the Open Project Client dialog](Pages/Open-Project-Client/openProjectClient_menuBar.png)](Pages/Open-Project-Client/openProjectClient_menuBar.png)
