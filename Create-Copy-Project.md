@@ -14,7 +14,7 @@ In this dialog you can choose to either create a new project or modify an existi
 
 If you press the button `Set as default project root` then AAA will remember the currently listed folder path so next time you open any dialogs to select a project it will show that folder by default.
 
-If you want to copy clients into an existing project, first open the project you want to copy clients from, then use this Create/Copy Project dialog and use the `Select Project` drop-down menu to select the project you want to paste the clients into. Then, press the `Select Clients` button and click the checkboxes to the left of each client name to select as many clients as you want. If you select only one client then extra tabs will appear allowing you to choose a subset of recordings for that client.
+If you want to copy clients into an existing project, first open the project you want to copy clients from, then use this Create/Copy Project dialog and use the `Select Project` drop-down menu to select the project you want to paste the clients into. Then, press the `Select Clients` button and click the checkboxes to the left of each client name to select as many clients as you want. If you select only one client then extra tabs will appear allowing you to choose a subset of recordings for that client. You can select multiple things at the same time by holding the **Shift** key while clicking each one.
 
 [![Animation showing clients and a subset of recordings being selected](Pages/Create-Copy-Project/createCopyProject_clientSelect_small.gif)](Pages/Create-Copy-Project/createCopyProject_clientSelect_large.gif)
 
