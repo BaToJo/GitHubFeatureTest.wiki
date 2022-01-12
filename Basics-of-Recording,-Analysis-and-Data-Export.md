@@ -1,3 +1,11 @@
+> ## Contents
+> 1. [Understanding the user interface](#welcome-to-articulate-assistant-advanced)
+> 2. [How to create a new project](#creating-a-new-project)
+> 3. [How to record new data](#recording-data)
+> 4. [How to synchronize audio, ultrasound and video](#synchronizing-data)
+> 5. [How to annotate regions of data with labels](#annotating-regions-of-data)
+> 6. [How to fit splines to data](#splining-data)
+-----------------------------------------
 Welcome to Articulate Assistant Advanced! 
 -----------------------------------------
 This friendly guide will walk you through making your first recording and analysing it. For examples, we will follow Alice as she uses AAA with an ultrasound probe, camera and microphone to record a young participant speaking some sentences. If you are using equipment supplied by _Articulate Instruments_, you can read this [[guide on how to set up your hardware correctly|Hardware Setup Guide]] before you begin.
