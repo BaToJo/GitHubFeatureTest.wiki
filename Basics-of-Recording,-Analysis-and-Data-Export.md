@@ -1,3 +1,11 @@
+> ## Contents
+> 1. [Understanding the user interface](#welcome-to-articulate-assistant-advanced)
+> 2. [How to create a new project](#creating-a-new-project)
+> 3. [How to record new data](#recording-data)
+> 4. [How to synchronize audio, ultrasound and video](#synchronizing-data)
+> 5. [How to annotate regions of data with labels](#annotating-regions-of-data)
+> 6. [How to fit splines to data](#splining-data)
+-----------------------------------------
 Welcome to Articulate Assistant Advanced! 
 -----------------------------------------
 This friendly guide will walk you through making your first recording and analysing it. For examples, we will follow Alice as she uses AAA with an ultrasound probe, camera and microphone to record a young participant speaking some sentences. If you are using equipment supplied by _Articulate Instruments_, you can read this [[guide on how to set up your hardware correctly|Hardware Setup Guide]] before you begin.
@@ -23,7 +31,7 @@ Alice is just starting her new research, so she wants to create a AAA project fo
 
 Recording Data
 --------------
-Alice is now ready to record her participant. She selects the prompt she wishes to record and tells her participant to start speaking when they hear a beep-sound; she then presses the [![record](Pages/Basics-of-Recording-and-Analysis/record_button.png)](Pages/Basics-of-Recording-and-Analysis/record_button.png) button, and AAA plays a beep as it begins. The recording can then be stopped by pressing the same button again, or it will stop automatically after a time has elapsed: this automatic timeout can be set in the menu bar at the top, `Options` -> `Settings` -> `Utterances`.
+Alice is ready to record her participant. Using the prompt-list she selects the prompt she wishes to record and tells her participant to start speaking when they hear a beep-sound; she then presses the [![record](Pages/Basics-of-Recording-and-Analysis/record_button.png)](Pages/Basics-of-Recording-and-Analysis/record_button.png) button at the bottom of the screen, and AAA plays a beep as it begins. The recording can then be stopped by pressing the same button again, or it will stop automatically after a time has elapsed: this automatic timeout can be set in the menu bar at the top, `Options` -> `Settings` -> `Utterances`.
 
 If Alice does not select a different prompt, she can press the record button again immediately to begin a second recording which will be stored in addition to previous recordings. All recordings she has made are displayed as filled checkboxes with an [![X](Pages/Prompt-List/Checkbox_filled.png)](Pages/Prompt-List/Checkbox_filled.png) to the left of each prompt. She can click on each of them to load the corresponding recording for feedback to the participant or for analysis. After Alice has shown the recordings to her participant, she clicks on the text of a prompt to prepare AAA for a new recording.
 
@@ -60,13 +68,30 @@ First, Alice chooses a [[task-window|Task Windows]] which contains the Annotatio
 
 [![Image showing the annotation tool](Pages/Basics-of-Recording-and-Analysis/annotation_tool.png)](Pages/Basics-of-Recording-and-Analysis/annotation_tool.png)
 
-To add an annotation, click and drag within the audio timeline to select a region, then either right-click within the audio timeline and select `Add Annotation` _(and either select an existing annotation or choose `<new annotation>`)_ or click on the `Add` button in the Annotation tool. To zoom into a region of the recording to allow more precision, you can click and drag in the audio timeline and then right-click the selected region and click `Zoom`; to return to seeing the full recording, click anywhere in the audio timeline once so there is no region selected, then right-click and click `Zoom` similarly to before.
+To add an annotation, click and drag within the audio timeline to select a region, then either right-click within the audio timeline and select `Add Annotation` _(and either select an existing annotation or choose `<new annotation>`)_ or click on the `Add` button in the Annotation tool. Next, type the label for the annotation in and then press the enter-key. 
+
+To zoom into a region of the recording to allow more precision, you can click and drag in the audio timeline and then right-click the selected region and click `Zoom`; to return to seeing the full recording, click anywhere in the audio timeline once so there is no region selected, then right-click and click `Zoom` similarly to before.
 
 [![Animation showing zooming, adding annotations and then deleting them](Pages/Basics-of-Recording-and-Analysis/annotation_add_delete_zoom.gif)](Pages/Basics-of-Recording-and-Analysis/annotation_add_delete_zoom.gif)
 
 Splining data
 -------------
-Alice wants to measure tongue movement during specific phonemes. In AAA you can create splines to follow the contours of the tongue or positions of other anatomy, allowing you to either place them manually or fit them automatically. Splines can then interact with other features of AAA, for example measuring the movement or curvature of a spline over time, or comparing splines.
+Alice wants to measure tongue shape during specific phonemes. In AAA you can create splines to follow the contours of the tongue or positions of other anatomy, allowing you to either place them manually or fit them automatically. Splines can then interact with other features of AAA, for example measuring the movement or shape of a spline over time, or comparing splines.
 
 [![Animation showing a spline automatically fit to the tongue surface, as well as following the hyoid, mandible and short-tendon](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)
+
+Splines are useful for many kinds of analysis: they are mostly used to track the position and shape of anatomy over time (eg. match the contour of the tongue surface) or act as a fiducial (a reference) for data analysis.
+
+There are two kinds of spline in AAA:
+ - **Fan Splines** = These use polar coordinates originating from the ultrasound probe: measurements are in angle and distance from the probe.
+   > - A fan spline can **NOT** double-back on itself, such as occurs for the shape of the tongue surface in a retroflex `ɻ`, but a 2D spline can.
+   > - Fan splines can be used with the Spline Workspace (a suite of tools for comparing and analysing tongue-surface splines) but 2D splines cannot, and fan splines can be manually fit to tongues and adjusted very quickly.
+   > - The built-in analysis tools for polar coordinates can only be performed on fan splines, such as measuring how the closest point between the tongue surface and the mouth roof changes over time.
+   > - Can be automatically batch fit to the tongue surface very quickly with built-in tools in AAA.
+ - **2D Splines** = These use euclidian coorinates: measurements are in _x_, _y_ and pythagorean distances relative to the visible area.
+   > - 2D splines allow for any shape, including looping back and intersecting itself.
+   > - The built-in analysis tools for euclidian coordinates can only be performed on 2D splines, such as measuring euclidian distances and angles between the knots of two splines or calculating mean-square-distance.
+   > - 2D splines can be used for some polar analysis from a different origin, for example approximating Genioglossus muscles relative to the short-tendon.
+   > - Can be automatically batch fit to tongue anatomy with external tools outside AAA, such as DeepLabCut and other machine learning; such external tools can only fit 2D splines and cannot fit fan splines.
+ - Both types of spline can be used for shape-based analysis, for example calculating the dorsum excursion index or the number of inflections.
 

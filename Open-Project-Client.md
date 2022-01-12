@@ -13,6 +13,8 @@ In this dialog you can select a project on your computer or an external storage 
 
 [![Image showing the Open Project Client dialog](Pages/Open-Project-Client/openProjectClient_dropdown.png)](Pages/Open-Project-Client/openProjectClient_dropdown.png)
 
+If you press the button `Set as default project root` then AAA will remember the currently listed folder path so next time you open any dialogs to select a project it will show that folder by default.
+
 When you select a project, you must then select a client to load. Click on any client in the list below and then press `Open` to load that client and all their recordings and data.
 
 [![Image showing the Open Project Client dialog](Pages/Open-Project-Client/openProjectClient_clientSelect_small.png)](Pages/Open-Project-Client/openProjectClient_clientSelect_large.png)
@@ -21,4 +23,4 @@ How can I find it?
 ------------------
 In the main window of AAA, use the menu bar at the top to select `File`->`Open Project/Client...`
 
-[![Image showing the Open Project Client dialog](Pages/Open-Project-Client/openProjectClient_menubar.png)](Pages/Open-Project-Client/openProjectClient_menubar.png)
+[![Image showing the Open Project Client dialog](Pages/Open-Project-Client/openProjectClient_menuBar.png)](Pages/Open-Project-Client/openProjectClient_menuBar.png)
