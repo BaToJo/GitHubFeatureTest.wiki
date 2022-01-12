@@ -1,10 +1,11 @@
 > ## Contents
-> 1. [Understanding the user interface](#welcome-to-articulate-assistant-advanced)
-> 2. [How to create a new project](#creating-a-new-project)
-> 3. [How to record new data](#recording-data)
-> 4. [How to synchronize audio, ultrasound and video](#synchronizing-data)
-> 5. [How to annotate regions of data with labels](#annotating-regions-of-data)
-> 6. [How to fit splines to data](#splining-data)
+> 1. [[Setting up your equipment|Hardware Setup Guide]]
+> 2. [Understanding the AAA user interface](#welcome-to-articulate-assistant-advanced)
+> 3. [How to create a new project](#creating-a-new-project)
+> 4. [How to record new data](#recording-data)
+> 5. [How to synchronize audio, ultrasound and video](#synchronizing-data)
+> 6. [How to annotate regions of data with labels](#annotating-regions-of-data)
+> 7. [How to fit splines to data](#splining-data)
 -----------------------------------------
 Welcome to Articulate Assistant Advanced! 
 -----------------------------------------
