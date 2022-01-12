@@ -4,7 +4,7 @@ The Window Designer, also known as the "Designer" or "Task Window editor" is a t
 
 What can it do?
 ---------------
-When you open the designer AAA changes into design mode, in which you can manipulate the tools and displays that comprise a task window. Each element has a small square symbol in the top-left corner which you can click-and-drag to move it to a new position or pop it out from the window into its own sub-window. You can add new tools and displays from the designer drop-down menu. You can remove elements by using the top-left square to drag them out into their own window, then closing the window.
+When you open the designer AAA changes into design mode, in which you can manipulate the tools and displays that comprise a task window. Each element has a small square symbol in the top-left corner which you can click-and-drag to move it to a new position or pop it out from the window into its own sub-window. You can add new tools and displays from the designer drop-down menu. You can remove an element by double-clicking its top-left square or click-dragging it out into its own window, then closing the window.
 
 [![Animation showing elements being moved and inserted](Pages/Designer/designer_pop_move.gif)](Pages/Designer/designer_pop_move.gif)
 
