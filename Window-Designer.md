@@ -17,3 +17,8 @@ How can I find it?
 Right-click on the title bar next to the octopus logo, and select `Design`.
 
 [![Animation showing how to open the designer](Pages/Designer/designer_open_1x3.gif)](Pages/Designer/designer_open_1x3.gif)
+
+-----------------
+Technical details
+-----------------
+> Each task window is stored on your computer as a _.esu_ file in the same directory as the AAA executable. These files can be individually copied to back them up or sent by email, etc. AAA scans for the presence of _.esu_ files when it starts up, but does not scan again until the next program startup. 
