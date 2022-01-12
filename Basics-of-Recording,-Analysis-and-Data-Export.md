@@ -78,7 +78,7 @@ To zoom into a region of the recording to allow more precision, you can click an
 
 Splining data
 -------------
-Alice wants to measure tongue shape during specific phonemes. In AAA you can create splines to follow the contours of the tongue or positions of other anatomy, allowing you to either place them manually or fit them automatically. Splines can then interact with other features of AAA, for example measuring the movement or shape of a spline over time, or comparing splines.
+Alice wants to measure tongue shape during specific phonemes. In AAA you can create [[splines|Splines]] to follow the contours of the tongue or positions of other anatomy, allowing you to either place them manually or fit them automatically. Splines can then interact with other features of AAA, for example measuring the movement or shape of a spline over time, or comparing splines.
 
 [![Animation showing a spline automatically fit to the tongue surface, as well as following the hyoid, mandible and short-tendon](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)
 
