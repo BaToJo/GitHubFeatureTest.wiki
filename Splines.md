@@ -7,7 +7,8 @@ Splines are lines and curves made of points (aka. knots) joined together. They a
 There are two kinds of spline in AAA:
  - **Fan Splines** = These use polar coordinates originating from the ultrasound probe: measurements are in angle and distance from the probe.
    > - A fan spline can **NOT** double-back on itself, such as occurs for the shape of the tongue surface in a retroflex `ɻ`, but a 2D spline can.
-   > - Fan splines can be used with the Spline Workspace _(a suite of tools for comparing and analysing tongue-surface splines)_ but 2D splines cannot, and fan splines can be manually fit to tongues very quickly.
+   > - Fan splines can be used with the Spline Workspace _(a suite of tools for comparing and analysing tongue-surface splines)_ but 2D splines cannot. 
+   > - Fan splines can be manually fit to tongues very quickly.
    > - The built-in analysis tools for polar coordinates can only be performed on fan splines, such as measuring how the closest point between the tongue surface and the mouth roof changes over time.
    > - Can be automatically batch fit to the tongue surface very quickly with built-in tools in AAA.
  - **2D Splines** = These use euclidian coorinates: measurements are in _x_, _y_ and pythagorean distances relative to the visible area.
