@@ -31,7 +31,7 @@ What can they do, and how can I find them?
 - Most analysis and comparison tools can be found under [[Analysis Values|Analysis Values]]. 
 - Additional comparisons can be performed on Fan Splines using the [[Spline Workspace|Spline Workspace]].
 
------------------
+----------------------
 > ## Technical details
 > Splines are defined as a contiguous sequence of knots (points), with each knot joined to the next with a bicubic interpolated curved line.
 > 
