@@ -15,7 +15,7 @@ There are two kinds of spline in AAA:
    > - The built-in analysis tools for euclidian coordinates can only be performed on 2D splines, such as measuring euclidian distances and angles between the knots of two splines or calculating mean-square-distance.
    > - 2D splines can be used for some polar analysis from a different origin, for example approximating Genioglossus muscles relative to the short-tendon.
    > - Can be automatically batch fit to tongue anatomy with external tools outside AAA, such as DeepLabCut and other machine learning; such external tools can only fit 2D splines and cannot fit fan splines.
-   > - Are useful for splining video camera data, such as in analysis of lip position/shape.
+   > - Splining of video camera data, such as in analysis of lip position/shape, must be done with 2D splines.
  - Both types of spline can be used for shape-based analysis, for example calculating the dorsum excursion index or the number of inflections, and both types of spline can be manually adjusted at any time.
 
 What can they do, and how can I find them?
