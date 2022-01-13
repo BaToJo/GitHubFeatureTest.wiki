@@ -35,6 +35,6 @@ What can they do, and how can I find them?
 > ## Technical details
 > Splines are defined as a contiguous sequence of knots (points), with each knot joined to the next with a bicubic interpolated curved line.
 > 
-> Fan splines always have a fixed number of knots (points), which is equal to the number of fan-lines originating from the virtual probe origin. Each knot on a fan spline must exist somewhere along its radial line. 
+> Fan splines always have a fixed number of knots, which is equal to the number of fan-lines originating from the virtual probe origin. Each knot on a fan spline must exist somewhere along its radial line. 
 > 
 > 2D Splines can have any number of knots and each knot can exist anywhere in the visible 2D euclidian space. 
