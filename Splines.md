@@ -17,8 +17,15 @@ There are two kinds of spline in AAA:
    > - Can be automatically batch fit to tongue anatomy with external tools outside AAA, such as DeepLabCut and other machine learning; such external tools can only fit 2D splines and cannot fit fan splines.
  - Both types of spline can be used for shape-based analysis, for example calculating the dorsum excursion index or the number of inflections, and both types of spline can be manually adjusted at any time.
 
-What can they do?
------------------
-
-How can I find them?
---------------------
+What can they do, and how can I find them?
+------------------------------------------
+### Create and edit splines
+- Use the [[Edit Splines dialog|Edit Splines]].
+### Automatically fit splines
+- For 2D Splines: You can use powerful 3rd-party machine learning tools like [DeepLabCut](https://github.com/articulateinstruments/DeepLabCut-for-Speech-Production) to automatically fit 2D Splines
+- For Fan Splines: You can use the very fast tools built-in to AAA, which can be found in the [[Edit Splines dialog|Edit Splines]].
+### Import splines from outside AAA
+- To import splines such as backups or splines generated using 3rd-party tools, use the [[spline import dialog|Import Splines]].
+### Analyse and compare splines
+- Most analysis and comparison tools can be found under [[Analysis Values|Analysis Values]]. 
+- Additional comparisons can be performed on Fan Splines using the [[Spline Workspace|Spline Workspace]].
