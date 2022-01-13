@@ -9,8 +9,8 @@ There are two kinds of spline in AAA:
    > - A fan spline can **NOT** double-back on itself, such as occurs for the shape of the tongue surface in a retroflex `ɻ`, but a 2D spline can.
    > - Fan splines can be used with the Spline Workspace _(a suite of tools for comparing and analysing tongue-surface splines)_ but 2D splines cannot. 
    > - Fan splines can be manually fit to tongues very quickly.
-   > - The built-in analysis tools for polar coordinates can only be performed on fan splines, such as measuring how the closest point between the tongue surface and the mouth roof changes over time.
-   > - Can be automatically batch fit to the tongue surface very quickly with built-in tools in AAA.
+   > - Can be automatically batch fit to the tongue surface quickly with built-in tools in AAA.
+   > - The built-in analysis tools for polar coordinates can only be performed on fan splines, such as measuring how the closest point between the tongue     surface and the mouth roof changes over time.
  - **2D Splines** = These use euclidian coorinates: measurements are in _x_, _y_ and pythagorean distances relative to the visible area.
    > - 2D splines allow for any shape, including looping back and intersecting itself.
    > - The built-in analysis tools for euclidian coordinates can only be performed on 2D splines, such as measuring euclidian distances and angles between the knots of two splines or calculating mean-square-distance.
