@@ -20,7 +20,7 @@ There are two kinds of spline in AAA:
 
 What can they do, and how can I find them?
 ------------------------------------------
-### Create and edit splines
+### Create, edit and change the appearance of splines
 - Use the [[Edit Splines dialog|Edit Splines]].
 ### Automatically fit splines
 - For 2D Splines: You can use powerful 3rd-party machine learning tools like [DeepLabCut](https://github.com/articulateinstruments/DeepLabCut-for-Speech-Production) to automatically fit 2D Splines
