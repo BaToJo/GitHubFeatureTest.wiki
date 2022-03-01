@@ -44,7 +44,7 @@ Each model should be a folder containing:
 
 Please put each such folder inside the `\DLCModels` folder in your AAA directory. An example of correct folder structure is below.
 
-[![Example of correct file directory structure for installing Deep Lab Cut models](Pages/Using-DeepLabCut-in-AAA/Model_Folder_Structure.png)](Pages/Using-DeepLabCut-in-AAA/Model_Folder_Structure.png)
+[![Example of correct file directory structure for installing Deep Lab Cut models](Pages/Using-DeepLabCut-in-AAA/Model_Folder_Structure_Small.png)](Pages/Using-DeepLabCut-in-AAA/Model_Folder_Structure.png)
 
 If no `\DLCModels` folder exists you may not be running a recent enough version of AAA to support integrated DeepLabCut. Consider [updating your AAA version](http://www.articulateinstruments.com/downloads/). 
 
