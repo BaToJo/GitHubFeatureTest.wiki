@@ -26,5 +26,13 @@ DeepLabCut is a powerful but often complicated software tool. Many people strugg
 
 If this is your first time using DeepLabCut, you will first need to manually install a free open-source software tool called [Anaconda](https://docs.conda.io/en/latest/miniconda.html) (approx. 400MB hard drive space needed). It is a popular data science tool which AAA will communicate with automatically to install, update and run DeepLabCut. If you already have a full version of Anaconda installed you can use that instead. 
 
-The next time you are using AAA and open its DeepLabCut settings menu (either from the Edit Splines dialog or from the live tracker tabs of Ultrasonic Setup or Video Setup) you will be presented with a few options. You will also see a place where you should type in the full path to your Anaconda directory (with no trailing backslash).
+When you are using AAA and open its DeepLabCut settings menu (either from the Edit Splines dialog or from the live tracker tabs of Ultrasonic Setup or Video Setup) you will be presented with a few options. One of them will be a place where you should type in the full path to your Anaconda directory (with no trailing backslash):
+
 [![Image showing where to type the full path to your installed Anaconda directory into the AAA DeepLabCut options menu](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_path.png)](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_settings.png)
+
+----------------------------
+Installing DeepLabCut models
+----------------------------
+You must make a Model available to DeepLabCut or it cannot analyse data. A Model is trained on a specific task, for example annotating tongue and mouth anatomy from mid-sagittal ultrasound images, or annotating lips from camera images captured facing the front of the mouth. 
+
+If you have used DeepLabCut before, you can use models which you have trained or used previously with AAA, but to use them you must first convert them to DeepLabCut-Live format. [Official documentation on this can be found here.](https://deeplabcut.github.io/DeepLabCut/docs/HelperFunctions.html#new-model-export-function) For example: if your DLC model was in `C:\MyModel` then you could use the command `deeplabcut.export_model("C:\MyModel\config.yaml", iteration=None, shuffle=1, trainingsetindex=0, snapshotindex=None, TFGPUinference=True, overwrite=False, make_tar=True)` substituting the other arguments with your own settings. It would then export the model to the folder `C:\MyModel\exported-models`. It may require the folder `\exported-models` to **NOT** exist or the process might fail.
