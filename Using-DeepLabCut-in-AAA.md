@@ -36,14 +36,14 @@ DeepLabCut is a powerful but often complicated software tool. Many people strugg
 
 If this is your first time using DeepLabCut, you will first need to manually install a free open-source software tool called [Anaconda](https://docs.conda.io/en/latest/miniconda.html) (approx. 400MB hard drive space needed). It is a popular data science tool which AAA will automatically communicate with to install, update and run DeepLabCut. If you already have a full version of Anaconda installed you can use that instead. 
 
-When you are using AAA and open its DeepLabCut settings menu (either from the Edit Splines dialog or from the live tracker tabs of Ultrasonic Setup or Video Setup) you will be presented with a few options. One of them will be a place where you should type in the full path to your Anaconda directory (with no trailing backslash):
+In AAA, you can open the DeepLabCut settings menu either from the `Edit Splines` dialog or from the `Live Tracker` tabs of `Ultrasonic Setup` or `Video Setup`. (These can be accessed by right-clicking on an ultrasound or video display). You will be presented with a few options: one of them will be a place where you should type in the full path to your Anaconda directory (with no trailing backslash):
 
 [![Image showing where to type the full path to your installed Anaconda directory into the Articulate Assistant Advanced Deep Lab Cut options menu](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_path.png)](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_settings.png)
 
 ----------------------------
 Installing DeepLabCut models
 ----------------------------
-You must make a Model available to DeepLabCut or it cannot analyse data. Each Model is trained to perform a specific task, for example annotating tongue and mouth anatomy from mid-sagittal ultrasound images, or annotating lips from camera images captured facing the front of the mouth. 
+You must make at least one Model available to AAA or else it cannot use DeepLabCut to analyse data. Each Model is trained to perform a specific task, for example annotating tongue and mouth anatomy from mid-sagittal ultrasound images, or annotating lips from camera images captured facing the front of the mouth. 
 
 Models trained by Articulate Instruments for use in speech production analysis and visual feedback are available for free download here. Over time the models available here may be updated to improve accuracy or performance, or new models might be added to perform different analyses. 
 
