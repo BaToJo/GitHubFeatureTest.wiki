@@ -38,7 +38,7 @@ If this is your first time using DeepLabCut, you will first need to manually ins
 
 In AAA, you can open the DeepLabCut settings menu either from the `Edit Splines` dialog or from the `Live Tracker` tabs of `Ultrasonic Setup` or `Video Setup`. (These can be accessed by right-clicking on an ultrasound or video display). You will be presented with a few options: one of them will be a place where you should type in the full path to your Anaconda directory (with no trailing backslash):
 
-[![Image showing where to type the full path to your installed Anaconda directory into the Articulate Assistant Advanced Deep Lab Cut options menu](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_path.png)](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_settings.png)
+[![Image showing where to type the full path to your installed Anaconda directory into the Articulate Assistant Advanced Deep Lab Cut options menu](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_path_small.png)](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_settings.png)
 
 If you have a [CUDA compatible GPU](https://en.wikipedia.org/wiki/CUDA) then you should install the [CUDA drivers](https://developer.nvidia.com/cuda-downloads).
 
