@@ -1,6 +1,16 @@
 > ## Contents
 > 2. [Introduction](#what-is-deepLabCut)
 > 3. [Glossary of terms](#glossary)
+> 4. [First-time Setup](#using-deeplabcut-for-the-first-time)
+> 5. [Installing DeepLabCut Models](#installing-deeplabcut-models)
+-------------------
+System Requirements
+-------------------
+To use DeepLabCut for AAA, you will need:
+ - Windows 10 or later (Windows 7 or 8 might work but are not officially supported; use at your own risk).
+ - 3.57 GB space on your hard drive to install downloaded software to.
+ - Analysing recorded data should work on any computer, but if you want real-time tracking as well then you will need a [CUDA compatible GPU](https://en.wikipedia.org/wiki/CUDA) in your computer, and having one will also massively speed up data analysis.
+
 -------------------
 What is DeepLabCut? 
 -------------------
@@ -24,16 +34,18 @@ Using DeepLabCut for the first time
 -----------------------------------
 DeepLabCut is a powerful but often complicated software tool. Many people struggle a lot with their first time using it. To make life easier, AAA handles most of the complicated stuff automatically so you can work with a much simpler interface. 
 
-If this is your first time using DeepLabCut, you will first need to manually install a free open-source software tool called [Anaconda](https://docs.conda.io/en/latest/miniconda.html) (approx. 400MB hard drive space needed). It is a popular data science tool which AAA will communicate with automatically to install, update and run DeepLabCut. If you already have a full version of Anaconda installed you can use that instead. 
+If this is your first time using DeepLabCut, you will first need to manually install a free open-source software tool called [Anaconda](https://docs.conda.io/en/latest/miniconda.html) (approx. 400MB hard drive space needed). It is a popular data science tool which AAA will automatically communicate with to install, update and run DeepLabCut. If you already have a full version of Anaconda installed you can use that instead. 
 
-When you are using AAA and open its DeepLabCut settings menu (either from the Edit Splines dialog or from the live tracker tabs of Ultrasonic Setup or Video Setup) you will be presented with a few options. One of them will be a place where you should type in the full path to your Anaconda directory (with no trailing backslash):
+In AAA, you can open the DeepLabCut settings menu either from the `Edit Splines` dialog or from the `Live Tracker` tabs of `Ultrasonic Setup` or `Video Setup`. (These can be accessed by right-clicking on an ultrasound or video display). You will be presented with a few options: one of them will be a place where you should type in the full path to your Anaconda directory (with no trailing backslash):
 
 [![Image showing where to type the full path to your installed Anaconda directory into the Articulate Assistant Advanced Deep Lab Cut options menu](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_path.png)](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_settings.png)
+
+If you have a [CUDA compatible GPU](https://en.wikipedia.org/wiki/CUDA) then you should install the [CUDA drivers](https://developer.nvidia.com/cuda-downloads).
 
 ----------------------------
 Installing DeepLabCut models
 ----------------------------
-You must make a Model available to DeepLabCut or it cannot analyse data. Each Model is trained to perform a specific task, for example annotating tongue and mouth anatomy from mid-sagittal ultrasound images, or annotating lips from camera images captured facing the front of the mouth. 
+You must make at least one Model available to AAA or else it cannot use DeepLabCut to analyse data. Each Model is trained to perform a specific task, for example annotating tongue and mouth anatomy from mid-sagittal ultrasound images, or annotating lips from camera images captured facing the front of the mouth. 
 
 Models trained by Articulate Instruments for use in speech production analysis and visual feedback are available for free download here. Over time the models available here may be updated to improve accuracy or performance, or new models might be added to perform different analyses. 
 
@@ -46,6 +58,6 @@ Please put each such folder inside the `\DLCModels` folder in your AAA directory
 
 [![Example of correct file directory structure for installing Deep Lab Cut models](Pages/Using-DeepLabCut-in-AAA/Model_Folder_Structure_Small.png)](Pages/Using-DeepLabCut-in-AAA/Model_Folder_Structure.png)
 
-If no `\DLCModels` folder exists you may not be running a recent enough version of AAA to support integrated DeepLabCut. Consider [updating your AAA version](http://www.articulateinstruments.com/downloads/). 
+If no `\DLCModels` folder exists you may not be running a recent enough version of AAA to support integrated DeepLabCut. Consider [updating your AAA version](http://www.articulateinstruments.com/downloads/). If you have a sufficiently recent version of AAA and the folder is still missing, you can safely create it yourself and put the model folders in it, as above.
 
 If you have used DeepLabCut before, you can also use models which you have trained or used previously with AAA, but to use them you must first convert them to DeepLabCut-Live format. [Official documentation on this can be found here.](https://deeplabcut.github.io/DeepLabCut/docs/HelperFunctions.html#new-model-export-function) For example: if your DLC model was in `C:\MyModel` then inside your appropriate DeepLabCut conda environment you could use the command `deeplabcut.export_model("C:\MyModel\config.yaml", iteration=None, shuffle=1, trainingsetindex=0, snapshotindex=None, TFGPUinference=True, overwrite=False, make_tar=True)` substituting the other arguments with your own settings. It would then export the model to the folder `C:\MyModel\exported-models`. It may require the folder `\exported-models` to **NOT** exist or the process might fail.
