@@ -33,6 +33,15 @@ When you are using AAA and open its DeepLabCut settings menu (either from the Ed
 ----------------------------
 Installing DeepLabCut models
 ----------------------------
-You must make a Model available to DeepLabCut or it cannot analyse data. A Model is trained on a specific task, for example annotating tongue and mouth anatomy from mid-sagittal ultrasound images, or annotating lips from camera images captured facing the front of the mouth. 
+You must make a Model available to DeepLabCut or it cannot analyse data. Each Model is trained to perform a specific task, for example annotating tongue and mouth anatomy from mid-sagittal ultrasound images, or annotating lips from camera images captured facing the front of the mouth. 
 
-If you have used DeepLabCut before, you can use models which you have trained or used previously with AAA, but to use them you must first convert them to DeepLabCut-Live format. [Official documentation on this can be found here.](https://deeplabcut.github.io/DeepLabCut/docs/HelperFunctions.html#new-model-export-function) For example: if your DLC model was in `C:\MyModel` then you could use the command `deeplabcut.export_model("C:\MyModel\config.yaml", iteration=None, shuffle=1, trainingsetindex=0, snapshotindex=None, TFGPUinference=True, overwrite=False, make_tar=True)` substituting the other arguments with your own settings. It would then export the model to the folder `C:\MyModel\exported-models`. It may require the folder `\exported-models` to **NOT** exist or the process might fail.
+Models trained by Articulate Instruments for use in speech production analysis and visual feedback are available for free download here. Over time the models available here may be updated to improve accuracy or performance, or new models might be added to perform different analyses. 
+
+Each model should be a folder containing:
+ - `Snapshot` files
+ - A `pose_cfg.yaml` file
+ - A `AAAmodel` file
+
+Please put each such folder inside the `\DLCModels` folder in your AAA directory. If no `\DLCModels` folder exists you may not be running a recent enough version of AAA to support integrated DeepLabCut. Consider [updating your AAA version](http://www.articulateinstruments.com/downloads/). 
+
+If you have used DeepLabCut before, you can also use models which you have trained or used previously with AAA, but to use them you must first convert them to DeepLabCut-Live format. [Official documentation on this can be found here.](https://deeplabcut.github.io/DeepLabCut/docs/HelperFunctions.html#new-model-export-function) For example: if your DLC model was in `C:\MyModel` then inside your appropriate DeepLabCut conda environment you could use the command `deeplabcut.export_model("C:\MyModel\config.yaml", iteration=None, shuffle=1, trainingsetindex=0, snapshotindex=None, TFGPUinference=True, overwrite=False, make_tar=True)` substituting the other arguments with your own settings. It would then export the model to the folder `C:\MyModel\exported-models`. It may require the folder `\exported-models` to **NOT** exist or the process might fail.
