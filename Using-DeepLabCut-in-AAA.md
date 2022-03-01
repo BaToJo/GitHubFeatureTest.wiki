@@ -26,5 +26,5 @@ DeepLabCut is a powerful but often complicated software tool. Many people strugg
 
 If this is your first time using DeepLabCut, you will first need to manually install a free open-source software tool called [Anaconda](https://docs.conda.io/en/latest/miniconda.html) (approx. 400MB hard drive space needed). It is a popular data science tool which AAA will communicate with automatically to install, update and run DeepLabCut. If you already have a full version of Anaconda installed you can use that instead. 
 
-After you have installed Anaconda, please type 
-[![Image showing where to type the full path to your installed Anaconda directory into the AAA DeepLabCut options menu](Pages\Using-DeepLabCut-in-AAA\AAA_DeepLabCut_path.png)](Pages\Using-DeepLabCut-in-AAA\AAA_DeepLabCut_settings.png)
+The next time you are using AAA and open its DeepLabCut settings menu (either from the Edit Splines dialog or from the live tracker tabs of Ultrasonic Setup or Video Setup) you will be presented with a few options. You will also see a place where you should type in the full path to your Anaconda directory (with no trailing backslash).
+[![Image showing where to type the full path to your installed Anaconda directory into the AAA DeepLabCut options menu](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_path.png)](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_settings.png)
