@@ -6,6 +6,10 @@ What is DeepLabCut?
 -------------------
 DeepLabCut is [open-source software](http://www.mackenziemathislab.org/deeplabcut) with which you can train machine-learning models to automatically determine the coordinates of real-world objects from images and video. _Articulate Assistant Advanced_ interfaces with it directly so you can automatically annotate ultrasound data and video-camera data with splines just by using the normal AAA menus. 
 
+DeepLabCut can run on any computer running Windows 10 and later (and should also work on Windows 7 and 8, but is untested and not officially supported). If your computer also contains a CUDA GPU then DeepLabCut can use this to process data a lot faster. 
+
+In AAA you can either use DeepLabCut to spline existing recordings, or use it to track anatomy live in real-time. However, for the latter as of the year 2022 only a computer with a CUDA GPU can process data fast enough to support real-time tracking. 
+
 DeepLabCut was created by [Mathis, A.](https://scholar.google.co.uk/citations?user=Y1xCzE0AAAAJ), [Mamidanna, P.](https://scholar.google.co.uk/citations?user=5x1hXY8AAAAJ), [Cury, K.M.](https://scholar.google.co.uk/citations?user=KpSNbF4AAAAJ) et al. (2018) ([10.1038/s41593-018-0209-y](https://www.nature.com/articles/s41593-018-0209-y)) with additional software by [Nath, T.](https://scholar.google.co.uk/citations?user=KXmpTjwAAAAJ), [Mathis, A.](https://scholar.google.co.uk/citations?user=Y1xCzE0AAAAJ) et al. (2019) ([10.1038/s41596-019-0176-0](https://www.nature.com/articles/s41596-019-0176-0)) and [Mathis, A.](https://scholar.google.co.uk/citations?user=Y1xCzE0AAAAJ), [Biasi T.](https://www.researchgate.net/profile/Thomas-Biasi) et al. (2021)
 
 --------
@@ -21,3 +25,6 @@ Using DeepLabCut for the first time
 DeepLabCut is a powerful but often complicated software tool. Many people struggle a lot with their first time using it. To make life easier, AAA handles most of the complicated stuff automatically so you can work with a much simpler interface. 
 
 If this is your first time using DeepLabCut, you will first need to manually install a free open-source software tool called [Anaconda](https://docs.conda.io/en/latest/miniconda.html) (approx. 400MB hard drive space needed). It is a popular data science tool which AAA will communicate with automatically to install, update and run DeepLabCut. If you already have a full version of Anaconda installed you can use that instead. 
+
+After you have installed Anaconda, please type 
+[![Image showing where to type the full path to your installed Anaconda directory into the AAA DeepLabCut options menu](Pages\Using-DeepLabCut-in-AAA\AAA_DeepLabCut_path.png)](Pages\Using-DeepLabCut-in-AAA\AAA_DeepLabCut_settings.png)
