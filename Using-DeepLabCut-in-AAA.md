@@ -28,7 +28,7 @@ If this is your first time using DeepLabCut, you will first need to manually ins
 
 When you are using AAA and open its DeepLabCut settings menu (either from the Edit Splines dialog or from the live tracker tabs of Ultrasonic Setup or Video Setup) you will be presented with a few options. One of them will be a place where you should type in the full path to your Anaconda directory (with no trailing backslash):
 
-[![Image showing where to type the full path to your installed Anaconda directory into the AAA DeepLabCut options menu](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_path.png)](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_settings.png)
+[![Image showing where to type the full path to your installed Anaconda directory into the Articulate Assistant Advanced Deep Lab Cut options menu](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_path.png)](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_settings.png)
 
 ----------------------------
 Installing DeepLabCut models
@@ -42,6 +42,10 @@ Each model should be a folder containing:
  - A `pose_cfg.yaml` file
  - A `AAAmodel` file
 
-Please put each such folder inside the `\DLCModels` folder in your AAA directory. If no `\DLCModels` folder exists you may not be running a recent enough version of AAA to support integrated DeepLabCut. Consider [updating your AAA version](http://www.articulateinstruments.com/downloads/). 
+Please put each such folder inside the `\DLCModels` folder in your AAA directory. An example of correct folder structure is below.
+
+[![Example of correct file directory structure for installing Deep Lab Cut models](Pages/Using-DeepLabCut-in-AAA/Model_Folder_Structure.png)](Pages/Using-DeepLabCut-in-AAA/Model_Folder_Structure.png)
+
+If no `\DLCModels` folder exists you may not be running a recent enough version of AAA to support integrated DeepLabCut. Consider [updating your AAA version](http://www.articulateinstruments.com/downloads/). 
 
 If you have used DeepLabCut before, you can also use models which you have trained or used previously with AAA, but to use them you must first convert them to DeepLabCut-Live format. [Official documentation on this can be found here.](https://deeplabcut.github.io/DeepLabCut/docs/HelperFunctions.html#new-model-export-function) For example: if your DLC model was in `C:\MyModel` then inside your appropriate DeepLabCut conda environment you could use the command `deeplabcut.export_model("C:\MyModel\config.yaml", iteration=None, shuffle=1, trainingsetindex=0, snapshotindex=None, TFGPUinference=True, overwrite=False, make_tar=True)` substituting the other arguments with your own settings. It would then export the model to the folder `C:\MyModel\exported-models`. It may require the folder `\exported-models` to **NOT** exist or the process might fail.
