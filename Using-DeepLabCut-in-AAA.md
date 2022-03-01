@@ -67,10 +67,20 @@ Using DeepLabCut in AAA
 -----------------------
 Once you have successfully installed all requirements using the instructions above, you are ready to use DeepLabCut! 
 
-In AAA you can **only** fit 2D splines using DeepLabCut due to the limitations of fan splines. If you really want to use Fan Splines then you can easily convert 2D splines to Fan Splines (or vice versa) by opening the `Edit Splines` dialog and selecting the `Splines` tab, then selecting the spline you wish to convert and clicking the `Convert` button. However, **doing this will destroy information**. 2D splines can double-back on themselves but Fan splines cannot: converting 2D to Fan will preserve only the closest spline surface to the probe origin. Furthermore, there cannot be more or less knots than fan lines, so additional knots may need to be created at arbitrary radii, and knots beyond the range of the fan will be removed.
+In AAA you can **only** fit 2D splines using DeepLabCut due to fan splines being unsuitable for tracking lateral movement of objects. If you really want to use Fan Splines then you can easily convert 2D splines to Fan Splines (or vice versa) by opening the `Edit Splines` dialog and selecting the `Splines` tab, then selecting the spline you wish to convert and clicking the `Convert` button. However, **doing this will destroy information**. 2D splines can double-back on themselves but Fan splines cannot: converting 2D to Fan will preserve only the closest spline surface to the probe origin. Furthermore, there cannot be more or less knots than fan lines, so additional knots may need to be created at arbitrary radii, and knots beyond the range of the fan will be removed.
 
 In AAA, there are two ways to use DeepLabCut:
 
 ### 1. Analysing existing data
 - Open the `Edit Splines` dialog by right-clicking an ultrasound or video display.
-- Click on the `Fit Spline` tab and select the 
+- Click on the `Fit Spline` tab and select the `DeepLabCut` option. 
+- Click the `DeepLabCut Settings` button above and choose a Model from the list at the bottom. If no Models are available it may be because of an unsuccessful [installation of Models](#installing-deeplabcut-models). 
+- Select the `Batch` tab and `Choose Recordings`.
+- Select the `Process Batch` tab and tick the checkboxes for the splines you wish for the Model to add to your recording. They will be created as splines with the same names as shown in that list.
+- Batch splining many recordings could take a long time if you **don't** have a CUDA GPU: up to twenty times longer than the duration of the recorded data being splined. When you are ready to spline your selected data, click `Process`.
+
+### 2. Tracking live ultrasound or video feeds
+- Open the `Ultrasonic Setup` -> `Display Options` or `Video Setup...` by right-clicking on a live ultrasound or video display.
+- Click on the appropriate `Live Tracker` tab and open the `DeepLabCut-Live` settings. 
+- Choose a Model from the list at the bottom. If no Models are available it may be because of an unsuccessful [installation of Models](#installing-deeplabcut-models). 
+- When you are ready to start live-tracking, select `Live Ultrasonix` or `Live Video` on the left. AAA may pause for up to a minute while it prepares 
