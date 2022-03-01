@@ -61,3 +61,16 @@ Please put each such folder inside the `\DLCModels` folder in your AAA directory
 If no `\DLCModels` folder exists you may not be running a recent enough version of AAA to support integrated DeepLabCut. Consider [updating your AAA version](http://www.articulateinstruments.com/downloads/). If you have a sufficiently recent version of AAA and the folder is still missing, you can safely create it yourself and put the model folders in it, as above.
 
 If you have used DeepLabCut before, you can also use models which you have trained or used previously with AAA, but to use them you must first convert them to DeepLabCut-Live format. [Official documentation on this can be found here.](https://deeplabcut.github.io/DeepLabCut/docs/HelperFunctions.html#new-model-export-function) For example: if your DLC model was in `C:\MyModel` then inside your appropriate DeepLabCut conda environment and within iPython and after importing DeepLabCut, you could use the command `deeplabcut.export_model("C:\MyModel\config.yaml", iteration=None, shuffle=1, trainingsetindex=0, snapshotindex=None, TFGPUinference=True, overwrite=False, make_tar=True)` substituting the other arguments with your own settings. It would then export the model to the folder `C:\MyModel\exported-models`. It may require the folder `\exported-models` to **NOT** exist or the process might fail.
+
+-----------------------
+Using DeepLabCut in AAA
+-----------------------
+Once you have successfully installed all requirements using the instructions above, you are ready to use DeepLabCut! 
+
+In AAA you can **only** fit 2D splines using DeepLabCut due to the limitations of fan splines. If you really want to use Fan Splines then you can easily convert 2D splines to Fan Splines (or vice versa) by opening the `Edit Splines` dialog and selecting the `Splines` tab, then selecting the spline you wish to convert and clicking the `Convert` button. However, **doing this will destroy information**. 2D splines can double-back on themselves but Fan splines cannot: converting 2D to Fan will preserve only the closest spline surface to the probe origin. Furthermore, there cannot be more or less knots than fan lines, so additional knots may need to be created at arbitrary radii, and knots beyond the range of the fan will be removed.
+
+In AAA, there are two ways to use DeepLabCut:
+
+### 1. Analysing existing data
+- Open the `Edit Splines` dialog by right-clicking an ultrasound or video display.
+- Click on the `Fit Spline` tab and select the 
