@@ -40,6 +40,8 @@ In AAA, you can open the DeepLabCut settings menu either from the `Edit Splines`
 
 [![Image showing where to type the full path to your installed Anaconda directory into the Articulate Assistant Advanced Deep Lab Cut options menu](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_path.png)](Pages/Using-DeepLabCut-in-AAA/AAA_DeepLabCut_settings.png)
 
+If you have a [CUDA compatible GPU](https://en.wikipedia.org/wiki/CUDA) then you should install the [CUDA drivers](https://developer.nvidia.com/cuda-downloads).
+
 ----------------------------
 Installing DeepLabCut models
 ----------------------------
