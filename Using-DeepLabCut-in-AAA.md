@@ -2,6 +2,14 @@
 > 2. [Introduction](#what-is-deepLabCut)
 > 3. [Glossary of terms](#glossary)
 -------------------
+System Requirements
+-------------------
+To use DeepLabCut for AAA, you will need:
+ - Windows 10 or later (Windows 7 or 8 might work but are not officially supported; use at your own risk).
+ - 3.57 GB space on your hard drive to install downloaded software to.
+ - Analysing recorded data should work on any computer, but if you want real-time tracking as well then you will need a [CUDA compatible GPU](https://en.wikipedia.org/wiki/CUDA) in your computer, and having one will also massively speed up data analysis.
+
+-------------------
 What is DeepLabCut? 
 -------------------
 DeepLabCut is [open-source software](http://www.mackenziemathislab.org/deeplabcut) with which you can train machine-learning models to automatically determine the coordinates of real-world objects from images and video. _Articulate Assistant Advanced_ interfaces with it directly so you can automatically annotate ultrasound data and video-camera data with splines just by using the normal AAA menus. 
