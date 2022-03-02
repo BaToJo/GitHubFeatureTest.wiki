@@ -3,6 +3,7 @@
 > 3. [Glossary of terms](#glossary)
 > 4. [First-time Setup](#using-deeplabcut-for-the-first-time)
 > 5. [Installing DeepLabCut Models](#installing-deeplabcut-models)
+> 6. [Analysing data and live-tracking](#using-deeplabcut-in-aaa)
 -------------------
 System Requirements
 -------------------
