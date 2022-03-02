@@ -14,7 +14,7 @@ To use DeepLabCut for AAA, you will need:
 -------------------
 What is DeepLabCut? 
 -------------------
-DeepLabCut is [open-source software](http://www.mackenziemathislab.org/deeplabcut) with which you can train machine-learning models to automatically determine the coordinates of real-world objects from images and video. _Articulate Assistant Advanced_ interfaces with it directly so you can automatically annotate ultrasound data and video-camera data with splines just by using the normal AAA menus. 
+[DeepLabCut](http://www.mackenziemathislab.org/deeplabcut) is open-source software with which you can train machine-learning models to automatically determine the coordinates of real-world objects from images and video. _Articulate Assistant Advanced_ interfaces with it directly so you can automatically annotate ultrasound data and video-camera data with splines just by using the normal AAA menus. 
 
 DeepLabCut can run on any computer running Windows 10 and later (and should also work on Windows 7 and 8, but is untested and not officially supported). If your computer also contains a CUDA GPU then DeepLabCut can use this to process data a lot faster. 
 
