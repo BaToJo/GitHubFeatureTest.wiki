@@ -20,7 +20,7 @@ DeepLabCut is open-source software with which you can train machine-learning mod
 
 DeepLabCut can run on any computer running Windows 10 and later (and should also work on Windows 7 and 8, but is untested and not officially supported). If your computer also contains a CUDA GPU then DeepLabCut can use this to process data a lot faster. 
 
-In AAA you can either use DeepLabCut to spline existing recordings, or use it to track anatomy live in real-time. However, for the latter as of the year 2022 only a computer with a CUDA GPU can process data fast enough to support real-time tracking. 
+In AAA you can either use DeepLabCut to spline existing recordings, or use it to track anatomy live in real-time. However, for live tracking only a computer with a CUDA GPU (as of the year 2022) can process data fast enough to support real-time tracking. 
 
 DeepLabCut was created by [Mathis, A.](https://scholar.google.co.uk/citations?user=Y1xCzE0AAAAJ), [Mamidanna, P.](https://scholar.google.co.uk/citations?user=5x1hXY8AAAAJ), [Cury, K.M.](https://scholar.google.co.uk/citations?user=KpSNbF4AAAAJ) et al. (2018) ([10.1038/s41593-018-0209-y](https://www.nature.com/articles/s41593-018-0209-y)) with additional software by [Nath, T.](https://scholar.google.co.uk/citations?user=KXmpTjwAAAAJ), [Mathis, A.](https://scholar.google.co.uk/citations?user=Y1xCzE0AAAAJ) et al. (2019) ([10.1038/s41596-019-0176-0](https://www.nature.com/articles/s41596-019-0176-0)) and [Mathis, A.](https://scholar.google.co.uk/citations?user=Y1xCzE0AAAAJ), [Biasi T.](https://www.researchgate.net/profile/Thomas-Biasi) et al. (2021)
 
