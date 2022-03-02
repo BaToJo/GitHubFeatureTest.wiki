@@ -71,7 +71,7 @@ Once you have successfully installed all requirements using the instructions abo
 
 In AAA you can **only** fit 2D splines using DeepLabCut due to fan splines being unsuitable for tracking lateral movement of objects. If you really want to use Fan Splines then you can easily convert 2D splines to Fan Splines (or vice versa) by opening the `Edit Splines` dialog and selecting the `Splines` tab, then selecting the spline you wish to convert and clicking the `Convert` button. However, **doing this will destroy information**. 2D splines can double-back on themselves but Fan splines cannot: converting 2D to Fan will preserve only the closest spline surface to the probe origin. Furthermore, there cannot be more or less knots than fan lines, so additional knots may need to be created at arbitrary radii, and knots beyond the range of the fan will be removed.
 
-In AAA, there are two ways to use DeepLabCut:
+**In AAA, there are two ways to use DeepLabCut**:
 
 ### 1. Analysing existing data
 - Open the `Edit Splines` dialog by right-clicking an ultrasound or video display.
@@ -85,4 +85,5 @@ In AAA, there are two ways to use DeepLabCut:
 - Open the `Ultrasonic Setup` -> `Display Options` or `Video Setup...` by right-clicking on a live ultrasound or video display.
 - Click on the appropriate `Live Tracker` tab and open the `DeepLabCut-Live` settings. 
 - Choose a Model from the list at the bottom. If no Models are available it may be because of an unsuccessful [installation of Models](#installing-deeplabcut-models). 
-- When you are ready to start live-tracking, select `Live Ultrasonix` or `Live Video` on the left. AAA may pause for up to a minute while it prepares 
+- When you are ready to start live-tracking, select `Live Ultrasonix` or `Live Video` on the left. AAA may pause for up to a minute while it loads a Model. You can change the Model at any time while live-tracking, and doing so will pause tracking while it changes Model.
+- AAA does not currently support recording data while simultaneously live-tracking, so live-tracking will be automatically disabled if you start recording.
