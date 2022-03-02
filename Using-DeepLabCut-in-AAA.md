@@ -11,7 +11,7 @@ To use DeepLabCut for AAA, you will need:
  - 3.57 GB free space on your hard drive to install downloaded software to.
  - Analysing recorded data should work on any computer, but if you want real-time tracking as well then you will need a [CUDA compatible GPU](https://en.wikipedia.org/wiki/CUDA) in your computer, and having one will also massively speed up data analysis.
 
-**NB**: You do not need to manually download or install DeepLabCut. Continue reading this page for installation instructions.
+**NB**: You do _not_ need to manually download or install DeepLabCut. Continue reading this page for installation instructions.
 
 -------------------
 What is DeepLabCut? 
