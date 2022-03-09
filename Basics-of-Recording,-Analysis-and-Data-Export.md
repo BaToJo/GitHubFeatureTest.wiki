@@ -103,3 +103,13 @@ There are two kinds of spline in AAA:
    > - Splining of video camera data, such as in analysis of lip position/shape, must be done with 2D splines.
  - Both types of spline can be used for shape-based analysis, for example calculating the dorsum excursion index or the number of inflections, and both types of spline can be manually adjusted at any time.
 
+Splines can be created and edited using the `Edit Splines` dialog, which you can open by right-clicking anywhere on an ultrasound or video display and clicking `Edit Splines...`. Splines are always specific to each recording, so if you create a spline for one recording it will only be present on that recording. There are many tools to create, edit and fit splines to many recordings at once, and those tools will be discussed soon in this tutorial.
+
+The `Splines` tab at the top left of the dialog shows the page where you can create new splines or change the appearance of existing splines. 
+
+[![Image of the tabs that let you select pages within the Edit Splines dialog](Pages/Basics-of-Recording-and-Analysis/EditSplines_TopTabs.png)](Pages/Basics-of-Recording-and-Analysis/EditSplines_SplinesTab.png)
+
+If any splines exist for a recording they will always appear as tabs along the bottom of the dialog. The tools and properties on each page that you can edit apply to the spline currently selected. 
+
+[![Image of the tabs that let you select splines within a recording](Pages/Basics-of-Recording-and-Analysis/EditSplines_BottomTabs.png)](Pages/Basics-of-Recording-and-Analysis/EditSplines_SplinesTab.png)
+
