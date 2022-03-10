@@ -82,34 +82,48 @@ To zoom into a region of the recording to allow more precision, you can click an
 
 Splining data
 -------------
-Alice wants to measure tongue shape during specific phonemes. In AAA you can create [[splines|Splines]] to follow the contours of the tongue or positions of other anatomy, allowing you to either place them manually or fit them automatically. Splines can then interact with other features of AAA, for example measuring the movement or shape of a spline over time, or comparing splines.
+Alice wants to investigate tongue shape during specific phonemes, so she needs a way to measure the shape and position of the tongue surface. In AAA you can create [[splines|Splines]] to follow the contour of the tongue surface or the positions and movement of other anatomy, and you can either place them manually or fit them automatically. 
 
 [![Animation showing a spline automatically fit to the tongue surface, as well as following the hyoid, mandible and short-tendon](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)
 
-Splines are useful for many kinds of analysis: they are mostly used to track the position and shape of anatomy over time (eg. match the contour of the tongue surface) or act as a fiducial (a reference) for data analysis.
-
-There are two kinds of spline in AAA:
+Splines are useful for many kinds of analysis: they can interact with many features of AAA. There are three types of spline, and choosing the right one to use depends on what you want to measure:
  - **Fan Splines** = These use polar coordinates originating from the ultrasound probe: measurements are in angle and distance from the probe.
    > - A fan spline can **NOT** double-back on itself, such as occurs for the shape of the tongue surface in a retroflex `ɻ`, but a 2D spline can.
    > - Fan splines can be used with the Spline Workspace _(a suite of tools for comparing and analysing tongue-surface splines)_ but 2D splines cannot. 
    > - Fan splines can be manually fit to tongues very quickly.
    > - Can be automatically batch fit to the tongue surface quickly with built-in tools in AAA.
    > - The built-in analysis tools for polar coordinates can only be performed on fan splines, such as measuring how the closest point between the tongue     surface and the mouth roof changes over time.
- - **2D Splines** = These use euclidian coorinates: measurements are in _x_, _y_ and pythagorean distances relative to the visible area.
+ - **2D Splines** = These use euclidian coordinates: measurements are in _x_, _y_ and pythagorean distances relative to the visible area.
    > - 2D splines allow for any shape, including looping back and intersecting itself.
    > - The built-in analysis tools for euclidian coordinates can only be performed on 2D splines, such as measuring euclidian distances and angles between the knots of two splines or calculating mean-square-distance.
    > - 2D splines can be used for some polar analysis from a different origin, for example approximating Genioglossus muscles relative to the short-tendon.
    > - Can be automatically batch fit to tongue anatomy with built-in tools that interface with DeepLabCut and other machine learning; such tools can only fit 2D splines and cannot fit fan splines.
    > - Splining of video camera data, such as in analysis of lip position/shape, must be done with 2D splines.
- - Both types of spline can be used for shape-based analysis, for example calculating the dorsum excursion index or the number of inflections, and both types of spline can be manually adjusted at any time.
 
-Splines can be created and edited using the `Edit Splines` dialog, which you can open by right-clicking anywhere on an ultrasound or video display and clicking `Edit Splines...`. Splines are always specific to each recording, so if you create a spline for one recording it will only be present on that recording. There are many tools to create, edit and fit splines to many recordings at once, and those tools will be discussed soon in this tutorial.
+Both types of spline can be used for shape-based analysis, for example calculating the dorsum excursion index or the number of inflections, and both types of spline can be manually adjusted at any time.
+ - **Fiducial Splines** = These use euclidian coordinates like 2D splines, but a fiducial only has 2 points, so is always a single straight line.
+   > - Fiducials are usually used as references for measurements involving other splines, for example acting as a ruler against which to measure something, a boundary to be crossed, or to define a frame of reference.
+
+All splines can be created and edited using the `Edit Splines` dialog, which you can open by right-clicking anywhere on an ultrasound or video display and clicking `Edit Splines...`. Splines are always specific to each recording, so if you create a spline for one recording it will only be present on that recording, but there are many tools to create, edit and fit splines to many recordings at once, and those tools will be discussed later in this tutorial.
 
 The `Splines` tab at the top left of the dialog shows the page where you can create new splines or change the appearance of existing splines. 
 
 [![Image of the tabs that let you select pages within the Edit Splines dialog](Pages/Basics-of-Recording-and-Analysis/EditSplines_TopTabs.png)](Pages/Basics-of-Recording-and-Analysis/EditSplines_SplinesTab.png)
 
-If any splines exist for a recording they will always appear as tabs along the bottom of the dialog. The tools and properties on each page that you can edit apply to the spline currently selected. 
+If any splines exist for a recording they will always appear as tabs along the bottom of the dialog. Any tools and properties on each page that you can edit apply only to the spline currently selected unless otherwise specified. 
 
 [![Image of the tabs that let you select splines within a recording](Pages/Basics-of-Recording-and-Analysis/EditSplines_BottomTabs.png)](Pages/Basics-of-Recording-and-Analysis/EditSplines_SplinesTab.png)
+
+Alice wants to analyse the shape of her participant's tongue, but at the moment she's only interested in certain words in the recording. She decides to create a spline and fit it to the sub-region of her latest recording where the word of interest is spoken. To do this, she needs to first create splines for her ultrasound data so she begins by right-clicking the ultrasound display and selecting `Edit Splines...`. There are no splines currently in her recording, so she clicks `New Spline`. Here, there are many options. She can create either Fan splines, 2D splines or fiducials. 
+
+Alice wants to perform analyses in polar coordinates, so she decides to use Fan splines because they are defined in polar coordinates, unlike 2D splines which use euclidean coordinates. _(She does not use a fiducial spline either because a fiducial is a single straight line between two points, used as a reference point for other analyses, and so is unsuited to contouring around a tongue surface.)_
+
+[![Animation showing how to create, manually fit, automatically fit and delete splines](Pages/Basics-of-Recording-and-Analysis/Spline_OpenCreateAutoFit.gif)](Pages/Basics-of-Recording-and-Analysis/Spline_OpenCreateAutoFit.gif)
+
+When creating a spline, one of the options is to create `Tongue/Roof/Min Tongue`: many fan-spline related features of AAA are designed to work especially quickly and easily with this special trio of splines. `Roof` and `Min Tongue` should define the upper and lower limits in the mid-sagittal plane within which the tongue will stay. If you want to use automatic tongue tracking, you should fit `Roof` and `Min Tongue` manually by selecting each of them in turn and clicking and dragging the mouse-cursor in the ultrasound display to draw their shape. You can still click and drag in the timeline to navigate through your recording, which may help you to see the limits of the tongue's movement over the recording _(you can do this without needing to close the `Edit Splines` dialog)_.
+
+You can create splines that stay constant throughout a recording and you can create splines that change over time. Every spline has `Keyframes`, which can be seen in the `Keyframes` tab at the top. A keyframe is a point in time where a spline has a particular shape. Keyframes are listed on the left as numbers, where each is the number of seconds since the start of the recording at which that keyframe exists. You can manually create keyframes at specific time points in the recording by clicking in the timeline for the recording and then choosing `Single keyframe` and clicking `Add`. You can also create many keyframes at once by click-drag selecting a region of the recording in the timeline, or double-clicking an annotation, and then choosing `Every nth video frame` or `Every N mSec` and clicking `Add`. 
+
+A spline that stays constant throughout a recording should have only one keyframe, which should be listed on the left as a single number. Any two spline keyframes with a gap of time between them will fill that gap by linearly interpolating between the shapes at each keyframe.
+> `|` -> `(` -> `C`
 
