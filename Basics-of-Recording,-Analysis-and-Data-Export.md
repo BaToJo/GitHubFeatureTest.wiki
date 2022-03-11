@@ -149,7 +149,7 @@ Alice reconsiders the analysis she wishes to perform on her data and decides to 
 
 In AAA you can automatically fit 2D splines using powerful external tools. AAA natively supports DeepLabCut, a state-of-the-art machine learning tool, allowing you to fit splines using DeepLabCut entirely within AAA. 
 
-[[An easy, simple tutorial on how to use DeepLabCut in AAA can be found here|Using DeepLabCut in AAA]].
+### [[An easy, simple tutorial on how to use DeepLabCut in AAA can be found here|Using DeepLabCut in AAA]].
 
 You can also fit splines using any other external tool of your choice and [[import them into your AAA project|Importing Splines]].
 
