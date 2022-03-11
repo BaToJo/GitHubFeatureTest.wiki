@@ -82,6 +82,8 @@ In AAA you can **only** fit 2D splines using DeepLabCut due to fan splines being
 - Select the `Process Batch` tab and tick the checkboxes for the splines you wish for the Model to add to your recording. They will be created as splines with the same names as shown in that list.
 - Batch splining many recordings could take a long time if you **don't** have a CUDA GPU: up to twenty times longer than the duration of the recorded data being splined. When you are ready to spline your selected data, click `Process`.
 
+[![Animation showing how to create fitted splines using DeepLabCut](Pages/Using-DeepLabCut-in-AAA/DLC_Spline_Demo2.gif)](Pages/Using-DeepLabCut-in-AAA/DLC_Spline_Demo2.gif)
+
 ### 2. Tracking live ultrasound or video feeds
 - Open the `Ultrasonic Setup` -> `Display Options` or `Video Setup...` by right-clicking on a live ultrasound or video display.
 - Click on the appropriate `Live Tracker` tab and open the `DeepLabCut-Live` settings. 
