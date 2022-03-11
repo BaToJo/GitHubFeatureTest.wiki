@@ -143,6 +143,7 @@ You can create a `Hyoid` label and a `Mandible` label using the same button to c
 
 Splining data: 2D Splines
 -------------------------
-Alice reconsiders the analysis she wishes to perform on her data and decides to use 2D splines instead. She doesn't want to destroy the splines she's made so far so on the `Splines` tab she selects each of her Fan Splines one-at-a-time and unchecks the `Visible` box.
+Alice reconsiders the analysis she wishes to perform on her data and decides to use 2D splines instead. She doesn't want to destroy the splines she's made so far so on the `Splines` tab she selects each of her existing Splines one-at-a-time and unchecks the `Visible` box to temporarily hide them from view. 
 
 [![Image showing the spline formatting tools, including the checkbox to toggle spline visibility](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)
+
