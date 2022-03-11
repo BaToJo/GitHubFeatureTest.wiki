@@ -84,7 +84,7 @@ Splining data
 -------------
 Alice wants to investigate tongue shape during specific phonemes, so she needs a way to measure the shape and position of the tongue surface. In AAA you can create [[splines|Splines]] to follow the contour of the tongue surface or the positions and movement of other anatomy, and you can either place them manually or fit them automatically.
 
-[![Animation showing a spline automatically fit to the tongue surface, as well as following the hyoid, mandible and short-tendon](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)
+[![Animation showing a spline which has been automatically fit to the tongue surface, as well as tracking the hyoid, mandible and short-tendon](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)
 
 Splines are useful for many kinds of analysis: they can interact with many features of AAA. There are three types of spline, and choosing the right one to use depends on what you want to measure:
  - **Fan Splines** = These use polar coordinates originating from the ultrasound probe: measurements are in angle and distance from the probe.
@@ -103,6 +103,8 @@ Splines are useful for many kinds of analysis: they can interact with many featu
 Both types of spline can be used for shape-based analysis, for example calculating the dorsum excursion index or the number of inflections, and both types of spline can be manually adjusted at any time.
  - **Fiducial Splines** = These use euclidian coordinates like 2D splines, but a fiducial only has 2 points, so is always a single straight line.
    > - Fiducials are usually used as references for measurements involving other splines, for example acting as a ruler against which to measure something, a boundary to be crossed, or to define a frame of reference.
+
+If you are using an ultrasound system which connects to AAA by video input _(for example a Mindray 6600 ultrasound system)_, you will first need to set up a Fan. This is how you inform AAA where the probe origin is relative to the image, and what the field of view of the recorded data is. If you are using an ultrasound system which sends raw ultrasound data to AAA _(for example a Micro ultrasound system)_ you do not need to do this. To set up a Fan, right-click on the video display and select `Fan Setups`
 
 All splines can be created and edited using the `Edit Splines` dialog, which you can open by right-clicking anywhere on an ultrasound or video display and clicking `Edit Splines...`. Splines are always specific to each recording, so if you create a spline for one recording it will only be present on that recording, but there are many tools to create, edit and fit splines to many recordings at once, and those tools will be discussed later in this tutorial.
 
@@ -141,15 +143,16 @@ You can create a `Hyoid` label and a `Mandible` label using the same button to c
 
 [![Animation showing how to automatically track the hyoid and mandible using the Edit Splines dialog](Pages/Basics-of-Recording-and-Analysis/Spline_HyoidMandible_Track.gif)](Pages/Basics-of-Recording-and-Analysis/Spline_HyoidMandible_Track.gif)
 
-Splining data: 2D Splines
--------------------------
 Alice reconsiders the analysis she wishes to perform on her data and decides to use 2D splines instead. She doesn't want to destroy the splines she's made so far so on the `Splines` tab she selects each of her existing Splines one-at-a-time and unchecks the `Visible` box to temporarily hide them from view. 
 
 [![Image showing the spline formatting tools, including the checkbox to toggle spline visibility](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)
 
+Splining data: 2D Splines
+-------------------------
 In AAA you can automatically fit 2D splines using powerful external tools. AAA natively supports DeepLabCut, a state-of-the-art machine learning tool, allowing you to fit splines using DeepLabCut entirely within AAA. 
 
 ### [[An easy, simple tutorial on how to use DeepLabCut in AAA can be found here|Using DeepLabCut in AAA]].
 
 You can also fit splines using any other external tool of your choice and [[import them into your AAA project|Importing Splines]].
 
+If you are using a ultrasound system that connects to AAA by video output _(for example a Mindray 6600 ultrasound system)_, you cannot use fan splines but you _can_ use 2D splines. You can also use 
