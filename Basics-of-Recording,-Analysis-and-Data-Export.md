@@ -126,9 +126,14 @@ You can create splines that stay constant throughout a recording and you can cre
 
 > A spline that you want to stay constant throughout a recording should have only one keyframe (which should be listed on the left as a single number). In the time before a spline's first keyframe, it will have the same shape as has in its first keyframe, and likewise in the time after a spline's last keyframe it will have the same shape as in its last keyframe.
 
-Alice creates keyframes for the `Tongue` spline by selecting her region of interest in the timeline, then selecting `Every Nth video frame` and clicking `Add`. She leaves `Roof` and `Min Tongue` with only 1 keyframe each, as they were created, because she wants them to stay constant throughout the recording. Alice clicks on the `Fit Spline` tab and chooses an automatic tracking method appropriate for fan splines, then in `Keyframes Region` in the bottom-left she either chooses `Select of recording` which would cause tracking to be done on the selected keyframes (either as selected in the timeline or as selected in the list on the left), or she chooses `All of recording` which would cause tracking to be done on all currently existing keyframes. She then clicks `Process this Recording`. 
+Alice creates keyframes for the `Tongue` spline by selecting her region of interest in the timeline, then selecting `Every Nth video frame` and clicking `Add`. She leaves `Roof` and `Min Tongue` with only 1 keyframe each, as they were created, because she wants them to stay constant throughout the recording. Alice clicks on the `Fit Spline` tab and chooses an automatic tracking method appropriate for fan splines. 
 
-In addition to splines, you can also automatically track the hyoid and mandible. 
+> The tracking algorithms designed for Fan Splines make important use of the special `Roof` and `Min Tongue` splines because they define the limits within which the tracking will occur. This is important to help the algorithm find the tongue surface and prevent it from misinterpreting other bright areas of the ultrasound image as being part of the tongue surface.
+
+Next, in `Keyframes Region` in the bottom-left Alice either chooses `Select of recording` which would cause tracking to be done on the selected keyframes (either as selected in the timeline or as selected in the list on the left), or she chooses `All of recording` which would cause tracking to be done on all currently existing keyframes. She then clicks `Process this Recording`. 
+When the tracking finishes, Alice selects the `Tongue` spline and selects individual keyframes in it and makes some manual adjustments where she thinks the automatic tracking has made mistakes. 
+
+In addition to splines, you can also automatically track the hyoid and mandible: 
 
 [![Image showing hyoid and mandible tracking markers on an ultrasound image](Pages/Basics-of-Recording-and-Analysis/HyoidMandibleTrack_Small.png)](Pages/Basics-of-Recording-and-Analysis/HyoidMandibleTrack.png)
 
