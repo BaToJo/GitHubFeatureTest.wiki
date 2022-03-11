@@ -147,5 +147,6 @@ Alice reconsiders the analysis she wishes to perform on her data and decides to 
 
 [![Image showing the spline formatting tools, including the checkbox to toggle spline visibility](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)
 
-In AAA you can automatically fit 2D splines using powerful external tools. AAA natively supports DeepLabCut, a state-of-the-art machine learning tool, allowing you to fit splines using DeepLabCut entirely within AAA. You can also fit splines using any other external tool of your choice and import them into your AAA project.
+In AAA you can automatically fit 2D splines using powerful external tools. AAA natively supports DeepLabCut, a state-of-the-art machine learning tool, allowing you to fit splines using DeepLabCut entirely within AAA. You can also fit splines using any other external tool of your choice and [[import them into your AAA project|Importing Splines]].
 
+Alice wants to use DeepLabCut. 
