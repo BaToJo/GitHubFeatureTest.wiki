@@ -135,7 +135,7 @@ When the tracking finishes, Alice selects the `Tongue` spline and selects indivi
 
 In addition to splines, you can also automatically track the hyoid and mandible: 
 
-[![Image showing hyoid and mandible tracking markers on an ultrasound image](Pages/Basics-of-Recording-and-Analysis/HyoidMandibleTrack_Small.png)](Pages/Basics-of-Recording-and-Analysis/HyoidMandibleTrack.png)
+[![Image showing hyoid and mandible tracking markers on an ultrasound image](Pages/Basics-of-Recording-and-Analysis/HyoidMandibleDemo_Small.gif)](Pages/Basics-of-Recording-and-Analysis/HyoidMandibleDemo.gif)
 
 You can create a `Hyoid` label and a `Mandible` label using the same button to create a new spline. Each of these labels marks a single spatial point, and you can automatically fit them to the data in a very similar way as you can fit splines, using the `Fit Hyoid` tab.
 
