@@ -6,6 +6,8 @@
 > 5. [How to synchronize audio, ultrasound and video](#synchronizing-data)
 > 6. [How to annotate regions of data with labels](#annotating-regions-of-data)
 > 7. [How to fit splines to data](#splining-data)
+> 8. [How to take measurements and analyse data](#measuring-and-analysing-data-using-analysis-values)
+> 9. [How to export your data and create data visualisations](#exporting-data)
 
 -----------------------------------------
 Welcome to Articulate Assistant Advanced!
@@ -218,3 +220,13 @@ To batch fit splines, you will need to use **three** important tabs in the `Edit
 Next, visit the `Fit Spline` tab and choose one of the fitting methods shown. There is no need to select keyframes, and any keyframe selections here will not be used. Do **not** yet click the button to process the recording. 
 
 Next, go to the `Template` tab at the top. 
+
+
+Measuring and Analysing data using Analysis Values
+--------------------------------------------------
+
+
+
+Exporting Data
+--------------
+
