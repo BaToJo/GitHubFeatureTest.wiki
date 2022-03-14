@@ -111,6 +111,8 @@ Both types of spline can be used for shape-based analysis, for example calculati
  - **Fiducial Splines** = These use euclidian coordinates like 2D splines, but a fiducial only has 2 points, so is always a single straight line.
    > - Fiducials are usually used as references for measurements involving other splines, for example acting as a ruler against which to measure something, a boundary to be crossed, or to define a frame of reference.
 
+You can convert Fan Splines into 2D Splines, and convert 2D splines into Fan Splines, but doing can be partially destructive to your data. 2D splines can double-back on themselves but Fan splines cannot: converting 2D to Fan will preserve only the closest spline surface to the probe origin. Furthermore, there cannot be more or less knots than fan lines, so additional knots may need to be created at arbitrary radii, and knots beyond the range of the fan will be removed. Fan splines always have a number of knots equal to the number of fan lines, which is a fixed value of 42, but 2D splines can have any number of knots from 2 to 50; when converting Fan to 2D you will be prompted to choose the number of knots: if the number of knots you choose differs from 42, their positions will be calculated as intelligently as possible, but choosing fewer than 42 knots will still be fundamentally destructive to the resolution of your data.
+
 If you are using an ultrasound system which connects to AAA by video input _(for example a Mindray 6600 ultrasound system)_, you will first need to set up a **Fan**. This is how you inform AAA where the probe origin is relative to the image, and what the field of view of the recorded data is. If you are using an ultrasound system which sends raw ultrasound data to AAA _(for example a Micro ultrasound system)_ then you do not need to perform this step because AAA knows the information automatically. 
 
 First, check if a fan already exists and is invisible: right-click on the video display and you will see an option called `Show Fan`. If that does **not** have a tick to the left of it, then click it to make any existing Fans visible. If there is no Fan present, you can proceed to set one up: right-click on the video display and select `Fan Setups`. Click on `Load`: many different ultrasound systems have presets present here, and you may find your ultrasound system already listed, which you can then click to set up the fan for it instantly. 
@@ -185,14 +187,19 @@ Once you are familiar with how to manually and automatically fit splines for ind
 
 Simply put, Batch Splining does the same process as you did to fit a spline for one recording, and repeats it automatically for as many recordings or annotations as you want. This means you only have to choose the splining settings one time at the start, then it will fit all the specified splines according to those settings.
 
-You can use this with either Fan Splines or 2D Splines; the process of using each is a bit different. To learn how to batch fit 2D Splines, [[please read this short tutorial|Using DeepLabCut in AAA]]. For Fan Splines, please continue reading below.
+You can use this with either Fan Splines or 2D Splines; the process of using each is a bit different. To learn how to batch fit 2D Splines, [[please read this short tutorial|Using DeepLabCut in AAA]]. For Fan Splines, continue reading below.
 
-[![Image showing the three main relevant tabs, as listed above](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)
+In Fan Spline fitting, the splines called `Roof` and `Min Tongue` are important. As explained earlier, they define the upper and lower limits within which the fitting algorithm will search for the tongue surface. 
 
 To batch fit splines, you will need to use **three** important tabs in the `Edit Splines` dialog:
+
+[![Image showing the three main relevant tabs, as listed below](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)
  - `Fit Spline`
  - `Template`
  - `Batch`
    - `Choose Recordings`
    - `Process Batch`
 
+Next, visit the `Fit Spline` tab and choose one of the fitting methods shown. There is no need to select keyframes, and any keyframe selections here will not be used. Do **not** yet click the button to process the recording. 
+
+Next, go to the `Template` tab at the top. 
