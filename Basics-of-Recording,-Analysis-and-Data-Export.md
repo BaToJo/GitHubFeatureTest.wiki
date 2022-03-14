@@ -183,6 +183,12 @@ Batch splining many recordings
 ------------------------------
 Once you are familiar with how to manually and automatically fit splines for individual recordings, you can try Batch Splining. 
 
+Simply put, Batch Splining does the same process as you did to fit a spline for one recording, and repeats it automatically for as many recordings or annotations as you want. This means you only have to choose the splining settings one time at the start, then it will fit all the specified splines according to those settings.
+
+You can use this with either Fan Splines or 2D Splines; the process of using each is a bit different. To learn how to batch fit 2D Splines, [[please read this short tutorial|Using DeepLabCut in AAA]]. For Fan Splines, please continue reading below.
+
+[![Image showing the three main relevant tabs, as listed above](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)
+
 To batch fit splines, you will need to use **three** important tabs in the `Edit Splines` dialog:
  - `Fit Spline`
  - `Template`
@@ -190,4 +196,3 @@ To batch fit splines, you will need to use **three** important tabs in the `Edit
    - `Choose Recordings`
    - `Process Batch`
 
-[![Image showing the three main relevant tabs, as listed above](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)
