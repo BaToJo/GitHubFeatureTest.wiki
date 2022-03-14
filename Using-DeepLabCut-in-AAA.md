@@ -35,7 +35,7 @@ Some shorthand terms will be used throughout this tutorial:
 -----------------------------------
 Using DeepLabCut for the first time
 -----------------------------------
-DeepLabCut is a powerful but often complicated software tool. Many people struggle a lot with their first time using it. To make life easier, AAA handles most of the complicated stuff automatically so you can work with a much simpler interface. If you want to use DeepLabCut in a way not covered by AAA's simplified interface, you can read more comprehensive [[tutorial on using DeepLabCut with AAA here|Using DeepLabCut in AAA]].
+DeepLabCut is a powerful but often complicated software tool. Many people struggle a lot with their first time using it. To make life easier, AAA handles most of the complicated stuff automatically so you can work with a much simpler interface. If you want to use DeepLabCut in a way not covered by AAA's simplified interface, [[you can read a more comprehensive tutorial on using DeepLabCut with AAA here|Using DeepLabCut in AAA]].
 
 If this is your first time using DeepLabCut, you will first need to manually install a free open-source software tool called [Anaconda](https://docs.conda.io/en/latest/miniconda.html). It is a popular data science tool which AAA will automatically communicate with to install, update and run DeepLabCut. If you already have a full version of Anaconda installed you can use that instead. 
 
