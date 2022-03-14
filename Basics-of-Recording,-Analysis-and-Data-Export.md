@@ -202,13 +202,20 @@ Batch splining many recordings
 ------------------------------
 Once you are familiar with how to manually and automatically fit splines for individual recordings, you can try Batch Splining. 
 
-Batch Splining does the same process as you did to fit a spline for one recording, but repeats it automatically for as many recordings or annotations as you want across an arbitrary number of Clients. This means you only have to choose the splining settings one time at the start, then it will fit all the specified splines according to those settings.
+Batch Splining does the same process as you did to fit a spline for one recording, but repeats it automatically for as many recordings or annotations as you want across an arbitrary number of Clients. This means you only have to choose the splining settings once at the start, then it will fit all the specified splines according to those settings.
 
 You can use this with either Fan Splines or 2D Splines; the process of using each is a bit different. To learn how to batch fit 2D Splines, [[please read this short tutorial|Using DeepLabCut in AAA]]. For Fan Splines, continue reading below.
 
+The way Batch Splining works is you must define one or more splines to act as a prototype: you only do this once, and then when you run the batch process each of these prototype splines will be automatically duplicated once for every recording being processed. Each of these sets of duplicated splines will then be used as the starting point from which to run the chosen tracking algorithm within each recording. So each time the batch process loads a new recording, it will paste the copied splines once, and then use them as the initial state of the splines when it runs the tracking algorithm for the recording. 
+
+The special splines called `Roof` and `Min Tongue`, as explained earlier, define the upper and lower limits within which the algorithms will try to search for the tongue. This is especially important here because we want the spline to fit the tongue surface most correctly in each recording, and to do that those upper and lower limits need to include the full range of tongue movements but also exclude as many bright areas as possible which aren't part of the tongue surface. The challenge is that we need to create **one** position/shape of `Roof` and `Min Tongue` which will be used as the limits for **every** recording. 
+
+That was a lot of information at once, so let's break it down into simpler steps:
+1. First, 
+
 In Fan Spline fitting, the splines called `Roof` and `Min Tongue` are important. As explained earlier, they define the upper and lower limits within which the fitting algorithm will search for the tongue surface. 
 
-To batch fit splines, you will need to use **three** important tabs in the `Edit Splines` dialog:
+To batch fit splines, you will need to use three important tabs in the `Edit Splines` dialog:
 
 [![Image showing the three main relevant tabs, as listed below](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)
  - `Fit Spline`
