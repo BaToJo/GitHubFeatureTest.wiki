@@ -6,6 +6,7 @@
 > 5. [How to synchronize audio, ultrasound and video](#synchronizing-data)
 > 6. [How to annotate regions of data with labels](#annotating-regions-of-data)
 > 7. [How to fit splines to data](#splining-data)
+
 -----------------------------------------
 Welcome to Articulate Assistant Advanced!
 -----------------------------------------
@@ -24,11 +25,13 @@ So what are we looking at here? AAA uses a [[simple drag-and-drop system|Task Wi
 
 You can click on the image above to see labels showing each tool.
 
+
 Creating a new project
 ----------------------
 Alice is just starting her new research, so she wants to create a AAA project for it. She uses the menu at the top to select `Create/Copy Project` and then fills in the project details and the details of her participants. When she creates the project it is empty and contains no prompts. In AAA you _must_ have a prompt to record. To create some prompts, Alice right-clicks the empty prompts-list and selects `Edit Prompt List...`. This process is shown below.
 
 [![Animation showing creating a project and creating a prompt](Pages/Basics-of-Recording-and-Analysis/create_project.gif)](Pages/Basics-of-Recording-and-Analysis/create_project.gif)
+
 
 Recording Data
 --------------
@@ -44,6 +47,7 @@ Alice decides to move on to her next plan, which is to record simultaneous ultra
 This `Record Ultrasonic plus Video` task-window contains tools and displays we are familiar with from before: the prompt list, prompt display, ultrasound display and timelines are present as before, but now in addition we have a video display and a video timeline too. AAA could show every available tool and display simultaneously but there are so many that it would be very cluttered and hard to use, so by using task-windows we can show only the tools and displays we need for the task we want to do. If you ever want to make your own task-window because you're not satisfied with the existing ones, or if you just want to modify an existing one to suit your needs better, you can do so easily using the [[task-window designer|Window Designer]].
 
 Alice's recordings from earlier are still present in the prompt list. To keep things organized, Alice decides to make a separate prompt list for her simultaneous ultrasound, audio and video data, so she edits the [[prompt-list|Prompts List]] again by right-clicking it and this time she uses the menu at the top to select `List`→`New...` and creates a new empty list. She then uses the text box to the right to type in her new prompts, with each prompt on a new line, and presses `OK` when done. The recordings from earlier are still present, because those recordings are attached to this client _(participant)_. Alice now selects a new prompt in the list by clicking on its text, and presses [![record](Pages/Basics-of-Recording-and-Analysis/record_button.png)](Pages/Basics-of-Recording-and-Analysis/record_button.png).
+
 
 Synchronizing data
 ------------------
@@ -64,6 +68,7 @@ A synchronized video should briefly show a white square in the top-left corner o
 >  - The video contains a small white square that appears in a corner for a few frames.
 >  - The synchronization matches the starting beep to the white square, and then matches the ultrasound to the tone.
 
+
 Annotating Regions of Data
 --------------------------
 Alice wants to investigate phonemes for her research, so she wishes to annotate regions of her data with labels showing the phonemes. For this, she uses the [[Annotation tool|Annotation Tool]] in AAA, which is a powerful tool because it allows for many operations to be done on specific annotations, for example exporting splined videos and other subsets of data for all instances of a retroflex `ɻ`.
@@ -79,6 +84,7 @@ To add an annotation, click and drag within the audio timeline to select a regio
 To zoom into a region of the recording to allow more precision, you can click and drag in the audio timeline and then right-click the selected region and click `Zoom`; to return to seeing the full recording, click anywhere in the audio timeline once so there is no region selected, then right-click and click `Zoom` similarly to before.
 
 [![Animation showing zooming, adding annotations and then deleting them](Pages/Basics-of-Recording-and-Analysis/annotation_add_delete_zoom.gif)](Pages/Basics-of-Recording-and-Analysis/annotation_add_delete_zoom.gif)
+
 
 Splining data
 -------------
@@ -97,6 +103,7 @@ Splines are useful for many kinds of analysis: they can interact with many featu
    > - 2D splines allow for any shape, including looping back and intersecting itself.
    > - The built-in analysis tools for euclidian coordinates can only be performed on 2D splines, such as measuring euclidian distances and angles between the knots of two splines or calculating mean-square-distance.
    > - 2D splines can be used for some polar analysis from a different origin, for example approximating Genioglossus muscles relative to the short-tendon.
+   > - 2D splines can be used to track and compare lateral movement of objects whereas Fan splines can only track movement towards and away from the probe origin.
    > - Can be automatically batch fit to tongue anatomy with built-in tools that interface with DeepLabCut and other machine learning; such tools can only fit 2D splines and cannot fit fan splines.
    > - Splining of video camera data, such as in analysis of lip position/shape, must be done with 2D splines.
 
@@ -162,12 +169,23 @@ Alice reconsiders the analysis she wishes to perform on her data and decides to 
 
 [![Image showing the spline formatting tools, including the checkbox to toggle spline visibility](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)
 
+
 Splining data: 2D Splines
 -------------------------
 In AAA you can automatically fit 2D splines using powerful external tools. AAA natively supports DeepLabCut, a state-of-the-art machine learning tool, allowing you to fit splines using DeepLabCut entirely within AAA. 
 
 ### [[An easy, simple tutorial on how to use DeepLabCut in AAA can be found here|Using DeepLabCut in AAA]].
 
-You can also fit splines using any other external tool of your choice and [[import them into your AAA project|Importing Splines]].
+You can also fit 2D splines using any other external tool of your choice and easily [[import them into your AAA project|Importing Splines]].
 
-If you are using a ultrasound system that connects to AAA by video output _(for example a Mindray 6600 ultrasound system)_, you cannot use fan splines but you _can_ use 2D splines. You can also use 
+
+Batch splining many recordings
+------------------------------
+Once you are familiar with how to manually and automatically fit splines for individual recordings, you can try Batch Splining. 
+
+To batch fit splines, you will need to use **three** important tabs in the `Edit Splines` dialog:
+ - `Fit Spline`
+ - `Template`
+ - `Batch`
+   - `Choose Recordings`
+   - `Process Batch`
