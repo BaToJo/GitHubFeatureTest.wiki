@@ -189,4 +189,5 @@ To batch fit splines, you will need to use **three** important tabs in the `Edit
  - `Batch`
    - `Choose Recordings`
    - `Process Batch`
+
 [![Image showing the three main relevant tabs, as listed above](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)
