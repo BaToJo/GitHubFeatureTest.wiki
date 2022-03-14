@@ -7,7 +7,7 @@
 -------------------
 System Requirements
 -------------------
-To use DeepLabCut for AAA, you will need:
+To use DeepLabCut to fit 2D Splines in AAA, you will need:
  - Windows 10 or later (Windows 7 or 8 might work but are not officially supported; use at your own risk).
  - 3.57 GB free space on your hard drive to install downloaded software to.
  - Analysing recorded data should work on any computer, but if you want real-time tracking as well then you will need a [CUDA compatible GPU](https://en.wikipedia.org/wiki/CUDA) in your computer, and having one will also massively speed up data analysis.
