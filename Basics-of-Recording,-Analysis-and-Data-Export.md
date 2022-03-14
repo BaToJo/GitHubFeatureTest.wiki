@@ -171,6 +171,9 @@ Next, Alice clicks on the `Fit Spline` tab to choose an automatic tracking metho
 Next, in `Keyframes Region` in the bottom-left Alice either chooses `Select of recording` which would cause tracking to be done on the selected keyframes (either as selected in the timeline or as selected in the list on the left), or she chooses `All of recording` which would cause tracking to be done on all currently existing keyframes. She then clicks `Process this Recording`. 
 When the tracking finishes, Alice selects the `Tongue` spline and selects individual keyframes in it and makes some manual adjustments where she thinks the automatic tracking has made mistakes. 
 
+
+Splining: Hyoid and Mandible
+----------------------------
 In addition to splines, you can also automatically track the hyoid and mandible: 
 
 [![Image showing hyoid and mandible tracking markers on an ultrasound image](Pages/Basics-of-Recording-and-Analysis/HyoidMandibleDemo_Small.gif)](Pages/Basics-of-Recording-and-Analysis/HyoidMandibleDemo.gif)
