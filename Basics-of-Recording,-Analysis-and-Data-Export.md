@@ -254,6 +254,15 @@ It is now time for the automatic processing: Depending on the amount of data you
 When you are happy with all the options you have selected, click the `Process` button to begin.
 
 
+Batch Editing many Splines at once
+----------------------------------
+Alice has finished batch processing many recordings with a spline fitting algorithm and now she wants to make the Hyoid and Mandible splines invisible in every recording without having to do it manually. This is easy to do.
+
+In the `Edit Splines` dialog, in the `Batch` tab at the top there is a `Change Splines` sub-tab near the top. This lets you change many properties of splines, including their appearance, visibility and name, or delete them.
+
+[![Image showing the Change Splines sub-tab with the Hyoid and Mandible selected for Hiding, to make them invisible](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ChangeSplines_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ChangeSplines.png)
+
+
 Measuring and Analysing data using Analysis Values
 --------------------------------------------------
 
