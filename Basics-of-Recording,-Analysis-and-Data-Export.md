@@ -218,6 +218,10 @@ Alice now needs to save these `Roof` and `Min Tongue` splines as a template to b
 
 [![Image showing creation of a template by selecting 2 splines, typing in a name, and clicking Save](Pages/Basics-of-Recording-and-Analysis/BatchSplining_TemplateCreation_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_TemplateCreation.png)
 
+Now that Alice has saved her `Roof` and `Min Tongue` splines as a template, she no longer needs to keep them as splines in the recording she made them in, and she can safely delete them both. 
+
+Alice is almost ready to start the automated batch splining process, but first she needs to choose which algorithm to use. She clicks on the tab `Fit Spline` at the top of the dialog, and chooses an algorithm in the [same way as she did for splining a single recording](#splining-fan-splines).
+
 To batch fit splines, you will need to use three important tabs in the `Edit Splines` dialog:
 
 [![Image showing the three main relevant tabs, as listed below](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)
