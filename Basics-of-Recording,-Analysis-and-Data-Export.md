@@ -220,7 +220,19 @@ Alice now needs to save these `Roof` and `Min Tongue` splines as a template to b
 
 Now that Alice has saved her `Roof` and `Min Tongue` splines as a template, she no longer needs to keep them as splines in the recording she made them in, and she can safely delete them both. 
 
-Alice is almost ready to start the automated batch splining process, but first she needs to choose which algorithm to use. She clicks on the tab `Fit Spline` at the top of the dialog, and chooses an algorithm in the [same way as she did for splining a single recording](#splining-fan-splines).
+Alice is almost ready to start the automated batch splining process, but first she needs to choose which algorithm to use. She clicks on the tab `Fit Spline` at the top of the dialog, and chooses an algorithm in the [same way as she did for splining a single recording](#splining-fan-splines). _She does **not** click on the button to process the current recording._
+
+Next, Alice clicks on the `Template` tab again at the top of the dialog. This time, she clicks on the `Batch Load` sub-tab near the top. Here, Alice can see on the left a list of all templates she has previously saved, including her template she has just recently saved from her `Roof` and `Min Tongue` splines. She clicks on it in the list on the left, and on the right those `Roof` and `Min Tongue` splines appear. Alice wants to provide the `Roof` and `Min Tongue` splines to the batch process to define its tongue tracking upper and lower limits, so she ensures that the checkboxes for both of the splines are ticked on the right by clicking on them. _(If you want to load a template from a file instead, you can click on the "Browse...` button and select the appropriate file on your computer.)_
+
+Next, Alice clicks the `Batch` tab at the top of the dialog, and then the `Choose Recordings` sub-tab beneath it. This is where Alice needs to specify which recordings should be automatically processed.
+
+[![Image showing the buttons used to choose what data should be batch processed](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ChooseRecordings_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ChooseRecordings.png)
+
+First, Alice must choose whether the automatic batch splining should process each selected recording in its entirety, or only spline certain annotations (which could be all annotations if that is desired). She wants to process entire recordings, so she clicks on the `Recordings` button. 
+
+Next, she clicks on `Change Filter`. This shows a new dialog with 3 tabs: `Client`, `Recording` and `Sort`. _(The conditions that you can specify in these three tabs combine with 'AND')_. Alice clicks on each tab in turn and selects the options available to specify what data she wants the batch splining to operate on. She wants to batch spline all the recordings for her "Participant A": to do this she could either choose `Current Client` if she had a recording from "Participant A" currently loaded in AAA, or alternatively she could click `Filter on Client` and use the options to specify the client she wants. Furthermore, because Alice wants **all** the recordings for "Participant A" to be batch splined, she chooses `All Recordings`. The `Sort` tab defines the order in which the recordings or annotations will be processed, but does not affect which data gets processed. Alice clicks `OK` at the bottom of the dialog to close and save her choices. 
+
+The large white box on this dialog page now shows a list of all the recordings that Alice has specified. She visually inspects the list to double-check that it looks correct. 
 
 To batch fit splines, you will need to use three important tabs in the `Edit Splines` dialog:
 
