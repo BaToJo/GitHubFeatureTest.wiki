@@ -7,7 +7,7 @@
 -------------------
 System Requirements
 -------------------
-To use DeepLabCut for AAA, you will need:
+To use DeepLabCut to fit 2D Splines in AAA, you will need:
  - Windows 10 or later (Windows 7 or 8 might work but are not officially supported; use at your own risk).
  - 3.57 GB free space on your hard drive to install downloaded software to.
  - Analysing recorded data should work on any computer, but if you want real-time tracking as well then you will need a [CUDA compatible GPU](https://en.wikipedia.org/wiki/CUDA) in your computer, and having one will also massively speed up data analysis.
@@ -35,7 +35,7 @@ Some shorthand terms will be used throughout this tutorial:
 -----------------------------------
 Using DeepLabCut for the first time
 -----------------------------------
-DeepLabCut is a powerful but often complicated software tool. Many people struggle a lot with their first time using it. To make life easier, AAA handles most of the complicated stuff automatically so you can work with a much simpler interface. 
+DeepLabCut is a powerful but often complicated software tool. Many people struggle a lot with their first time using it. To make life easier, AAA handles most of the complicated stuff automatically so you can work with a much simpler interface. If you want to use DeepLabCut in a way not covered by AAA's simplified interface, [you can read a tutorial on using DeepLabCut's more advanced features with AAA here](https://github.com/articulateinstruments/DeepLabCut-for-Speech-Production#how-to-use-this-project), but if you just want to fit 2D splines, either individually or as a batch process, just read the rest of this page.
 
 If this is your first time using DeepLabCut, you will first need to manually install a free open-source software tool called [Anaconda](https://docs.conda.io/en/latest/miniconda.html). It is a popular data science tool which AAA will automatically communicate with to install, update and run DeepLabCut. If you already have a full version of Anaconda installed you can use that instead. 
 
@@ -50,7 +50,7 @@ Installing DeepLabCut models
 ----------------------------
 You must make at least one Model available to AAA or else it cannot use DeepLabCut to analyse data. Each Model is trained to perform a specific task, for example annotating tongue and mouth anatomy from mid-sagittal ultrasound images, or annotating lips from camera images captured facing the front of the mouth. 
 
-Models trained by Articulate Instruments for use in speech production analysis and visual feedback are available for free download here. Over time the models available here may be updated to improve accuracy or performance, or new models might be added to perform different analyses. 
+Models trained by Articulate Instruments for use in speech production analysis and visual feedback are available for [free download here](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources). Over time the models available here may be updated to improve accuracy or performance, or new models might be added to perform different analyses. 
 
 Each model should be a folder containing:
  - `Snapshot` files
