@@ -238,9 +238,17 @@ Next, she clicks on `Change Filter`. This shows a new dialog with 3 tabs: `Clien
 
 Alice clicks on each tab in turn and selects the options available to specify what data she wants the batch splining to operate on. She wants to batch spline all the recordings for her "Participant A": to do this she could either choose `Current Client` if she had a recording from "Participant A" currently loaded in AAA, or alternatively she could click `Filter on Client` and use the options to specify the client she wants. Furthermore, because Alice wants **all** the recordings for "Participant A" to be batch splined, she chooses `All Recordings`. The `Sort` tab defines the order in which the recordings or annotations will be processed, but does not affect which data gets processed. Alice clicks `OK` at the bottom of the dialog to close and save her choices. 
 
-> _(The conditions that you can specify in the three tabs combine both within each tab and also across tabs with 'AND'. Regular Expressions are parsed by the TRegExpr library which supports most but not all modern regex functionality)_. 
+> _The conditions that you can specify in the three tabs combine both within each tab and also across tabs with 'AND'. Regular Expressions are parsed by the TRegExpr library which supports most but not all modern regex functionality._
 
 The large white box on this dialog page now shows a list of all the recordings that Alice has specified. She visually inspects the list to double-check that it looks correct. 
+
+Next, Alice clicks on the `Process Batch` sub-tab at the top. This page shows a summary of all the choices she's made so far. 
+
+[![Image showing the Process Batch sub-tab with only Tongue selected for tracking](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ProcessBatch_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ProcessBatch.png)
+
+Alice wants to track the tongue. She's not interested in the Hyoid or Mandible at this time, but she checks the boxes to spline them anyway, so she can make them invisible afterwards and they will be available if she changes her mind. The `Crop tongue with` selection allows you to make all spline knots to the left of the hyoid and to the right of the mandible (respective to the probe origin) automatically have confidence of zero (and thus be invisible), which may be useful in certain research projects. Alice leaves them unchecked. 
+
+It is now time for the automatic processing: Depending on the amount of data you have chosen to be automatically batch processed, and depending on the power of your computer's processor, this might take a long time. Tracking on video data (including ultrasound systems that provide video data to AAA) is significantly slower to process than raw ultrasound data. The first time you process, it is recommended to enable `Monitor Progress` in the bottom-right, which slows down processing but shows you a live visualisation of the automated spline fitting so you can verify it's doing what you want. If you have a very large amount of data to process you might then want to disable `Monitor Progress` if you are satisfied that it's doing what you expect. When you are happy with all the options you have selected, click the `Process` button to begin.
 
 To batch fit splines, you will need to use three important tabs in the `Edit Splines` dialog:
 
