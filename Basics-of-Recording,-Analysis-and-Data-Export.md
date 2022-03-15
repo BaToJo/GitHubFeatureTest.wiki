@@ -220,7 +220,7 @@ Alice now needs to save these `Roof` and `Min Tongue` splines as a template to b
 
 Now that Alice has saved her `Roof` and `Min Tongue` splines as a template, she no longer needs to keep them as splines in the recording she made them in, and she can safely delete them both. 
 
-Alice is almost ready to start the automated batch splining process, but first she needs to choose which algorithm to use. She clicks on the tab `Fit Spline` at the top of the dialog, and chooses an algorithm in the [same way as she did for splining a single recording](#splining-fan-splines). _She does **not** click on the button to process the current recording._
+Alice is almost ready to start the automated batch splining process, but first she needs to choose which algorithm to use. She clicks on the tab `Fit Spline` at the top of the dialog, and chooses an algorithm in the [same way as she did for splining a single recording](#splining-fan-splines). There is no need to select any keyframes at this stage, and any keyframe selections here will not be used. _She does **not** click on the button to process the current recording._
 
 Next, Alice clicks on the `Template` tab again at the top of the dialog. This time, she clicks on the `Batch Load` sub-tab near the top. Here, Alice can see on the left a list of all templates she has previously saved, including her template she has just recently saved from her `Roof` and `Min Tongue` splines. She clicks on it in the list on the left, and on the right those `Roof` and `Min Tongue` splines appear. Alice wants to provide the `Roof` and `Min Tongue` splines to the batch process to define its tongue tracking upper and lower limits, so she ensures that the checkboxes for both of the splines are ticked on the right by clicking on them. _(If you want to load a template from a file instead, you can click on the `Browse...` button and select the appropriate file on your computer.)_
 
@@ -248,20 +248,10 @@ Next, Alice clicks on the `Process Batch` sub-tab at the top. This page shows a 
 
 Alice wants to track the tongue. She's not interested in the Hyoid or Mandible at this time, but she checks the boxes to track them anyway, so she can make them invisible afterwards and they will be available if she changes her mind. The `Crop tongue with` selection allows you to make all spline knots to the left of the hyoid and to the right of the mandible (respective to the probe origin) automatically have confidence of zero (and thus be invisible), which may be useful in certain research projects. Alice leaves them unchecked. 
 
-It is now time for the automatic processing: Depending on the amount of data you have chosen to be automatically batch processed, and depending on the power of your computer's processor, this might take a long time. Tracking on video data (including ultrasound systems that provide video data to AAA) is significantly slower to process than raw ultrasound data. The first time you process, it is recommended to enable `Monitor Progress` in the bottom-right, which slows down processing but shows you a live visualisation of the automated spline fitting so you can verify it's doing what you want. If you have a very large amount of data to process you might then want to disable `Monitor Progress` if you are satisfied that it's doing what you expect. When you are happy with all the options you have selected, click the `Process` button to begin.
+It is now time for the automatic processing: Depending on the amount of data you have chosen to be automatically batch processed, and depending on the power of your computer's processor, this might take a long time. Tracking on video data (including ultrasound systems that provide video data to AAA) is significantly slower to process than raw ultrasound data. The first time you process, it is recommended to enable `Monitor Progress` in the bottom-right, which slows down processing but shows you a live visualisation of the automated spline fitting so you can verify it's doing what you want. If you have a very large amount of data to process you might then want to disable `Monitor Progress` if you are satisfied that it's doing what you expect.
+> There are many factors that affect processing time so it's hard to estimate, but on a relatively modern computer it might take approximately the same amount of time to process as the total run-time of your recorded data, eg. three 1-minute recordings would take 3 minutes to process. 
 
-To batch fit splines, you will need to use three important tabs in the `Edit Splines` dialog:
-
-[![Image showing the three main relevant tabs, as listed below](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_RelevantTabs.png)
- - `Fit Spline`
- - `Template`
- - `Batch`
-   - `Choose Recordings`
-   - `Process Batch`
-
-Next, visit the `Fit Spline` tab and choose one of the fitting methods shown. There is no need to select keyframes, and any keyframe selections here will not be used. Do **not** yet click the button to process the recording. 
-
-Next, go to the `Template` tab at the top. 
+When you are happy with all the options you have selected, click the `Process` button to begin.
 
 
 Measuring and Analysing data using Analysis Values
