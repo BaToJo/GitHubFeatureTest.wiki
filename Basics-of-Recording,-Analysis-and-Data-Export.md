@@ -9,7 +9,7 @@
 >    - [Different types of Spline](#splining-data)
 >    - [How to prepare video data for splining](#splining-fan-setup)
 >    - [Fan Splines in polar coordinates](#splining-fan-splines)
->    - [Tracking the Hyoid and Mandible](#splining-hyoid-andmandible)
+>    - [Tracking the Hyoid and Mandible](#splining-hyoid-and-mandible)
 >    - [2D Splines in euclidean coordinates](#splining-2d-splines)
 >    - [Batch splining many recordings at once](#batch-splining-many-recordings)
 >    - [Editing many existing splines at once](#batch-editing-many-splines-at-once)
