@@ -127,18 +127,18 @@ Splining: Fan Setup
 -------------------
 If you are using an ultrasound system which connects to AAA by video input _(for example a Mindray 6600 ultrasound system)_, you will first need to set up a **Fan**. This is how you inform AAA where the probe origin is relative to the image, and what the field of view of the recorded data is. If you are using an ultrasound system which sends raw ultrasound data to AAA _(for example a Micro ultrasound system)_ then you do not need to perform this step because AAA knows the information automatically, and you can [[skip to the next section of this tutorial here|splining-fan-splines]].
 
-First, check if a fan already exists and is invisible: right-click on the video display and you will see an option called `Show Fan`. If that does **not** have a tick to the left of it, then click it to make any existing Fans visible. If there is no Fan present, you can proceed to set one up: right-click on the video display and select `Fan Setups`. Click on `Load`: many different ultrasound systems have presets present here, and you may find your ultrasound system already listed, which you can then click to set up the fan for it instantly. 
+First, check if a fan already exists and is invisible: right-click on the video display and you will see an option called `Show Fan`. If that does **not** have a tick to the left of it, then click it to make any existing Fans visible. If there is no Fan present, you can proceed to set one up: right-click on the video display and select `Fan Setups`. Click on `Load`: many different ultrasound systems have presets present here, and you may find your ultrasound system already listed, which you can then click to set up the fan for it instantly.
  - D = Depth _(eg. `D90` = 90mm depth)_.
  - FOV = Field of View _(eg. `104° FOV` or `104deg` = 104 degrees)_.
  - Radius = The distance from the probe origin (where the fan converges) to the surface of the probe.
 
 [![Image showing the Fan Setup dialog and the load functionality](Pages/Basics-of-Recording-and-Analysis/FanSetup_Load.png)](Pages/Basics-of-Recording-and-Analysis/FanSetup_Load.png)
 
-If you cannot find a preset that matches your equipment, please instead click on the `New` button to the left to create your own preset. Name your new preset with the `Name` field above. 
+If you cannot find a preset that matches your equipment, please instead click on the `New` button to the left to create your own preset. Name your new preset with the `Name` field above.
 
 [![Image showing creating a new spline and naming it](Pages/Basics-of-Recording-and-Analysis/FanSetup_New.png)](Pages/Basics-of-Recording-and-Analysis/FanSetup_New.png)
 
-The Fan Setup display shows the ultrasound image with a fan overlaid on the image, and you can manipulate the fan by clicking and dragging the anchor points: one at the bottom controls the fan origin, and there is an additional anchor on each side of the fan half-way up which controls the angle on that side, and you can type in specific values on the right side of the dialog. You also need to tell AAA what the scale of the image is _(eg. 5cm from top to bottom)_: the ruler is a straight line on the image with an anchor at each end which you can drag around, for example lining it up with a scale overlaid on the image by your ultrasound hardware. You can then type the distance it corresponds to on the right; the units of measurement are your responsibility to define, remember, and be consistent with in your project. 
+The Fan Setup display shows the ultrasound image with a fan overlaid on the image, and you can manipulate the fan by clicking and dragging the anchor points: one at the bottom controls the fan origin, and there is an additional anchor on each side of the fan half-way up which controls the angle on that side, and you can type in specific values on the right side of the dialog. You also need to tell AAA what the scale of the image is _(eg. 5cm from top to bottom)_: the ruler is a straight line on the image with an anchor at each end which you can drag around, for example lining it up with a scale overlaid on the image by your ultrasound hardware. You can then type the distance it corresponds to on the right; the units of measurement are your responsibility to define, remember, and be consistent with in your project.
 
 [![Animation showing how to set up a fan for a video recording](Pages/Basics-of-Recording-and-Analysis/FanSetup8.gif)](Pages/Basics-of-Recording-and-Analysis/FanSetup8.gif)
 
@@ -167,23 +167,23 @@ You can create splines that stay constant throughout a recording and you can cre
 
 > A spline that you want to stay constant throughout a recording should have only one keyframe (which should be listed on the left as a single number). In the time before a spline's first keyframe, it will have the same shape as has in its first keyframe, and likewise in the time after a spline's last keyframe it will have the same shape as in its last keyframe.
 
-Alice creates keyframes for the `Tongue` spline by selecting her region of interest in the timeline, then selecting `Every Nth video frame` and clicking `Add`. She leaves `Roof` and `Min Tongue` with only 1 keyframe each, as they were created, because she wants them to stay constant throughout the recording. 
+Alice creates keyframes for the `Tongue` spline by selecting her region of interest in the timeline, then selecting `Every Nth video frame` and clicking `Add`. She leaves `Roof` and `Min Tongue` with only 1 keyframe each, as they were created, because she wants them to stay constant throughout the recording.
 
 Next, Alice clicks on the `Fit Spline` tab to choose an automatic tracking method appropriate for fan splines. There are multiple options available:
  - **Best Fit**: Searches along each fan line, from the probe origin out to the most distal points on the fan, and searches for the brightest edge. The parameters for how it determines the brightest edge can be selected in the `Advanced 1` tab at the top, but it is advised to leave the settings at their defaults, as they have been carefully calibrated to give good results.
- - **Fast Fit**: This works exactly the same way as **Best Fit** but performs its calculations on a lower resolution of data, so processes significantly faster but gives slightly less accurate results. 
+ - **Fast Fit**: This works exactly the same way as **Best Fit** but performs its calculations on a lower resolution of data, so processes significantly faster but gives slightly less accurate results.
  - **Snap-to-Fit**: Searches for a bright edge in the same way as **Best Fit**, but only looks near the spline's current position/shape. This is particularly useful if you want to manually draw the spline shape, as you can then use **Snap-to-Fit** to contour it exactly along a nearby bright edge. In the `Advanced 1` tab you can choose how far each knot should try to search from its current position.
  - **Track**: This only works when splining more than one keyframe at a time. It uses **Snap-to-Fit**, but instead of using the position/shape of the current spline keyframe, it uses the position/shape of the spline in the previous keyframe as the seed to calculate the new keyframe from. This can be useful to stop bright areas which briefly appear in the ultrasound image from attracting the spline. **Track Back** does the same, but progresses in the opposite direction, starting at the chronological end of the recording and working back towards the beginning.
 
 > **Best Fit** and **Fast Fit** make important use of the special `Roof` and `Min Tongue` splines because they define the limits within which the search for a bright edge will occur. This is important to help the algorithm find the tongue surface and prevent it from misinterpreting other bright areas of the ultrasound image as being part of the tongue surface.
 
-Next, in `Keyframes Region` in the bottom-left Alice either chooses `Select of recording` which would cause tracking to be done on the selected keyframes (either as selected in the timeline or as selected in the list on the left), or she chooses `All of recording` which would cause tracking to be done on all currently existing keyframes. She then clicks `Process this Recording`. 
-When the tracking finishes, Alice selects the `Tongue` spline and selects individual keyframes in it and makes some manual adjustments where she thinks the automatic tracking has made mistakes. 
+Next, in `Keyframes Region` in the bottom-left Alice either chooses `Select of recording` which would cause tracking to be done on the selected keyframes (either as selected in the timeline or as selected in the list on the left), or she chooses `All of recording` which would cause tracking to be done on all currently existing keyframes. She then clicks `Process this Recording`.
+When the tracking finishes, Alice selects the `Tongue` spline and selects individual keyframes in it and makes some manual adjustments where she thinks the automatic tracking has made mistakes.
 
 
 Splining: Hyoid and Mandible
 ----------------------------
-In addition to splines, you can also automatically track the hyoid and mandible: 
+In addition to splines, you can also automatically track the hyoid and mandible:
 
 [![Image showing hyoid and mandible tracking markers on an ultrasound image](Pages/Basics-of-Recording-and-Analysis/HyoidMandibleDemo_Small.gif)](Pages/Basics-of-Recording-and-Analysis/HyoidMandibleDemo.gif)
 
@@ -191,14 +191,14 @@ You can create a `Hyoid` label and a `Mandible` label using the same button to c
 
 [![Animation showing how to automatically track the hyoid and mandible using the Edit Splines dialog](Pages/Basics-of-Recording-and-Analysis/Spline_HyoidMandible_Track.gif)](Pages/Basics-of-Recording-and-Analysis/Spline_HyoidMandible_Track.gif)
 
-Alice reconsiders the analysis she wishes to perform on her data and decides to use 2D splines instead. She doesn't want to destroy the splines she's made so far so on the `Splines` tab she selects each of her existing Splines one-at-a-time and unchecks the `Visible` box to temporarily hide them from view. 
+Alice reconsiders the analysis she wishes to perform on her data and decides to use 2D splines instead. She doesn't want to destroy the splines she's made so far so on the `Splines` tab she selects each of her existing Splines one-at-a-time and unchecks the `Visible` box to temporarily hide them from view.
 
 [![Image showing the spline formatting tools, including the checkbox to toggle spline visibility](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)](Pages/Basics-of-Recording-and-Analysis/SplineFormatting.png)
 
 
 Splining: 2D Splines
 --------------------
-In AAA you can automatically fit 2D splines using powerful external tools. AAA natively supports DeepLabCut, a state-of-the-art machine learning tool, allowing you to fit splines using DeepLabCut entirely within AAA. 
+In AAA you can automatically fit 2D splines using powerful external tools. AAA natively supports DeepLabCut, a state-of-the-art machine learning tool, allowing you to fit splines using DeepLabCut entirely within AAA.
 
 ### [[An easy, simple tutorial on how to use DeepLabCut in AAA can be found here|Using DeepLabCut in AAA]].
 
@@ -207,25 +207,25 @@ You can also fit 2D splines using any other external tool of your choice and eas
 
 Batch splining many recordings
 ------------------------------
-Once you are familiar with how to manually and automatically fit splines for individual recordings, you can try Batch Splining. 
+Once you are familiar with how to manually and automatically fit splines for individual recordings, you can try Batch Splining.
 
 Batch Splining does the same process as you did to fit a spline for one recording, but repeats it automatically for as many recordings or annotations as you want across an arbitrary number of Clients. This means you only have to choose the splining settings once at the start, then it will fit all the specified splines according to those settings.
 
 You can use this with either Fan Splines or 2D Splines; the process of using each is a bit different. To learn how to batch fit 2D Splines, [[please read this short tutorial|Using DeepLabCut in AAA]]. For Fan Splines, continue reading below.
 
-Batch Splining works by you defining one or more splines to act as a template: you only do this once, and then when you run the batch process each of these template splines will be automatically duplicated once for every recording being processed. Each of these sets of duplicated splines will then be used as the starting point from which to run the chosen tracking algorithm within each recording. So each time the batch process loads a new recording, it will paste the copied splines once, and then use them as the initial state of the splines when it runs the tracking algorithm for the recording. 
+Batch Splining works by you defining one or more splines to act as a template: you only do this once, and then when you run the batch process each of these template splines will be automatically duplicated once for every recording being processed. Each of these sets of duplicated splines will then be used as the starting point from which to run the chosen tracking algorithm within each recording. So each time the batch process loads a new recording, it will paste the copied splines once, and then use them as the initial state of the splines when it runs the tracking algorithm for the recording.
 
 The special splines called `Roof` and `Min Tongue`, as explained earlier, define the upper and lower limits within which the algorithms will try to search for the tongue. This is especially important here because we want the spline to fit the tongue surface most correctly in each recording, and to do that those upper and lower limits need to include the full range of tongue movements but also exclude as many bright areas as possible which aren't part of the tongue surface. The challenge is that we need to create **one** position/shape of `Roof` and `Min Tongue` which will be used as the limits for **every** recording. _(You can make exceptions where you use a different `Roof` and `Min Tongue` for individual recordings in your batch, and this will be explained next.)_
 
-The process may seem complicated, but it will become clearer as we walk through an example.  
+The process may seem complicated, but it will become clearer as we walk through an example.
 
-Alice plans to batch spline all the recordings she has made so far of her participant. She knows that she will need to define the `Roof` and `Min Tongue` as limits for tracking all her recordings, so she loads a few of her recordings and looks through them to familiarise herself with the limits of her participant's tongue movements. Alice chooses an arbitrary recording of her participant and opens the `Edit Splines` dialog by right-clicking on the ultrasound display. She clicks `New Spline` and selects `Fan Spline Tongue/Roof/Min` to create a `Tongue`, `Roof` and `Min Tongue` spline. At this point, Alice only needs to work with the `Roof` and `Min Tongue` splines, and she can ignore the `Tongue` spline for now. She selects each of `Roof` and `Min Tongue` in turn and clicks and drags her mouse cursor on the ultrasound display to draw the shape she wants for each, according to where she wants them to act as the upper and lower limits for all recordings. 
+Alice plans to batch spline all the recordings she has made so far of her participant. She knows that she will need to define the `Roof` and `Min Tongue` as limits for tracking all her recordings, so she loads a few of her recordings and looks through them to familiarise herself with the limits of her participant's tongue movements. Alice chooses an arbitrary recording of her participant and opens the `Edit Splines` dialog by right-clicking on the ultrasound display. She clicks `New Spline` and selects `Fan Spline Tongue/Roof/Min` to create a `Tongue`, `Roof` and `Min Tongue` spline. At this point, Alice only needs to work with the `Roof` and `Min Tongue` splines, and she can ignore the `Tongue` spline for now. She selects each of `Roof` and `Min Tongue` in turn and clicks and drags her mouse cursor on the ultrasound display to draw the shape she wants for each, according to where she wants them to act as the upper and lower limits for all recordings.
 
 Alice now needs to save these `Roof` and `Min Tongue` splines as a template to be used later in batch processing. Alice clicks on the `Template` tab at the top of the dialog. Here, she can see a list of all the splines currently in this recording. She clicks on the checkboxes to select `Roof` and `Min Tongue` and she leaves all other splines unchecked, then she types in a name for her template into the field to the left: she chooses a name that will help her remember what this template is for. She then clicks `Save`. _(You can also `Save to File...` and back up the saved template or move it to other computers, for example sending it by email)_.
 
 [![Image showing creation of a template by selecting 2 splines, typing in a name, and clicking Save](Pages/Basics-of-Recording-and-Analysis/BatchSplining_TemplateCreation_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_TemplateCreation.png)
 
-Now that Alice has saved her `Roof` and `Min Tongue` splines as a template, she no longer needs to keep them as splines in the recording she made them in, and she can safely delete them both. 
+Now that Alice has saved her `Roof` and `Min Tongue` splines as a template, she no longer needs to keep them as splines in the recording she made them in, and she can safely delete them both.
 
 Alice is almost ready to start the automated batch splining process, but first she needs to choose which algorithm to use. She clicks on the tab `Fit Spline` at the top of the dialog, and chooses an algorithm in the [same way as she did for splining a single recording](#splining-fan-splines). There is no need to select any keyframes at this stage, and any keyframe selections here will not be used. _She does **not** click on the button to process the current recording._
 
@@ -237,28 +237,28 @@ Next, Alice clicks the `Batch` tab at the top of the dialog, and then the `Choos
 
 [![Image showing the buttons used to choose what data should be batch processed](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ChooseRecordings_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ChooseRecordings.png)
 
-First, Alice must choose whether the automatic batch splining should process each selected recording in its entirety, or only spline certain annotations (which could be all annotations if that is desired). She wants to process entire recordings, so she clicks on the `Recordings` button. 
+First, Alice must choose whether the automatic batch splining should process each selected recording in its entirety, or only spline certain annotations (which could be all annotations if that is desired). She wants to process entire recordings, so she clicks on the `Recordings` button.
 
-Next, she clicks on `Change Filter`. This shows a new dialog with 3 tabs: `Client`, `Recording` and `Sort`. 
+Next, she clicks on `Change Filter`. This shows a new dialog with 3 tabs: `Client`, `Recording` and `Sort`.
 
 [![Image showing the Filter dialog, with arbitrary example settings shown](Pages/Basics-of-Recording-and-Analysis/BatchSplining_FilterDialog_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_FilterDialog.png)
 
-Alice clicks on each tab in turn and selects the options available to specify what data she wants the batch splining to operate on. She wants to batch spline all the recordings for her "Participant A": to do this she could either choose `Current Client` if she had a recording from "Participant A" currently loaded in AAA, or alternatively she could click `Filter on Client` and use the options to specify the client she wants. Furthermore, because Alice wants **all** the recordings for "Participant A" to be batch splined, she chooses `All Recordings`. The `Sort` tab defines the order in which the recordings or annotations will be processed, but does not affect which data gets processed. Alice clicks `OK` at the bottom of the dialog to close and save her choices. 
+Alice clicks on each tab in turn and selects the options available to specify what data she wants the batch splining to operate on. She wants to batch spline all the recordings for her "Participant A": to do this she could either choose `Current Client` if she had a recording from "Participant A" currently loaded in AAA, or alternatively she could click `Filter on Client` and use the options to specify the client she wants. Furthermore, because Alice wants **all** the recordings for "Participant A" to be batch splined, she chooses `All Recordings`. The `Sort` tab defines the order in which the recordings or annotations will be processed, but does not affect which data gets processed. Alice clicks `OK` at the bottom of the dialog to close and save her choices.
 
 > _The conditions that you can specify in the three tabs combine both within each tab and also across tabs with 'AND'. Regular Expressions are parsed by the TRegExpr library which supports most but not all modern regex functionality._
 
-The large white box on this dialog page now shows a list of all the recordings that Alice has specified. She visually inspects the list to double-check that it looks correct. 
+The large white box on this dialog page now shows a list of all the recordings that Alice has specified. She visually inspects the list to double-check that it looks correct.
 
-Next, Alice clicks on the `Process Batch` sub-tab at the top. This page shows a summary of all the choices she's made so far. 
+Next, Alice clicks on the `Process Batch` sub-tab at the top. This page shows a summary of all the choices she's made so far.
 
 [![Image showing the Process Batch sub-tab with only Tongue selected for tracking](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ProcessBatch_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ProcessBatch.png)
 
-Alice wants to track the tongue. She's not interested in the Hyoid or Mandible at this time, but she checks the boxes to track them anyway, so she can make them invisible afterwards and they will be available if she changes her mind. The `Crop tongue with` selection allows you to make all spline knots to the left of the hyoid and to the right of the mandible (respective to the probe origin) automatically have confidence of zero (and thus be invisible), which may be useful in certain research projects. Alice leaves them unchecked. 
+Alice wants to track the tongue. She's not interested in the Hyoid or Mandible at this time, but she checks the boxes to track them anyway, so she can make them invisible afterwards and they will be available if she changes her mind. The `Crop tongue with` selection allows you to make all spline knots to the left of the hyoid and to the right of the mandible (respective to the probe origin) automatically have confidence of zero (and thus be invisible), which may be useful in certain research projects. Alice leaves them unchecked.
 
 It is now time for the automatic processing: Depending on the amount of data you have chosen to be automatically batch processed, and depending on the power of your computer's processor, this might take a long time. Tracking on video data (including ultrasound systems that provide video data to AAA) is significantly slower to process than raw ultrasound data. The first time you process, it is recommended to enable `Monitor Progress` in the bottom-right, which slows down processing but shows you a live visualisation of the automated spline fitting so you can verify it's doing what you want. If you have a very large amount of data to process you might then want to disable `Monitor Progress` if you are satisfied that it's doing what you expect.
 > There are many factors that affect processing time so it's very hard to estimate. One user of AAA might find that their batch processing is ten times faster than another user's because of differences in their computer, the nature of their data and the algorithm(s) they've chosen. The only thing you can do is try it for yourself and find out. Processing progress across all your selected data is displayed in the progress bar at the bottom of dialog, and depending on the algorithm you're using there might also be an additional progress bar showing progress through each individual recording too.
 
-Be careful because you cannot undo any batch changes you make; it's always good practice to keep incremental backups of your work. When you are happy with all the options you have selected, click the `Process` button to begin. 
+Be careful because you cannot undo any batch changes you make; it's always good practice to keep incremental backups of your work. When you are happy with all the options you have selected, click the `Process` button to begin.
 
 
 Batch Editing many Splines at once
@@ -271,11 +271,30 @@ In the `Edit Splines` dialog, in the `Batch` tab at the top there is a `Change S
 
 The list on the left shows every spline for every client in your currently loaded project. You can choose to only affect a subset of your project's splines by using the `Choose Recordings` sub-tab above and proceeding to `Filter` the data, for example only affecting splines in recordings between certain dates. In the `Change Splines` sub-tab you can select splines on the left by clicking on their individual checkboxes, then on the right choose what you would like to change about them. You can select multiple things on the right and they will all be applied to all the selected splines on the left when you click `Change All`. Be careful because you cannot undo any batch changes you make; it's always good practice to keep incremental backups of your work.
 
-Measuring and Analysing data using Analysis Values
+Measuring and analysing data using Analysis Values
 --------------------------------------------------
+The **Analysis Values** system is a powerful suite of data analysis tools in AAA. It allows you to create many different measurements of recorded data and their relationships to each other. You can create and format graphs of Analysis Values and create your own mathematical formulae to modify Analysis Values or combine them.
 
+[[Task Windows|Task Windows]] contain only some of the tools and displays available in AAA. Before you start working with Analysis Values, it is recommended that you move to a Task Window that contains Analysis Value displays and graphs. All of the following Task Windows contain Analysis Value tools and displays by default and can be used to analyse any type of data:
+ - `Analyse Ultrasonic` _(also contains Audio and Ultrasound displays)_
+ - `Analyse Video Ultrasound` _(also contains Audio and Video displays)_
+ - `Analyse` _(also contains an Audio display)_
+ - `Analyse Ultrasonic plus Video` _(also contains Audio, Ultrasound and Video displays)_
+ - `2-Screen Ultarsound and Video` _(also contains Audio, Ultrasound and Video displays)_
+
+Next, in the menu bar at the top of the screen, click `Options` → `Analysis Values...` → `Edit...`
+
+[![Image showing the Analysis Values dialog with a Spline Area Analysis Value selected](Pages/Basics-of-Recording-and-Analysis/AnaVar_DialogFull_Small.png.png)](Pages/Basics-of-Recording-and-Analysis/AnaVar_DialogFull.png)
+
+The Analysis Value dialog might look complicated when you first see it, but it's quite straightforward.
+ - On the left is a list of all Analysis Values that you have created in the current project. _(If you've never used Analysis Values before then it's probably empty)_.
+ - The buttons on the right side of the dialog let you create new Analysis values: Each button represents a different type of data and each contains many different Analysis Values that can be used with that data type.
+ - The main area in the middle lets you learn about and choose the type of data analysis to perform.
+
+Alice is interested in the contraction of Genioglossus muscles attached to different points along the tongue's surface during production of particular phonemes. She has recorded mid-sagittal ultrasound data and has chosen to use DeepLabCut to fit 2D splines to her data. Thus, certain analyses will suit her research intents and her methodology more than others.
+
+Alice wants to investigate
 
 
 Exporting Data
 --------------
-
