@@ -6,6 +6,13 @@
 > 5. [How to synchronize audio, ultrasound and video](#synchronizing-data)
 > 6. [How to annotate regions of data with labels](#annotating-regions-of-data)
 > 7. [How to fit splines to data](#splining-data)
+>    - [Different types of Spline](#splining-data)
+>    - [How to prepare video data for splining](#splining-fan-setup)
+>    - [Fan Splines in polar coordinates](#splining-fan-splines)
+>    - [Tracking the Hyoid and Mandible](#splining-hyoid-andmandible)
+>    - [2D Splines in euclidean coordinates](#splining-2d-splines)
+>    - [Batch splining many recordings at once](#batch-splining-many-recordings)
+>    - [Editing many existing splines at once](#batch-editing-many-splines-at-once)
 > 8. [How to take measurements and analyse data](#measuring-and-analysing-data-using-analysis-values)
 > 9. [How to export your data and create data visualisations](#exporting-data)
 
@@ -251,7 +258,7 @@ Alice wants to track the tongue. She's not interested in the Hyoid or Mandible a
 It is now time for the automatic processing: Depending on the amount of data you have chosen to be automatically batch processed, and depending on the power of your computer's processor, this might take a long time. Tracking on video data (including ultrasound systems that provide video data to AAA) is significantly slower to process than raw ultrasound data. The first time you process, it is recommended to enable `Monitor Progress` in the bottom-right, which slows down processing but shows you a live visualisation of the automated spline fitting so you can verify it's doing what you want. If you have a very large amount of data to process you might then want to disable `Monitor Progress` if you are satisfied that it's doing what you expect.
 > There are many factors that affect processing time so it's very hard to estimate. One user of AAA might find that their batch processing is ten times faster than another user's because of differences in their computer, the nature of their data and the algorithm(s) they've chosen. The only thing you can do is try it for yourself and find out. Processing progress across all your selected data is displayed in the progress bar at the bottom of dialog, and depending on the algorithm you're using there might also be an additional progress bar showing progress through each individual recording too.
 
-When you are happy with all the options you have selected, click the `Process` button to begin.
+Be careful because you cannot undo any batch changes you make; it's always good practice to keep incremental backups of your work. When you are happy with all the options you have selected, click the `Process` button to begin. 
 
 
 Batch Editing many Splines at once
@@ -262,6 +269,7 @@ In the `Edit Splines` dialog, in the `Batch` tab at the top there is a `Change S
 
 [![Image showing the Change Splines sub-tab with the Hyoid and Mandible selected for Hiding, to make them invisible](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ChangeSplines_Small.png)](Pages/Basics-of-Recording-and-Analysis/BatchSplining_ChangeSplines.png)
 
+The list on the left shows every spline for every client in your currently loaded project. You can choose to only affect a subset of your project's splines by using the `Choose Recordings` sub-tab above and proceeding to `Filter` the data, for example only affecting splines in recordings between certain dates. In the `Change Splines` sub-tab you can select splines on the left by clicking on their individual checkboxes, then on the right choose what you would like to change about them. You can select multiple things on the right and they will all be applied to all the selected splines on the left when you click `Change All`. Be careful because you cannot undo any batch changes you make; it's always good practice to keep incremental backups of your work.
 
 Measuring and Analysing data using Analysis Values
 --------------------------------------------------
