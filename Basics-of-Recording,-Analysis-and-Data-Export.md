@@ -299,7 +299,7 @@ When Alice [[fit 2D splines to her data using DeepLabCut|Using DeepLabCut in AAA
 
 Alice clicks on the `Spline` button on the right to create a new Spline Analysis Value and she gives it an appropriate name. _(If you wish to rename an Analysis Value, you need to delete it and remake it)_. She ensures that she has her new Analysis Value selected in the list on the left, then because she's working with 2D splines she selects the `2D Spline` tab at the top, and because she wants to measure the distance between two knots _(one on the tongue and one on a spline that defines the short-tendon)_, she clicks on `Dist AB Knot` to measure the distance between two spline knots. She then uses the drop-down boxes to specify the splines, and inputs the index of the specific knots _(the first knot is index zero)_.
 
-[![Animation showing the creation of a new spline Analysis Value](Pages/Basics-of-Recording-and-Analysis/AnaVar_VarCreation.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_VarCreation.gif)
+[![Animation showing the creation of a new spline Analysis Value](Pages/Basics-of-Recording-and-Analysis/AnaVar_VarCreation_Small.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_VarCreation.gif)
 
 Alice repeats this process to create a total of 5 Analysis Values corresponding to her chosen tongue regions: Root, Body, Dorsum, Blade and Tip. Each Analysis Value she has created now measures the distance from a tongue region to the short-tendon.
 
