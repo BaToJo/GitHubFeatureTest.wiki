@@ -275,7 +275,7 @@ Measuring and analysing data using Analysis Values
 --------------------------------------------------
 The **Analysis Values** system is a powerful suite of data analysis tools in AAA. It allows you to create many different measurements of recorded data and their relationships to each other. You can create and format graphs of Analysis Values and create your own mathematical formulae to modify Analysis Values or combine them.
 
-[[Task Windows|Task Windows]] contain only some of the tools and displays available in AAA. Before you start working with Analysis Values, it is recommended that you move to a Task Window that contains Analysis Value displays and graphs. All of the following Task Windows contain Analysis Value tools and displays by default and can be used to analyse any type of data:
+[[Task Windows|Task Windows]] each contain only some of the tools and displays available in AAA. Before you start working with Analysis Values, it is recommended that you move to a Task Window that contains Analysis Value displays and graphs, by clicking on one in the menu bar at the top of the screen. All of the following Task Windows contain Analysis Value tools and displays by default and can be used to analyse any type of data:
  - `Analyse Ultrasonic` _(also contains Audio and Ultrasound displays)_
  - `Analyse Video Ultrasound` _(also contains Audio and Video displays)_
  - `Analyse` _(also contains an Audio display)_
@@ -284,17 +284,65 @@ The **Analysis Values** system is a powerful suite of data analysis tools in AAA
 
 Next, in the menu bar at the top of the screen, click `Options` → `Analysis Values...` → `Edit...`
 
-[![Image showing the Analysis Values dialog with a Spline Area Analysis Value selected](Pages/Basics-of-Recording-and-Analysis/AnaVar_DialogFull_Small.png.png)](Pages/Basics-of-Recording-and-Analysis/AnaVar_DialogFull.png)
+[![Image showing the Analysis Values dialog with a Spline Area Analysis Value selected](Pages/Basics-of-Recording-and-Analysis/AnaVar_DialogFull_Small.png)](Pages/Basics-of-Recording-and-Analysis/AnaVar_DialogFull.png)
 
 The Analysis Value dialog might look complicated when you first see it, but it's quite straightforward.
- - On the left is a list of all Analysis Values that you have created in the current project. _(If you've never used Analysis Values before then it's probably empty)_.
- - The buttons on the right side of the dialog let you create new Analysis values: Each button represents a different type of data and each contains many different Analysis Values that can be used with that data type.
+ - On the left is a list of all Analysis Values that you have created in the current project. _(Analysis Values are shared across all clients within a single project. If you've created a new project then it will have automatically copied all Analysis Values from the previous project you had loaded. You can easily delete a selected Analysis Value using the `Delete Analysis` button in the bottom right)_.
+ - The buttons on the right side of the dialog let you create new Analysis Values: Each button represents a different type of data and each contains many different Analysis Values that can be used with that data type.
  - The main area in the middle lets you learn about and choose the type of data analysis to perform.
 
-Alice is interested in the contraction of Genioglossus muscles attached to different points along the tongue's surface during production of particular phonemes. She has recorded mid-sagittal ultrasound data and has chosen to use DeepLabCut to fit 2D splines to her data. Thus, certain analyses will suit her research intents and her methodology more than others.
+Alice is interested in the contraction of Genioglossus muscles attached to different points along the tongue's surface during production of particular phonemes. She has recorded mid-sagittal ultrasound data and has chosen to use DeepLabCut to fit 2D splines to her data. Thus, certain analyses will suit her research intents and her methods more than others.
 
-Alice wants to investigate
+There are many Analysis Values you can create to measure and compare different things. Every one provides its own explanation and diagram showing what it does. You can see this in the area below each Analysis Value's settings. _(For example in the image above you can see the `2D Spline` `Area` analysis is selected, and so a diagram is visible explaining the functionality of this selected Analysis Value)._
+
+When Alice [[fit 2D splines to her data using DeepLabCut|Using DeepLabCut in AAA]], she splined the tongue surface and also the hyoid, the mandible and the short-tendon. In order to measure the Genioglossus muscle contractions, she wants to measure the distance from the short-tendon to various points on the tongue surface. Because this is a measurement of spline data, she creates a `Spline` Analysis Value.
+
+Alice clicks on the `Spline` button on the right to create a new Spline Analysis Value and she gives it an appropriate name. _(If you wish to rename an Analysis Value, you need to delete it and remake it)_. She ensures that she has her new Analysis Value selected in the list on the left, then because she's working with 2D splines she selects the `2D Spline` tab at the top, and because she wants to measure the distance between two knots _(one on the tongue and one on a spline that defines the short-tendon)_, she clicks on `Dist AB Knot` to measure the distance between two spline knots. She then uses the drop-down boxes to specify the splines, and inputs the index of the specific knots _(the first knot is index zero)_.
+
+[![Animation showing the creation of a new spline Analysis Value](Pages/Basics-of-Recording-and-Analysis/AnaVar_VarCreation.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_VarCreation.gif)
+
+Alice repeats this process to create a total of 5 Analysis Values corresponding to her chosen tongue regions: Root, Body, Dorsum, Blade and Tip. Each Analysis Value she has created now measures the distance from a tongue region to the short-tendon.
+
+After closing the dialog, the new Analysis Values become automatically visible overlaid together on line graph in AAA, showing the change in each Analysis Value over time. However, at the moment the formatting is very simple, homogeneous and hard to read. To the left of the graph, the Analysis Values present in the chart are listed.
+
+[![Image showing the default Analysis Value chart appearance, which is hard to read](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartDefault.png)](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartDefault.png)
+
+You can easily improve the appearance of the chart. Right-click on the Analysis Value names to the left and click `Edit Chart...`. You will see a dialog showing all Analysis Values in your project with a checkbox to the left of each. You can tick or untick them to show or hide them on the graph. To the right is the settings for the currently selected Analysis Value.
+
+[![Animation showing the chart formatting options you can edit](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartSettings_Small.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartSettings.gif)
+
+- The `Axis` tab at the bottom allows you to fine-tune the vertical axis. _(The horizontal axis is always tied to the visible region of the recording, which you can change by clicking and dragging the mouse cursor in the audio timeline, then right-clicking within your selection and clicking `Zoom`; you can then drag the sides of the selected region around to expand or contract them)._
+- The `Line` tab at the bottom lets you change the appearance of the selected Analysis Value in the chart, for example changing its color, style and thickness.
+- The `Chart` tab lets you name the current chart, and also create a new chart with the `Add` button. New charts will be visible adjacent to your other chart(s), which allows you to split your Analysis Values across multiple charts for clearer visualisation and comparison.
+
+[![Image showing a formatted Analysis Value chart using SavGol smoothing](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartFormattedRaw.png)](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartFormattedRaw.png)
+
+Alice formats the different Analysis Values in her chart to look clearer and more readable, but she's worried that the estimation error noise in the DeepLabCut splining is making it hard to see the trends. She decides to create a smoothing filter: It's time to make some Maths Analysis Values.
+
+Alice re-opens the Analysis Values dialog from the menu at the top _(`Options` → `Analysis Values...` → `Edit...`)._ She creates a new Maths Analysis Value by clicking the `Maths` button on the right and gives it a descriptive name for its intended purpose. A Maths Analysis Value consists of a free text field where you can type in a formula.
+
+> **All** Analysis Values of any type must ultimately resolve to a scalar. For `Maths` Analysis Values, you can see a list of all operators and functions you can use by selecting a `Maths` Analysis Value and clicking the question-mark (`?`) button near the top.
+
+Maths Analysis Values also include an optional smoothing filter _(which is applied after your specified equation resolves but before any differentiation)._ You can click on the `Edit Filter` button below your equation and choose a smoothing filter using the tabs available at the top of the new dialog.
+
+[![Animation showing a Maths Analysis Value being created with a SavGol filter](Pages/Basics-of-Recording-and-Analysis/AnaVar_MathsSavGol.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_MathsSavGol.gif)
+
+By creating a Maths Analysis Value it will be automatically added to your existing charts, and it exists separately from any Analysis Values that are used in its equation _(even if it only exists to smooth another Analysis Value)._ You may wish to format your new Maths Analysis Value to make it more presentable on the chart.
+
+After trying the different smoothing filters, Alice settles on a SavGol (m=2) filter operating on a sample window of 40ms, and as such she creates a Maths Analysis Value to act as a smoothed version of each of her Spline Analysis Values. She edits the chart to show her new Analysis Values instead of her original Spline Analysis Values, and formats them to be visually easier to read.
+
+[![Image showing a formatted Analysis Value chart using SavGol smoothing](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartFormatted.png)](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartFormatted.png)
+
+Next, Alice wishes to create a metric that describes the degree of retroflection in the tongue. This is what Maths Analysis Values are really useful for. She re-opens the Analysis Value dialog, creates a new `Maths` Analysis Value which names describing her metric, ands then she writes an equation for it.
+
+[![Animation showing the creation of an equation that uses other Analysis Values as variables](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionCreation.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionCreation.gif)
+
+In the chart editor, she uses the `Chart` tab at the bottom to `Add` a new chart, and checks the box for her new Analysis Value "Retroflection".
+
+[![Image showing the creation of an equation that uses other Analysis Values as variables](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)
 
 
 Exporting Data
 --------------
+
+exp((GG_Tip+GG_Body)-GG_Dorsum)
