@@ -340,7 +340,7 @@ Next, Alice wishes to create a metric that describes the degree of retroflection
 
 [![Animation showing the creation of an equation that uses other Analysis Values as variables](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionCreation.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionCreation.gif)
 
-In the chart editor, she uses the `Chart` tab at the bottom to `Add` a new chart, and checks the box for her new Analysis Value "Retroflection" to load it into the chart. By using multiple charts and [distinct](https://spectrum.adobe.com/page/color-for-data-visualization/) [readable](https://en.wikipedia.org/wiki/Color_appearance_model) [formatting](http://www.workwithcolor.com/hsl-color-picker-01.htm), Alice can keep specific Analysis Values overlaid for visual comparison while keeping others separate.
+In the chart editor, she uses the `Chart` tab at the bottom to `Add` a new chart, and checks the box for her new Analysis Value "Retroflection" to load it into the chart. By using multiple charts and [distinct](https://spectrum.adobe.com/page/color-for-data-visualization/) [readable](https://en.wikipedia.org/wiki/Color_appearance_model) [formatting](http://www.workwithcolor.com/mm-color-blender-01.htm), Alice can keep specific Analysis Values overlaid for visual comparison while keeping others separate.
 
 [![Image showing the creation of an equation that uses other Analysis Values as variables](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)
 
