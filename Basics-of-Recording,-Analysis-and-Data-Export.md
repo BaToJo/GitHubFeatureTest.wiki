@@ -315,9 +315,12 @@ You can easily improve the appearance of the chart. Right-click on the Analysis 
 - The `Line` tab at the bottom lets you change the appearance of the selected Analysis Value in the chart, for example changing its color, style and thickness.
 - The `Chart` tab lets you name the current chart, and also create a new chart with the `Add` button. New charts will be visible adjacent to your other chart(s), which allows you to split your Analysis Values across multiple charts for clearer visualisation and comparison.
 
-[![Image showing a formatted Analysis Value chart using SavGol smoothing](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartFormattedRaw.png)](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartFormattedRaw.png)
+When Alice finishes making changes, she closes the dialog then refreshes the chart to ensure her latest changes are visible: You can click `Options` → `Analysis Values...` → `Re-Calc Current Recording` to make AAA recalculate every Analysis Value to incorprate any changes that's been made. Then, right-click on the Analysis Value chart and click `Zoom` and choose an option. Alice is more interested in relative comparisons than absolute ones, so she clicks `Zoom` → `Zoom each to fit` which normalises every line on the graph show its minimum as the lowest value within the visible graph area, and show its maximum as the highest value within the visible graph area.
 
-Alice formats the different Analysis Values in her chart to look clearer and more readable, but she's worried that the estimation error noise in the DeepLabCut splining is making it hard to see the trends. She decides to create a smoothing filter: It's time to make some Maths Analysis Values.
+[![Image showing a formatted Analysis Value chart using SavGol smoothing](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartFormattedRaw.png)](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartFormattedRaw.png)
+> It's good practice to make a habit of recalculating and zooming any time you make a significant change to an Analysis Value.
+
+Alice has formatted the different Analysis Values in her chart to look clearer and more readable, but she's worried that the estimation error noise in the DeepLabCut splining is making it hard to see the trends. She decides to create a smoothing filter: this can be done using Maths Analysis Values.
 
 Alice re-opens the Analysis Values dialog from the menu at the top _(`Options` → `Analysis Values...` → `Edit...`)._ She creates a new Maths Analysis Value by clicking the `Maths` button on the right and gives it a descriptive name for its intended purpose. A Maths Analysis Value consists of a free text field where you can type in a formula.
 
