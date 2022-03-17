@@ -13,7 +13,7 @@
 >    - [2D Splines in euclidean coordinates](#splining-2d-splines)
 >    - [Batch splining many recordings at once](#batch-splining-many-recordings)
 >    - [Editing many existing splines at once](#batch-editing-many-splines-at-once)
-> 8. [How to analyse and measure data](#analysing-and-measuring-data-using-analysis-values)
+> 8. [How to analyse and measure data, and create live graphs](#analysing-and-measuring-data-using-analysis-values)
 > 9. [How to export your data and analyses, and create data visualisations](#exporting-data)
 
 -----------------------------------------
@@ -348,4 +348,3 @@ In the chart editor, she uses the `Chart` tab at the bottom to `Add` a new chart
 Exporting Data
 --------------
 
-exp((GG_Tip+GG_Body)-GG_Dorsum)
