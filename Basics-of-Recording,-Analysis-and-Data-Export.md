@@ -13,8 +13,8 @@
 >    - [2D Splines in euclidean coordinates](#splining-2d-splines)
 >    - [Batch splining many recordings at once](#batch-splining-many-recordings)
 >    - [Editing many existing splines at once](#batch-editing-many-splines-at-once)
-> 8. [How to take measurements and analyse data](#measuring-and-analysing-data-using-analysis-values)
-> 9. [How to export your data and create data visualisations](#exporting-data)
+> 8. [How to analyse and measure data](#analysing-and-measuring-data-using-analysis-values)
+> 9. [How to export your data and analyses, and create data visualisations](#exporting-data)
 
 -----------------------------------------
 Welcome to Articulate Assistant Advanced!
@@ -271,7 +271,7 @@ In the `Edit Splines` dialog, in the `Batch` tab at the top there is a `Change S
 
 The list on the left shows every spline for every client in your currently loaded project. You can choose to only affect a subset of your project's splines by using the `Choose Recordings` sub-tab above and proceeding to `Filter` the data, for example only affecting splines in recordings between certain dates. In the `Change Splines` sub-tab you can select splines on the left by clicking on their individual checkboxes, then on the right choose what you would like to change about them. You can select multiple things on the right and they will all be applied to all the selected splines on the left when you click `Change All`. Be careful because you cannot undo any batch changes you make; it's always good practice to keep incremental backups of your work.
 
-Measuring and analysing data using Analysis Values
+Analysing and measuring data using Analysis Values
 --------------------------------------------------
 The **Analysis Values** system is a powerful suite of data analysis tools in AAA. It allows you to create many different measurements of recorded data and their relationships to each other. You can create and format graphs of Analysis Values and create your own mathematical formulae to modify Analysis Values or combine them.
 
