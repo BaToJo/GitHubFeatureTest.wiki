@@ -324,7 +324,7 @@ Alice has formatted the different Analysis Values in her chart to look clearer a
 
 Alice re-opens the Analysis Values dialog from the menu at the top _(`Options` → `Analysis Values...` → `Edit...`)._ She creates a new Maths Analysis Value by clicking the `Maths` button on the right and gives it a descriptive name for its intended purpose. A Maths Analysis Value consists of a free text field where you can type in a formula.
 
-> **All** Analysis Values of any type must ultimately resolve to a scalar. For `Maths` Analysis Values, you can see a list of all operators and functions you can use by selecting a `Maths` Analysis Value and clicking the question-mark (`?`) button near the top.
+> **All** Analysis Values of any type must ultimately evaluate to a scalar. For `Maths` Analysis Values, you can see a list of all operators and functions you can use by selecting a `Maths` Analysis Value and clicking the question-mark (`?`) button near the top.
 
 Maths Analysis Values also include an optional smoothing filter _(which is applied after your specified equation resolves but before any differentiation)._ You can click on the `Edit Filter` button below your equation and choose a smoothing filter using the tabs available at the top of the new dialog.
 
