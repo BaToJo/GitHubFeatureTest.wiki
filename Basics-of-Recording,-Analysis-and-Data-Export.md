@@ -336,7 +336,7 @@ After trying the different smoothing filters, Alice settles on a SavGol (m=2) fi
 
 [![Image showing a formatted Analysis Value chart using SavGol smoothing](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartFormatted.png)](Pages/Basics-of-Recording-and-Analysis/AnaVar_ChartFormatted.png)
 
-Next, Alice wishes to create a metric that describes the degree of retroflection in the tongue. This is what Maths Analysis Values are really useful for. She re-opens the Analysis Value dialog, creates a new `Maths` Analysis Value which names describing her metric, ands then she writes an equation for it.
+Next, Alice wishes to create a metric that describes the degree of retroflection in the tongue. This is what Maths Analysis Values are really useful for. She re-opens the Analysis Value dialog, creates a new `Maths` Analysis Value which she names descriptively, ands then she writes an equation for it.
 
 [![Animation showing the creation of an equation that uses other Analysis Values as variables](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionCreation.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionCreation.gif)
 
