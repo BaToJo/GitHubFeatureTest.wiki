@@ -346,8 +346,90 @@ In the chart editor, she uses the `Chart` tab at the bottom to `Add` a new chart
 [formatting](http://www.workwithcolor.com/mm-color-blender-01.htm),
 Alice can keep specific Analysis Values overlaid for visual comparison while keeping others separate.
 
-[![Image showing the creation of an equation that uses other Analysis Values as variables](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)
+[![Animation showing multiple charts of analysis values which each show changing ultrasonic data over time](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)](Pages/Basics-of-Recording-and-Analysis/AnaVar_RetroflectionDemo.gif)
 
 
 Exporting Data
 --------------
+Alice has finished analysing her data and wishes to export her results to put in a paper. AAA provides multiple tools for exporting data in useful formats:
+ - "**[Export Data](#export-data)"**: Get tables of Analysis Values and raw data values as comma-separated-variable _(.CSV)_ files for putting in an appendix or for further analysis _(eg. R, SPSS, Excel)_.
+ - "**[Publisher](#publisher)**": Make visualisations of your data, such as combining labelled graphs, timelines and other information directly from your project into a single image.
+ - "**[Make Movie](#make-movie)**": Design animated videos that show multiple types of data concurrently changing over time in a clear, readable layout.
+ - "**[Export Files](#export-files)**": Export your raw recorded data in its entirety out of AAA for backup or for importing into other software.
+
+### **Export Data**:
+> You can access this from the menu bar at the top of the screen by clicking `File` → `Export` → `Data...`
+
+[![Animation showing an overview of the Export Data dialog](Pages/Basics-of-Recording-and-Analysis/ExportData_DialogOverview_Small.gif)](Pages/Basics-of-Recording-and-Analysis/ExportData_DialogOverview.gif)
+
+The data export dialog is divided into 4 main tabs at the top.
+First, use the `Export File` tab to choose the name and location of the .csv file to create which will contain the exported data and analysis values. For .csv export, ensure that the checkbox `Export to file` is ticked.
+
+Next, go to the `Filter` tab: you can choose to either `Export Recordings` for whole recordings or `Export Annotations` to export only the data within the timespan of specified animations, then click `Change Filter` and specify the conditions a recording or annotation must meet to be exported.
+
+Next, in the `Rows` tab you must specify which data points should be included within each of the previously specified recordings or annotations. Raw data, and any values derived directly from it, exist only at data frames _(for example, if you recorded video at 22Hz, then there would be 22 video data frames per second in your recording)_. This defines what data points can be exported.
+
+> If you wanted to export every raw data point, you would choose `All Video Frames` or `All Ultrasonic Frames`, but this might include many raw data points which do not have a corresponding Analysis Value or Spline keyframe. If you wish to export only the data from your Analysis Values, you may wish to select `All Spline Keyframes` to avoid data frames which have no corresponding spline or which contain extrapolated values.
+
+The `Data Summary` sub-tab lets you choose if you want to add some simple statistics to your exported data file. If you are planning to use tools external to AAA to analyse your data after export, it is probably better to choose `Just write data`.
+
+
+### **Publisher**:
+> You can access this from the menu bar at the top of the screen by clicking `File` → `Publisher...`
+
+
+
+### **Make Movie**:
+> You can access this by right-clicking on an ultrasound or video display and selecting `Make Movie...`
+
+[![Animation showing how to re=arrange desired elements of a movie by clicking and dragging elements the mouse in the Make Movie dialog](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Arrangement_Small.gif)](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Arrangement.gif)
+
+You can design a video of your data by arranging several different types of data visualisation into a layout of your choice. You can click-and-drag elements from the list on the right to arrange in the window display in the left. Each element is a visualisation of data that changes over time in your recording: in your movie, they will always be synchronized as long as your data is synchronised, and as such will be shown changing concurrently.
+
+> [Click here to see how to easily synchronize data.](#synchronizing-data)
+
+You can choose the location to save your movie by clicking `Browse` at the top-right of the dialog, or by typing a file-path at the top. You can also select playback speed, and video dimensions, and frame-rate _(higher values result in smoother looking video but also much larger file-size)_.
+
+The `Background` color is used in areas where the aspect ratio of images (eg. your recorded video) differs from the space you've given it in your chosen layout.
+
+> _Here is an example movie made using the layout and settings shown above:_ [![An example movie made using the layout shown above](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Example.gif)](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Example.gif)
+
+### **Export Files**:
+> You can access this from the menu bar at the top of the screen by clicking `File` → `Export` → `Files...`
+
+[![Animation showing the Export Files dialog being used to export audio, ultrasound, video and annotation data](Pages/Basics-of-Recording-and-Analysis/ExportFiles_Dialog_Small.gif)](Pages/Basics-of-Recording-and-Analysis/ExportFiles_Dialog.gif)
+
+This dialog lets you choose one or more types of your raw data to be saved as files on your computer in common standard file formats, making them easy to import into other software or backup. Any type of data you can record using AAA can be exported like this.
+
+[![Image showing the tabs at the top of the Export Files dialog, which you can use to select data types for export](Pages/Basics-of-Recording-and-Analysis/ExportFiles_Tabs.png)](Pages/Basics-of-Recording-and-Analysis/ExportFiles_Tabs.png)
+The tabs along the top of the dialog each correspond to a type of data, and you can visit each tab to choose whether or not to export that type of data. Each tab also has settings you can use specify data formatting, or choose a subset to export, if desired.
+
+To export, you must choose a folder as the location to save your exported data to by using the `Browse` button or typing in a file path. You **must** also click the button `Select Clients/Sessions to Export' and tick the checkboxes for every client you want to export the data for. _(If you select only one client and that client has more than one recording associated with it then you can also specify a subset of those recordings to export)_.
+
+For naming your exported files, you have two options:
+ 1. You can type a file name 'stem' which will prefix all exported file names, and will automatically increment a counter for every recording exported. You can choose the number it will start at and how many digits should be used.
+ _eg. Stem `File`, start `1` and numerals `3` would export the first 9 files as something like:_
+    ```
+    File001.avi
+    File001.spl
+    File001_Track0.wav
+    File002.avi
+    File002.spl
+    File002_Track0.wav
+    File003.avi
+    File003.spl
+    File003_Track0.wav
+    ```
+ 2. You can check the box `Use Prompt` to prefix each file with the full prompt text for its recording, and increment the numbers for each recording within the same prompt. If you have very long prompts this will create very long filenames.
+ _eg. `Use Prompt`, start `1` and numerals `3` would export the first 9 files as something like:_
+    ```
+    Lorem ipsum001.avi
+    Lorem ipsum001.spl
+    Lorem ipsum001_Track0.wav
+    Lorem ipsum002.avi
+    Lorem ipsum002.spl
+    Lorem ipsum002_Track0.wav
+    Dolor sit amet001.avi
+    Dolor sit amet001.spl
+    Dolor sit amet001_Track0.wav
+    ```
