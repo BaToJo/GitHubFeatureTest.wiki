@@ -352,10 +352,53 @@ Alice can keep specific Analysis Values overlaid for visual comparison while kee
 Exporting Data
 --------------
 Alice has finished analysing her data and wishes to export her results to put in a paper. AAA provides multiple tools for exporting data in useful formats:
- - "**[Export Data](#export-data)"**: Get tables of Analysis Values and raw data values as comma-separated-variable _(.CSV)_ files for putting in an appendix or for further analysis _(eg. R, SPSS, Excel)_.
  - "**[Publisher](#publisher)**": Make visualisations of your data, such as combining labelled graphs, timelines and other information directly from your project into a single image.
  - "**[Make Movie](#make-movie)**": Design animated videos that show multiple types of data concurrently changing over time in a clear, readable layout.
+ - "**[Export Data](#export-data)"**: Get tables of Analysis Values and raw data values as comma-separated-variable _(.CSV)_ files for putting in an appendix or for further analysis _(eg. R, SPSS, Excel)_.
  - "**[Export Files](#export-files)**": Export your raw recorded data in its entirety out of AAA for backup or for importing into other software.
+
+
+### **Publisher**:
+So far, Alice has used many tools in AAA to help her find interesting patterns in her data, and now she wants to present some examples of her findings. The Publisher in AAA is a fast, easy way to make plots of data and automatically keep data tied to common axes for comparison. You can arrange and format data visualisations and then export them as images to put in a document or import into other software.
+
+> You can open the Publisher from the menu bar at the top of the screen by clicking `File` → `Publisher...`
+
+When you first open the publisher it might initially look confusing, but its controls are simple and consistently laid out.
+ - At the top is a row of menus you can use to load in new Elements such as data plots, labels, etc.
+ - On the left of the Publisher is a list of all Elements you've added to your canvas. When you first start you won't have any Elements yet so the list will be empty.
+ - At the bottom of the Publisher is a gray region where information and settings for your currently selected Element will be displayed. This will also be blank while you have no Elements.
+
+The publisher lets you plot data and analyses over time, such as audio spectrograms and Analysis Values. For these plots, you must first select a region of interest in your recording's audio timeline _(outside the Publisher)_ by clicking-and-dragging within the timeline with your mouse cursor. You can then add the appropriate element _(eg. Analysis plot)_ from the Publisher menu.
+
+Alice selects a region of interest in her timeline corresponding to her participant's spoken word "orthodontist", and creates a plot of three of her Analysis Values. She creates an axis from the `Axes` menu and then _ties_ the three Analysis plots to it together _(using control-click, select both the axis and each plot to tie, then click `Axes` → `Tie Plots to Axes` → `x-y Axis` : this means that they share the same X and Y axes, so are directly compared)_.
+
+[![Animation showing 3 analysis plots being created, tied to an axes element, then formatted and arranged on the canvas.](Pages/Basics-of-Recording-and-Analysis/Publisher_Plots_and_Axes2_Small.gif)](Pages/Basics-of-Recording-and-Analysis/Publisher_Plots_and_Axes2.gif)
+
+Alice also adds an audio spectrogram, and ties it to the same axis as the other Elements, however, she only ties it to the x-axis: this means that it shares the same x-axis (the time axis) with the three Analysis plots and so can be compared temporally, but can be freely moved and resized in the y-axis.
+> For plots of data over time it's useful to tie only the x-axis of a group because that's the time axis, so you can freely arrange and scale the plots vertically to your taste and they'll be guaranteed to be lined up in the time axis using the same scale.
+
+Axes can be rescaled and renamed by selecting them and using the settings panel at the bottom of the Publisher window. Any changes you make to an axis will affect all Elements tied to it _(eg. Analysis plots and audio waveforms)_ since they share the same axis.
+
+You can also format many elements such as the appearance of lines in a line graph _(eg. color, font, text size, or rename then Element)_ by selecting the Element in the list on the left and then using the `Plot` menu at the top.
+
+Alice is satisfied with her plot and wants to import it into other software outside AAA. She clicks `File` → `Save Bitmap...` and chooses a resolution to save her canvas to as a raster image. If you want to copy your canvas as an image to your Windows clipboard, you can click `Edit` → `Copy` and choose a resolution; you can then paste it into 3rd-party software such as a _Microsoft Word_ document or an image editing program.
+
+
+### **Make Movie**:
+> You can access this by right-clicking on an ultrasound or video display and selecting `Make Movie...`
+
+[![Animation showing how to re=arrange desired elements of a movie by clicking and dragging elements the mouse in the Make Movie dialog](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Arrangement_Small.gif)](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Arrangement.gif)
+
+You can design a video of your data by arranging several different types of data visualisation into a layout of your choice. You can click-and-drag elements from the list on the right to arrange in the window display in the left. Each element is a visualisation of data that changes over time in your recording: in your movie, they will always be synchronized as long as your data is synchronised, and as such will be shown changing concurrently.
+
+> [Click here to see how to easily synchronize data.](#synchronizing-data)
+
+You can choose the location to save your movie by clicking `Browse` at the top-right of the dialog, or by typing a file-path at the top. You can also select playback speed, and video dimensions, and frame-rate _(higher values result in smoother looking video but also much larger file-size)_.
+
+The `Background` color is used in areas where the aspect ratio of images (eg. your recorded video) differs from the space you've given it in your chosen layout.
+
+> _Here is an example movie made using the layout and settings shown above:_ [![An example movie made using the layout shown above](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Example.gif)](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Example.gif)
+
 
 ### **Export Data**:
 > You can access this from the menu bar at the top of the screen by clicking `File` → `Export` → `Data...`
@@ -374,26 +417,6 @@ Next, in the `Rows` tab you must specify which data points should be included wi
 The `Data Summary` sub-tab lets you choose if you want to add some simple statistics to your exported data file. If you are planning to use tools external to AAA to analyse your data after export, it is probably better to choose `Just write data`.
 
 
-### **Publisher**:
-> You can access this from the menu bar at the top of the screen by clicking `File` → `Publisher...`
-
-
-
-### **Make Movie**:
-> You can access this by right-clicking on an ultrasound or video display and selecting `Make Movie...`
-
-[![Animation showing how to re=arrange desired elements of a movie by clicking and dragging elements the mouse in the Make Movie dialog](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Arrangement_Small.gif)](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Arrangement.gif)
-
-You can design a video of your data by arranging several different types of data visualisation into a layout of your choice. You can click-and-drag elements from the list on the right to arrange in the window display in the left. Each element is a visualisation of data that changes over time in your recording: in your movie, they will always be synchronized as long as your data is synchronised, and as such will be shown changing concurrently.
-
-> [Click here to see how to easily synchronize data.](#synchronizing-data)
-
-You can choose the location to save your movie by clicking `Browse` at the top-right of the dialog, or by typing a file-path at the top. You can also select playback speed, and video dimensions, and frame-rate _(higher values result in smoother looking video but also much larger file-size)_.
-
-The `Background` color is used in areas where the aspect ratio of images (eg. your recorded video) differs from the space you've given it in your chosen layout.
-
-> _Here is an example movie made using the layout and settings shown above:_ [![An example movie made using the layout shown above](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Example.gif)](Pages/Basics-of-Recording-and-Analysis/MakeMovie_Example.gif)
-
 ### **Export Files**:
 > You can access this from the menu bar at the top of the screen by clicking `File` → `Export` → `Files...`
 
@@ -402,13 +425,14 @@ The `Background` color is used in areas where the aspect ratio of images (eg. yo
 This dialog lets you choose one or more types of your raw data to be saved as files on your computer in common standard file formats, making them easy to import into other software or backup. Any type of data you can record using AAA can be exported like this.
 
 [![Image showing the tabs at the top of the Export Files dialog, which you can use to select data types for export](Pages/Basics-of-Recording-and-Analysis/ExportFiles_Tabs.png)](Pages/Basics-of-Recording-and-Analysis/ExportFiles_Tabs.png)
+
 The tabs along the top of the dialog each correspond to a type of data, and you can visit each tab to choose whether or not to export that type of data. Each tab also has settings you can use specify data formatting, or choose a subset to export, if desired.
 
 To export, you must choose a folder as the location to save your exported data to by using the `Browse` button or typing in a file path. You **must** also click the button `Select Clients/Sessions to Export' and tick the checkboxes for every client you want to export the data for. _(If you select only one client and that client has more than one recording associated with it then you can also specify a subset of those recordings to export)_.
 
 For naming your exported files, you have two options:
  1. You can type a file name 'stem' which will prefix all exported file names, and will automatically increment a counter for every recording exported. You can choose the number it will start at and how many digits should be used.
- _eg. Stem `File`, start `1` and numerals `3` would export the first 9 files as something like:_
+ _eg. Stem `File`, start `1` and numerals `3` would export the first 9 files as something similar to the following:_
     ```
     File001.avi
     File001.spl
@@ -421,7 +445,7 @@ For naming your exported files, you have two options:
     File003_Track0.wav
     ```
  2. You can check the box `Use Prompt` to prefix each file with the full prompt text for its recording, and increment the numbers for each recording within the same prompt. If you have very long prompts this will create very long filenames.
- _eg. `Use Prompt`, start `1` and numerals `3` would export the first 9 files as something like:_
+ _eg. `Use Prompt`, start `1` and numerals `3` would export the first 9 files as something similar to the following:_
     ```
     Lorem ipsum001.avi
     Lorem ipsum001.spl
