@@ -19,14 +19,16 @@
 -----------------------------------------
 Welcome to Articulate Assistant Advanced!
 -----------------------------------------
-This friendly guide will walk you through making your first recording and analysing it. For examples, we will follow Alice as she uses AAA with an ultrasound probe, camera and microphone to record a young participant speaking some sentences. If you are using equipment supplied by _Articulate Instruments_, you can read this [[guide on how to set up your hardware correctly|Hardware Setup Guide]] before you begin.
+This friendly guide will walk you through making your first recording and analysing it. For examples, we will follow Alice as she uses AAA with an ultrasound probe, camera and microphone to record a participant speaking some sentences, then analyses her data using splines and exports her results.
+
+If you are using equipment supplied by _Articulate Instruments_, you can read this [[guide on how to set up your hardware correctly|Hardware Setup Guide]] before you begin.
 
 When you first start AAA, it will probably look something like this:
 
 [![Image showing a common layout of AAA](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic.gif)](Pages/Basics-of-Recording-and-Analysis/task_window_record_ultrasonic_alt.png)
 
 So what are we looking at here? AAA uses a [[simple drag-and-drop system|Task Windows]] to clip together useful tools and displays into one big window we can work with easily. In the above image there are 5 tools present:
- - **[[Prompt List|Prompts List]]** _(Used to create and curate prompts and load recordings)_
+ - **Prompt List** _(Used to create and curate prompts and load recordings)_
  - **Ultrasound Display** _(Shows a live readout of the ultrasound or the recorded ultrasound data)_
  - **Audio Timeline** _(Shows a live readout of the audio waveform or the recorded audio data, which you can click in to navigate)_
  - **Ultrasound Timeline** _(As above, you can click and drag in this timeline to navigate a recording)_
@@ -80,11 +82,11 @@ A synchronized video should briefly show a white square in the top-left corner o
 
 Annotating Regions of Data
 --------------------------
-Alice wants to investigate phonemes for her research, so she wishes to annotate regions of her data with labels showing the phonemes. For this, she uses the [[Annotation tool|Annotation Tool]] in AAA, which is a powerful tool because it allows for many operations to be done on specific annotations, for example exporting splined videos and other subsets of data for all instances of a retroflex `ɻ`.
+Alice wants to investigate phonemes for her research, so she wishes to annotate regions of her data with labels showing the phonemes. For this, she uses the annotation tool in AAA, which is a powerful tool because it allows for many operations to be done on specific annotations, for example exporting splined videos and other subsets of data for all instances of a retroflex `ɻ`.
 
 [![Image showing an example of annotations](Pages/Basics-of-Recording-and-Analysis/annotation_example.png)](Pages/Basics-of-Recording-and-Analysis/annotation_example.png)
 
-First, Alice chooses a [[task-window|Task Windows]] which contains the Annotation tool, such as `Analyse Ultrasonic plus Video`. The [[Annotation tool|Annotation Tool]] lists all annotations for your current project, which you can filter and edit.
+First, Alice chooses a [[task-window|Task Windows]] which contains the Annotation tool, such as `Analyse Ultrasonic plus Video`. The annotation tool lists all annotations for your current project, which you can filter and edit.
 
 [![Image showing the annotation tool](Pages/Basics-of-Recording-and-Analysis/annotation_tool.png)](Pages/Basics-of-Recording-and-Analysis/annotation_tool.png)
 
@@ -200,7 +202,7 @@ Splining: 2D Splines
 --------------------
 In AAA you can automatically fit 2D splines using powerful external tools. AAA natively supports DeepLabCut, a state-of-the-art machine learning tool, allowing you to fit splines using DeepLabCut entirely within AAA.
 
-### [[An easy, simple tutorial on how to use DeepLabCut in AAA can be found here|Using DeepLabCut in AAA]].
+### [An easy, simple tutorial on how to use DeepLabCut in AAA can be found here](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources#readme).
 
 You can also fit 2D splines using any other external tool of your choice and easily [[import them into your AAA project|Importing Splines]].
 
@@ -211,7 +213,7 @@ Once you are familiar with how to manually and automatically fit splines for ind
 
 Batch Splining does the same process as you did to fit a spline for one recording, but repeats it automatically for as many recordings or annotations as you want across an arbitrary number of Clients. This means you only have to choose the splining settings once at the start, then it will fit all the specified splines according to those settings.
 
-You can use this with either Fan Splines or 2D Splines; the process of using each is a bit different. To learn how to batch fit 2D Splines, [[please read this short tutorial|Using DeepLabCut in AAA]]. For Fan Splines, continue reading below.
+You can use this with either Fan Splines or 2D Splines; the process of using each is a bit different. To learn how to batch fit 2D Splines _(which can be done using cutting-edge machine learning for more accurate results)_, [please read this short tutorial](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources#readme). For Fan Splines, continue reading below.
 
 Batch Splining works by you defining one or more splines to act as a template: you only do this once, and then when you run the batch process each of these template splines will be automatically duplicated once for every recording being processed. Each of these sets of duplicated splines will then be used as the starting point from which to run the chosen tracking algorithm within each recording. So each time the batch process loads a new recording, it will paste the copied splines once, and then use them as the initial state of the splines when it runs the tracking algorithm for the recording.
 
@@ -295,7 +297,7 @@ Alice is interested in the contraction of Genioglossus muscles attached to diffe
 
 There are many Analysis Values you can create to measure and compare different things. Every one provides its own explanation and diagram showing what it does. You can see this in the area below each Analysis Value's settings. _(For example in the image above you can see the `2D Spline` `Area` analysis is selected, and so a diagram is visible explaining the functionality of this selected Analysis Value)._
 
-When Alice [[fit 2D splines to her data using DeepLabCut|Using DeepLabCut in AAA]], she splined the tongue surface and also the hyoid, the mandible and the short-tendon. In order to measure the Genioglossus muscle contractions, she wants to measure the distance from the short-tendon to various points on the tongue surface. Because this is a measurement of spline data, she creates a `Spline` Analysis Value.
+When Alice [fit 2D splines to her data using DeepLabCut](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources#readme), she splined the tongue surface and also the hyoid, the mandible and the short-tendon. In order to measure the Genioglossus muscle contractions, she wants to measure the distance from the short-tendon to various points on the tongue surface. Because this is a measurement of spline data, she creates a `Spline` Analysis Value.
 
 Alice clicks on the `Spline` button on the right to create a new Spline Analysis Value and she gives it an appropriate name. _(If you wish to rename an Analysis Value, you need to delete it and remake it)_. She ensures that she has her new Analysis Value selected in the list on the left, then because she's working with 2D splines she selects the `2D Spline` tab at the top, and because she wants to measure the distance between two knots _(one on the tongue and one on a spline that defines the short-tendon)_, she clicks on `Dist AB Knot` to measure the distance between two spline knots. She then uses the drop-down boxes to specify the splines, and inputs the index of the specific knots _(the first knot is index zero)_.
 
@@ -457,3 +459,13 @@ For naming your exported files, you have two options:
     Dolor sit amet001.spl
     Dolor sit amet001_Track0.wav
     ```
+What order _are_ files exported in, though? Unfortunately it's complicated. If you are exporting only one client, and have chosen a subset of sessions and recordings to export, then it will export it in the following order: `For each repetition, for each prompt: export`. _(Where repetition here means a recording you make of the same prompt on the same client on the same day)_
+
+Thus it would be ordered like:
+
+    Prompt1-Rep1
+    Prompt2-Rep1
+    Prompt1-Rep2
+    Prompt2-Rep2
+
+If, alternatively, you want to export multiple clients at once, then the order the files will be exported in will just be whatever order they were recorded in chronologically. For this reason it is advisable to check the box `Use Prompt` to name each exported file according to its prompt.
