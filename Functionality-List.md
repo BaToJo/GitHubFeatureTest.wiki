@@ -6,7 +6,7 @@ Navigating the User Interface
  - [[Change which tools and displays are visible|Task Windows]]
  - [[Access the features and settings of a tool or display|Context Menus]]
  - [[Open a different client in a project|Open Project Client]]
- - [[Open a different recording for a client|Prompts List]]
+ - [[Open a different recording for a client|Prompts]]
  - [[Change general options and settings|General Settings]]
  - [[Change general audio settings|Audio Settings]]
  - [[Change the colours of coloured user-interface elements|Colors]]
@@ -25,8 +25,8 @@ Importing Data
 
 Recording Data
 --------------
- - [[Make a recording using your connected instruments|Recording Data]]
- - [[Display text (prompts), images and videos to be visible to a client|Prompt Display]]
+ - [[Make a recording using your connected instruments|Basics of Recording, Analysis and Data Export#recording-data]]
+ - [[Display text (prompts), images and videos to be visible to a client|Prompts]]
  - [[Time-synchronise data which was recorded simultaneously|Basics of Recording, Analysis and Data Export#synchronizing-data]]
 
 Playing and Viewing Data
@@ -47,12 +47,12 @@ Analysing Data / Statistical Analysis
 
 Exporting Data
 --------------
- - [[Create and export graphs, plots and charts automatically from data in a project|Publisher]]
- - [[Make a customised movie of a recording including data visualisations (eg. for a presentation)|Make Movie]]
- - [[Batch export all data of your choice in a project|Batch Export]]
- - [[Export raw instrumental data in standard file formats|Export Files]]
- - [[Export data analysis values / data statistics|Export Data]]
- - [[Export data as comma separated variables (CSV)|Export Data]]
+ - [[Create and export graphs, plots and charts automatically from data in a project|Basics of Recording, Analysis and Data Export#exporting-data]]
+ - [[Make a customised movie of a recording including data visualisations (eg. for a presentation)|Basics of Recording, Analysis and Data Export#exporting-data]]
+ - [[Batch export all data of your choice in a project|Basics of Recording, Analysis and Data Export#exporting-data]]
+ - [[Export raw instrumental data in standard file formats|Basics of Recording, Analysis and Data Export#exporting-data]]
+ - [[Export data analysis values / data statistics|Basics of Recording, Analysis and Data Export#exporting-data]]
+ - [[Export data as comma separated variables (CSV)|Basics of Recording, Analysis and Data Export#exporting-data]]
 
 Troubleshooting Problems
 ------------------------
