@@ -27,7 +27,7 @@ Recording Data
 --------------
  - [[Make a recording using your connected instruments|Recording Data]]
  - [[Display text (prompts), images and videos to be visible to a client|Prompt Display]]
- - [[Time-synchronise data which was recorded simultaneously|Data Synchronisation]]
+ - [[Time-synchronise data which was recorded simultaneously|Basics of Recording, Analysis and Data Export#synchronizing-data]]
 
 Playing and Viewing Data
 ------------------------
