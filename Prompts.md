@@ -9,7 +9,7 @@ In AAA, every recording you make must be associated with a prompt, which is text
 
 Every prompt for the client is shown in the list with a row of checkboxes to the left of each one: A cross in a checkbox means that a recording is present there. For example, in the image below 4 recordings have been made for the prompt _"Lorem ipsum"_.
 
-[![Image showing the prompt list](Pages/Prompts/promptlist_example_small.png)](Pages/Prompts/promptlist_example.png)
+[![Image showing the prompt list](Pages/Prompts/promptList_Example_Small.png)](Pages/Prompts/promptList_Example.png)
 
 
 What can it do?
