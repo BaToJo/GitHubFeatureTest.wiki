@@ -1,9 +1,3 @@
-- [[Home|home]]
-- [[Wiki editing markdown Cheatsheet|Github-Wiki-Markdown-Cheatsheet]]
-
-
-[![hover text or perhaps screen reader text?](suzanne.gif)](https://www.youtube.com/watch?v=xcJtL7QggTI)
-
-The below image contains alpha channel transparency, which is respected across the wiki.
-
-[![transparency](test_Transparency.png)](https://www.youtube.com/watch?v=xcJtL7QggTI)
+[![hover text or perhaps screen reader text?](ArticLogo2_Small.png)](http://www.articulateinstruments.com/about-us/)
+## [Download AAA](http://www.articulateinstruments.com/downloads/)
+### [[Get Started with AAA|Basics of Recording, Analysis and Data Export]]
