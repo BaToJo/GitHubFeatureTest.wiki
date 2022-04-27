@@ -71,7 +71,7 @@ Next, Alice right-clicks the ultrasound display and selects `Ultrasonic setup`â†
 [![Animation showing synchronization of video and ultrasound](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)](Pages/Basics-of-Recording-and-Analysis/sync_video_ultrasound.gif)
 
 A synchronized video should briefly show a white square in the top-left corner of the video for the duration of the large pulse on the audio sync channel (one of the two sound channels), as shown below:
-[![Animation showing the sync pulse and white sync square](Pages/Basics-of-Recording-and-Analysis/sync_square.gif)](Pages/Basics-of-Recording-and-Analysis/sync_video_square.gif)
+[![Animation showing the sync pulse and white sync square](Pages/Basics-of-Recording-and-Analysis/sync_square.gif)](Pages/Basics-of-Recording-and-Analysis/sync_square.gif)
 
 > How does it work?
 >  - One of the two audio channels records the microphone, and the other has an electronic signal on it.
@@ -99,7 +99,7 @@ To zoom into a region of the recording to allow more precision, you can click an
 
 Splining data
 -------------
-Alice wants to investigate tongue shape during specific phonemes, so she needs a way to measure the shape and position of the tongue surface. In AAA you can create [[splines|Splines]] to follow the contour of the tongue surface or the positions and movement of other anatomy, and you can either place them manually or fit them automatically.
+Alice wants to investigate tongue shape during specific phonemes, so she needs a way to measure the shape and position of the tongue surface. In AAA you can create splines to follow the contour of the tongue surface or the positions and movement of other anatomy, and you can either place them manually or fit them automatically.
 
 [![Animation showing a spline which has been automatically fit to the tongue surface, as well as tracking the hyoid, mandible and short-tendon](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)](Pages/Basics-of-Recording-and-Analysis/spline_demo.gif)
 
