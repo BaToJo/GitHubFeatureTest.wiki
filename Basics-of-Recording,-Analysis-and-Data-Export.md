@@ -49,7 +49,7 @@ Recording Data
 [![Image showing the six most used buttons which control the recording of data](Pages/Basics-of-Recording-and-Analysis/record_buttons.png)](Pages/Basics-of-Recording-and-Analysis/record_buttons.png)
 Alice is ready to record her participant. Using the prompt-list she clicks on the prompt she wishes to record and tells her participant to start speaking when they hear a beep-sound; she then presses the [![record](Pages/Basics-of-Recording-and-Analysis/record_button.png)](Pages/Basics-of-Recording-and-Analysis/record_button.png) button at the bottom of the screen, and AAA plays a beep as it begins. The recording can then be stopped by pressing the same button again, or it will stop automatically after a time has elapsed: this automatic timeout can be set in the menu bar at the top, `Options` → `Settings` → `Utterances`.
 
-If Alice does not select a different prompt, she can press the record button again immediately to begin a second recording which will be stored in addition to previous recordings. All recordings she has made are displayed as filled checkboxes with an [![X](Pages/Prompt-List/Checkbox_filled.png)](Pages/Prompt-List/Checkbox_filled.png) to the left of each prompt. She can click on each of them to load the corresponding recording for feedback to the participant or for analysis. After Alice has shown the recordings to her participant, she clicks on the text of a prompt to prepare AAA for a new recording.
+If Alice does not select a different prompt, she can press the record button again immediately to begin a second recording which will be stored in addition to previous recordings. All recordings she has made are displayed as filled checkboxes with an [![X](Pages/Prompts/Checkbox_filled.png)](Pages/Prompts/Checkbox_filled.png) to the left of each prompt. She can click on each of them to load the corresponding recording for feedback to the participant or for analysis. After Alice has shown the recordings to her participant, she clicks on the text of a prompt to prepare AAA for a new recording.
 
 Alice decides to move on to her next plan, which is to record simultaneous ultrasound, audio and camera data; she has [[all 3 recording devices correctly set up|Hardware Setup Guide]] but AAA is not showing any camera data. This is because AAA does not currently have any camera video related tools and displays visible, so Alice changes to a different [[task-window|Task Windows]] by using the horizontal row of Task Windows at the top of the screen and choosing `Record Ultrasonic plus Video`.
 
@@ -204,7 +204,7 @@ In AAA you can automatically fit 2D splines using powerful external tools. AAA n
 
 ### [An easy, simple tutorial on how to use DeepLabCut in AAA can be found here](https://github.com/articulateinstruments/AAA-DeepLabCut-Resources#readme).
 
-You can also fit 2D splines using any other external tool of your choice and easily [[import them into your AAA project|Importing Splines]].
+You can also fit 2D splines using any other external tool of your choice and easily [[import them into your AAA project|Import Data]].
 
 
 Batch splining many recordings

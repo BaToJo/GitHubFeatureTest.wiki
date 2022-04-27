@@ -9,12 +9,12 @@ In AAA, every recording you make must be associated with a prompt, which is text
 
 Every prompt for the client is shown in the list with a row of checkboxes to the left of each one: A cross in a checkbox means that a recording is present there. For example, in the image below 4 recordings have been made for the prompt _"Lorem ipsum"_.
 
-[![Image showing the prompt list](Pages/Prompt-List/promptlist_example_small.png)](Pages/Prompt-List/promptlist_example.png)
+[![Image showing the prompt list](Pages/Prompts/promptlist_example_small.png)](Pages/Prompts/promptlist_example.png)
 
 
 What can it do?
 ---------------
-To the left of a prompt you can click on any checkbox marked with a cross ([![X](Pages/Prompt-List/Checkbox_filled.png)](Pages/Prompt-List/Checkbox_filled.png)) to load that corresponding recording for that prompt to view or edit it. An empty checkbox ([![_](Pages/Prompt-List/Checkbox_empty.png)](Pages/Prompt-List/Checkbox_empty.png)) indicates no recording exists, and you can click on it _(or the prompt text)_ to create a new recording.
+To the left of a prompt you can click on any checkbox marked with a cross ([![X](Pages/Prompts/Checkbox_filled.png)](Pages/Prompts/Checkbox_filled.png)) to load that corresponding recording for that prompt to view or edit it. An empty checkbox ([![_](Pages/Prompts/Checkbox_empty.png)](Pages/Prompts/Checkbox_empty.png)) indicates no recording exists, and you can click on it _(or the prompt text)_ to create a new recording.
 
 > _(To start recording, click the [![record](Pages/Basics-of-Recording-and-Analysis/record_button.png)](Pages/Basics-of-Recording-and-Analysis/record_button.png) button!)_
 
@@ -22,7 +22,7 @@ If the prompt list is an empty rectangle, it is either because the recordings or
 
 To add recordings to a prompt list, just right-click anywhere on it and choose `Edit Prompt List...`
 
-[![Animation showing how to create a new prompt list, create prompts in it, import an image and record audio.](Pages/Prompt-List/PromptListExample.gif)](Pages/Prompt-List/PromptListExample.gif)
+[![Animation showing how to create a new prompt list, create prompts in it, import an image and record audio.](Pages/Prompts/PromptListExample.gif)](Pages/Prompts/PromptListExample.gif)
 
 You can create a new prompt list from the menu at the top: `List`→`New`.
 
@@ -36,4 +36,4 @@ How can I find it?
 - Every [[Task Window|Task Windows]] in AAA has a prompt list on it somewhere by default, and it will always look the same.
 - If you want to create a prompt or recording, right-click anywhere in the prompt list and select `Edit Prompt List...`.
 - If you expect recordings or prompts to exist but you can't see them, they might not be visible. Right-click anywhere inside the prompt list and select each in turn of `Show Prompt list`, `Show Recordings` and `Show Both`. If none of them reveal any prompts or recordings, then no prompts or recordings exist for this client.
-[![](Pages/Prompt-List/PromptList_ViewModes.gif)](Pages/Prompt-List/PromptList_ViewModes.gif)
+[![](Pages/Prompts/PromptList_ViewModes.gif)](Pages/Prompts/PromptList_ViewModes.gif)
