@@ -6,3 +6,5 @@
 ---
 ### If you want help with something that's not yet covered in this Wiki, please contact us by email, or have a look at our existing tutorial and help YouTube videos which are [available here](https://www.youtube.com/channel/UCENAa96efGbUDjsiGaQ9PqQ/videos?view=0&sort=p&flow=grid).
 This Wiki will have more tutorials and information added to it over time. The priority will be adding help for the most common challenges and misunderstandings that users have. If there's a particular topic you want covered, please let us know.
+
+[![test image](Genioglossus-Sector-model.gif)](Genioglossus-Sector-model.gif)
