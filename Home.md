@@ -8,3 +8,4 @@
 This Wiki will have more tutorials and information added to it over time. The priority will be adding help for the most common challenges and misunderstandings that users have. If there's a particular topic you want covered, please let us know.
 
 [![test image](Genioglossus-Sector-model.gif)](Genioglossus-Sector-model.gif)
+![Genioglossus-Sector-model](https://github.com/user-attachments/assets/1eaefb9c-108b-4856-9bbf-f9fc40954e01)
