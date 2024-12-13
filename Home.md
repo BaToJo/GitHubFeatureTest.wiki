@@ -9,3 +9,4 @@ This Wiki will have more tutorials and information added to it over time. The pr
 
 [![test image](Genioglossus-Sector-model.gif)](Genioglossus-Sector-model.gif)
 ![Genioglossus-Sector-model](https://github.com/user-attachments/assets/1eaefb9c-108b-4856-9bbf-f9fc40954e01)
+You can make a GIF play automatically and bypass Github's click-to-play thing on gifs by renaming the GIF into a PNG on your hard drive before uploading it. That's what the image above is: a gif that was forcibly renamed to be a png and then uploaded.
